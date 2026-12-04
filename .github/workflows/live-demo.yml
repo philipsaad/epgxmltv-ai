@@ -1,0 +1,101 @@
+name: Live Demo
+run-name: "Live Demo — ${{ inputs.demo }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      demo:
+        description: 'Demo to execute'
+        required: true
+        default: 'demo-1-free-fresh'
+        type: choice
+        options:
+          - demo-1-free-fresh
+          - demo-2-memory-reuse
+          - demo-3-paid-gemini4
+      days_ahead:
+        description: 'Days ahead to include (default 2 for fast live demo)'
+        required: false
+        default: '2'
+        type: string
+      columns:
+        description: 'Console width for GitHub log viewer'
+        required: false
+        default: '160'
+        type: string
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    env:
+      COLUMNS: ${{ inputs.columns }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_PAID_API_KEY: ${{ secrets.GEMINI_PAID_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup .NET 11
+        uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: '11.x'
+
+      - name: Cache NuGet Packages
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: ~/.nuget/packages
+          key: nuget-${{ runner.os }}-${{ hashFiles('src/EpgXmlAi/EpgXmlAi.csproj') }}
+          restore-keys: |
+            nuget-${{ runner.os }}-
+
+      - name: Restore RAG & Demo Memory Cache
+        uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: |
+            cache/rag-embeddings.json
+            cache/demo-nba-descriptions.json
+          key: demo-mem-${{ github.run_id }}
+          restore-keys: |
+            demo-mem-
+            rag-embeddings-
+
+      - name: Build EpgXmlAi
+        run: dotnet build src/EpgXmlAi --configuration Release --nologo
+
+      - name: "▶ Demo #1 — Fresh Free Run ($0.00)"
+        if: inputs.demo == 'demo-1-free-fresh'
+        run: |
+          dotnet run --project src/EpgXmlAi --configuration Release --no-build -- \
+            --league nba --days-ahead "${{ inputs.days_ahead }}" \
+            --deep-max 1 --quick-max 6 --free-only --ignore-cache \
+            --desc-cache cache/demo-nba-descriptions.json
+
+      - name: "▶ Demo #2 — Memory Reuse (0 calls, ~1.1s, $0.00)"
+        if: inputs.demo == 'demo-2-memory-reuse'
+        run: |
+          if [ ! -f cache/demo-nba-descriptions.json ] && [ -f cache/nba-agentic-descriptions.json ]; then
+            cp cache/nba-agentic-descriptions.json cache/demo-nba-descriptions.json
+          fi
+          dotnet run --project src/EpgXmlAi --configuration Release --no-build -- \
+            --league nba --days-ahead "${{ inputs.days_ahead }}" \
+            --deep-max 1 --quick-max 6 --free-only \
+            --desc-cache cache/demo-nba-descriptions.json
+
+      - name: "▶ Demo #3 — Paid Gemini 4 Run (Hydrogen + Neon)"
+        if: inputs.demo == 'demo-3-paid-gemini4'
+        run: |
+          dotnet run --project src/EpgXmlAi --configuration Release --no-build -- \
+            --league nba --days-ahead "${{ inputs.days_ahead }}" \
+            --deep-max 1 --quick-max 6 --use-paid --ignore-cache \
+            --desc-cache cache/demo-nba-descriptions.json
+
+      - name: Save Demo Memory Cache
+        if: success() && inputs.demo != 'demo-2-memory-reuse'
+        uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: |
+            cache/rag-embeddings.json
+            cache/demo-nba-descriptions.json
+          key: demo-mem-${{ github.run_id }}

@@ -1,0 +1,87 @@
+name: Generate EPGs
+
+on:
+  schedule:
+    - cron: '0 6 * * *'   # daily at 06:00 UTC
+  workflow_dispatch:
+    inputs:
+      days_ahead:
+        description: 'Number of days ahead to include'
+        required: false
+        default: '7'
+        type: string
+      free_only:
+        description: 'Force Free Tier only ($0.00) even when GEMINI_PAID_API_KEY is set'
+        required: false
+        default: true
+        type: boolean
+  push:
+    branches: [main]
+    paths:
+      - 'src/EpgXmlAi/**'
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Setup .NET 11
+        uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: '11.x'
+
+      - name: Restore RAG Embedding Cache
+        uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
+        with:
+          path: cache/rag-embeddings.json
+          key: rag-embeddings-${{ github.run_id }}
+          restore-keys: |
+            rag-embeddings-
+
+      - name: Build EpgXmlAi
+        run: dotnet build src/EpgXmlAi --configuration Release --nologo
+
+      - name: Generate NBA EPG
+        env:
+          # Optional: without these secrets the app falls back cleanly to standard templates.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_PAID_API_KEY: ${{ secrets.GEMINI_PAID_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          DAYS=${{ github.event.inputs.days_ahead || '7' }}
+          FREE_FLAG=""
+          if [ "${{ github.event.inputs.free_only }}" = "true" ]; then
+            FREE_FLAG="--free-only"
+          fi
+          dotnet run --project src/EpgXmlAi --configuration Release --no-build -- \
+            --league nba --days-ahead "$DAYS" --deep-max 2 --quick-max 100 --quick-model gemini-3.5-flash-lite $FREE_FLAG --output output/nba.xml
+
+      - name: Generate EPL EPG
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_PAID_API_KEY: ${{ secrets.GEMINI_PAID_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          DAYS=${{ github.event.inputs.days_ahead || '7' }}
+          FREE_FLAG=""
+          if [ "${{ github.event.inputs.free_only }}" = "true" ]; then
+            FREE_FLAG="--free-only"
+          fi
+          dotnet run --project src/EpgXmlAi --configuration Release --no-build -- \
+            --league epl --days-ahead "$DAYS" --deep-max 2 --quick-max 100 --quick-model gemini-3.5-flash-lite $FREE_FLAG --output output/epl.xml
+
+      - name: Commit updated EPGs
+        uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7.2.1
+        with:
+          commit_message: 'chore: update EPGs [skip ci]'
+          add_options: '-f'
+          skip_dirty_check: true
+          file_pattern: 'output/nba.xml output/nba.xml.gz output/epl.xml output/epl.xml.gz cache/nba-agentic-descriptions.json cache/epl-agentic-descriptions.json cache/spend-ledger.json'
+          commit_user_name: 'github-actions[bot]'
+          commit_user_email: 'github-actions[bot]@users.noreply.github.com'

@@ -1,0 +1,105 @@
+{
+  "prepaidBudgetUsd": 25,
+  "cumulativePaidUsd": 1.858452,
+  "entries": [
+    {
+      "utc": "2026-12-03T21:45:45.8440164+00:00",
+      "league": "nba",
+      "mode": "model-comparison",
+      "models": "gemini-3.5-flash-lite (Free) vs gemini-4-neon (Paid)",
+      "paidCalls": 7,
+      "paidTokens": 14402,
+      "paidUsd": 0.02544
+    },
+    {
+      "utc": "2026-12-03T21:47:50.4847727+00:00",
+      "league": "nba",
+      "mode": "model-comparison",
+      "models": "gemini-3.5-flash-lite (Free) vs gemini-4-neon (Paid)",
+      "paidCalls": 5,
+      "paidTokens": 12098,
+      "paidUsd": 0.12741
+    },
+    {
+      "utc": "2026-12-03T22:03:08.0490606+00:00",
+      "league": "nba",
+      "mode": "model-comparison",
+      "models": "gemini-3.5-flash-lite (Free) vs gemini-4-hydrogen (Mid Paid) vs gemini-4-neon (Flagship Paid)",
+      "paidCalls": 10,
+      "paidTokens": 21250,
+      "paidUsd": 0.158575
+    },
+    {
+      "utc": "2026-12-03T22:17:05.1182040+00:00",
+      "league": "epl",
+      "mode": "model-comparison",
+      "models": "gemini-3.5-flash-lite (Free) vs gemini-4-hydrogen (Mid Paid) vs gemini-4-neon (Flagship Paid)",
+      "paidCalls": 10,
+      "paidTokens": 25316,
+      "paidUsd": 0.203415
+    },
+    {
+      "utc": "2026-12-03T23:33:38.5535690+00:00",
+      "league": "nba",
+      "mode": "hybrid-tiered",
+      "models": "Triage=gemini-3.5-flash-lite, Quick=gemini-4-hydrogen, Deep=gemini-4-neon",
+      "paidCalls": 12,
+      "paidTokens": 27150,
+      "paidUsd": 0.213332
+    },
+    {
+      "utc": "2026-12-03T23:35:45.0718705+00:00",
+      "league": "epl",
+      "mode": "hybrid-tiered",
+      "models": "Triage=gemini-3.5-flash-lite, Quick=gemini-4-hydrogen, Deep=gemini-4-neon",
+      "paidCalls": 14,
+      "paidTokens": 34469,
+      "paidUsd": 0.281489
+    },
+    {
+      "utc": "2026-12-03T23:40:55.3088052+00:00",
+      "league": "nba",
+      "mode": "hybrid-tiered",
+      "models": "Triage=gemini-3.5-flash-lite, Quick=gemini-3.5-flash-lite, Deep=gemini-4-neon",
+      "paidCalls": 6,
+      "paidTokens": 14188,
+      "paidUsd": 0.131016
+    },
+    {
+      "utc": "2026-12-03T23:42:46.7471436+00:00",
+      "league": "epl",
+      "mode": "hybrid-tiered",
+      "models": "Triage=gemini-3.5-flash-lite, Quick=gemini-3.5-flash-lite, Deep=gemini-4-neon",
+      "paidCalls": 7,
+      "paidTokens": 18206,
+      "paidUsd": 0.16509
+    },
+    {
+      "utc": "2026-12-04T00:49:09.9055050+00:00",
+      "league": "nba",
+      "mode": "model-comparison",
+      "models": "gemini-3.5-flash-lite (Free) vs gemini-4-hydrogen (Mid Paid) vs gemini-4-neon (Flagship Paid)",
+      "paidCalls": 10,
+      "paidTokens": 23117,
+      "paidUsd": 0.187029
+    },
+    {
+      "utc": "2026-12-04T00:51:51.2060411+00:00",
+      "league": "epl",
+      "mode": "model-comparison",
+      "models": "gemini-3.5-flash-lite (Free) vs gemini-4-hydrogen (Mid Paid) vs gemini-4-neon (Flagship Paid)",
+      "paidCalls": 11,
+      "paidTokens": 26226,
+      "paidUsd": 0.17974
+    },
+    {
+      "utc": "2026-12-04T04:56:08.5134559+00:00",
+      "league": "nba",
+      "mode": "hybrid-tiered",
+      "models": "Triage=gemini-4-hydrogen, Quick=gemini-4-hydrogen, Deep=gemini-4-neon",
+      "paidCalls": 10,
+      "paidTokens": 26663,
+      "paidUsd": 0.185916
+    }
+  ]
+}

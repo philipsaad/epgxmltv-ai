@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Better Guide Data (epgxmltv-ai) — Virtual TV Guide Demo</title>
+<style>
+  :root {
+    --bg: #0b101b;
+    --panel: #131b2c;
+    --panel-2: #192338;
+    --border: #26344f;
+    --text: #eef3ff;
+    --muted: #93a4c3;
+    --accent: #38bdf8;
+    --ai: #22c55e;
+    --mid: #38bdf8;
+    --paid: #f59e0b;
+    --live: #ef4444;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.45;
+  }
+  .shell { max-width: 1280px; margin: 0 auto; padding: 20px 18px 40px; }
+  .topbar {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 14px; padding: 16px 20px; background: var(--panel); border: 1px solid var(--border);
+    border-radius: 14px; margin-bottom: 14px;
+  }
+  .brand h1 { margin: 0; font-size: 19px; }
+  .brand p { margin: 3px 0 0; font-size: 12.5px; color: var(--muted); }
+  .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .toggle-group {
+    display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px;
+    background: #0d1423; border: 1px solid var(--border); border-radius: 10px;
+  }
+  .toggle-btn {
+    border: 0; background: transparent; color: var(--muted); font-size: 12px; font-weight: 600;
+    padding: 7px 11px; border-radius: 7px; cursor: pointer; transition: all .15s ease;
+  }
+  .toggle-btn:hover { color: var(--text); }
+  .toggle-btn.active-league { background: #1d4ed8; color: #fff; }
+  .toggle-btn.active-regular { background: #334155; color: #fff; }
+  .toggle-btn.active-free { background: #16a34a; color: #fff; }
+  .toggle-btn.active-mid { background: #0284c7; color: #fff; }
+  .toggle-btn.active-paid { background: #d97706; color: #fff; }
+  .toggle-btn.active-split { background: #7c3aed; color: #fff; }
+  .metrics {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px;
+  }
+  @media (max-width: 760px) { .metrics { grid-template-columns: repeat(2, 1fr); } }
+  .metric-card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px;
+  }
+  .metric-k { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+  .metric-v { font-size: 13.5px; font-weight: 700; margin-top: 2px; }
+  .layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(360px, 1fr); gap: 16px; align-items: start; }
+  @media (max-width: 960px) { .layout { grid-template-columns: 1fr; } }
+  .guide-card, .detail-card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+  }
+  .guide-header {
+    display: grid; grid-template-columns: 185px 1fr; background: #0f172a;
+    border-bottom: 1px solid var(--border); font-size: 12px; color: var(--muted); font-weight: 600;
+  }
+  .guide-header > div { padding: 10px 14px; }
+  .time-ticks { display: flex; justify-content: space-between; border-left: 1px solid var(--border); }
+  .channel-row {
+    display: grid; grid-template-columns: 185px 1fr; border-bottom: 1px solid var(--border);
+    cursor: pointer; transition: background .12s ease;
+  }
+  .channel-row:last-child { border-bottom: 0; }
+  .channel-row:hover { background: rgba(255,255,255,0.03); }
+  .channel-row.selected { background: rgba(56,189,248,0.10); }
+  .ch-cell {
+    display: flex; align-items: center; gap: 10px; padding: 12px;
+    border-right: 1px solid var(--border); min-width: 0;
+  }
+  .ch-num { font-family: ui-monospace, SFMono-Regular, monospace; font-size: 11.5px; color: var(--muted); }
+  .ch-logo {
+    width: 30px; height: 30px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 10.5px; font-weight: 800; color: #fff; overflow: hidden;
+  }
+  .ch-logo img { width: 100%; height: 100%; object-fit: contain; background: #0f172a; padding: 2px; }
+  .ch-logo img + span { display: none; }
+  .ch-name { font-size: 12.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .prog-cell { padding: 10px 14px; min-width: 0; }
+  .prog-tile {
+    padding: 10px 12px; border-radius: 10px; background: var(--panel-2);
+    border: 1px solid var(--border); border-left: 4px solid var(--accent);
+  }
+  .prog-tile.tile-paid { border-left-color: var(--paid); }
+  .prog-tile.tile-mid { border-left-color: var(--mid); }
+  .prog-tile.tile-free { border-left-color: var(--ai); }
+  .prog-tile.tile-regular { border-left-color: #64748b; }
+  .channel-row.selected .prog-tile { border-color: var(--accent); background: #1e2c47; }
+  .prog-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 4px; }
+  .prog-title { font-size: 13.5px; font-weight: 700; }
+  .prog-time { font-size: 11.5px; color: var(--muted); margin-left: auto; }
+  .prog-desc {
+    margin: 4px 0 0; font-size: 12.5px; color: #d6e2f7;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .pill {
+    display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.03em;
+    padding: 2px 7px; border-radius: 999px; text-transform: uppercase;
+  }
+  .pill-live { background: rgba(239,68,68,0.18); color: #fca5a5; border: 1px solid rgba(239,68,68,0.4); }
+  .pill-new { background: rgba(34,197,94,0.18); color: #86efac; border: 1px solid rgba(34,197,94,0.35); }
+  .pill-hd { background: rgba(56,189,248,0.16); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.35); }
+  .pill-deep { background: rgba(34,197,94,0.2); color: #4ade80; }
+  .pill-quick { background: rgba(59,130,246,0.22); color: #93c5fd; }
+  .pill-reuse { background: rgba(6,182,212,0.22); color: #67e8f9; }
+  .pill-template { background: rgba(148,163,184,0.2); color: #cbd5e1; }
+  .pill-mid { background: rgba(56,189,248,0.22); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.4); }
+  .pill-paid { background: rgba(245,158,11,0.22); color: #fcd34d; border: 1px solid rgba(245,158,11,0.4); }
+  .detail-card { position: sticky; top: 16px; }
+  .detail-head {
+    padding: 18px 20px; background: linear-gradient(135deg, #17233b 0%, #0f172a 100%);
+    border-bottom: 1px solid var(--border);
+  }
+  .detail-channel { font-size: 12px; color: var(--accent); font-weight: 600; margin-bottom: 4px; }
+  .detail-head h2 { margin: 0; font-size: 20px; }
+  .detail-sub { margin: 4px 0 10px; font-size: 14px; color: #cbd5e1; font-style: italic; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+  .meta-line { font-size: 12.5px; color: var(--muted); }
+  .detail-body { padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; }
+  .desc-box { padding: 11px 14px; border-radius: 10px; border: 1px solid var(--border); background: #0f172a; }
+  .desc-box.free-box { border-color: rgba(34,197,94,0.5); background: rgba(34,197,94,0.07); }
+  .desc-box.mid-box { border-color: rgba(56,189,248,0.55); background: rgba(56,189,248,0.08); }
+  .desc-box.paid-box { border-color: rgba(245,158,11,0.55); background: rgba(245,158,11,0.08); }
+  .desc-label {
+    display: flex; justify-content: space-between; align-items: center; gap: 8px;
+    font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--muted); margin-bottom: 5px;
+  }
+  .desc-text { margin: 0; font-size: 13px; color: var(--text); }
+  .prov-grid {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px;
+    padding-top: 10px; border-top: 1px solid var(--border); font-size: 12px;
+  }
+  .prov-item { background: #0f172a; border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+  .prov-k { color: var(--muted); font-size: 10.5px; text-transform: uppercase; }
+  .prov-v { color: var(--text); font-weight: 600; margin-top: 2px; word-break: break-word; }
+  .footer-meta { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); padding-top: 8px; border-top: 1px solid var(--border); }
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="topbar">
+    <div class="brand">
+      <h1>Better Guide Data (epgxmltv-ai) — Virtual TV Guide Demo</h1>
+      <p>Compare No-AI templates against all 3 AI tiers: Tier 1 Free (3.5 Lite), Tier 2 Mid Paid (Gemini 4 Hydrogen), and Tier 3 Flagship Paid (Gemini 4 Neon)</p>
+    </div>
+    <div class="controls">
+      <div class="toggle-group" id="leagueTabs"></div>
+      <div class="toggle-group" id="modeTabs"></div>
+    </div>
+  </div>
+  <div class="metrics" id="metrics"></div>
+  <div class="layout">
+    <div class="guide-card">
+      <div class="guide-header">
+        <div>Channel</div>
+        <div class="time-ticks"><span id="gridModeTitle">Upcoming Live Broadcasts</span><span>Click any game</span></div>
+      </div>
+      <div id="channelList"></div>
+    </div>
+    <div class="detail-card" id="detailPanel"></div>
+  </div>
+</div>
+<script>
+const LEAGUES = {
+  nba: {
+    badges: {
+      freeSplit: "27.7s · $0.00",
+      midSplit: "28.1s · $0.049/run",
+      paidSplit: "72.1s · $0.138/run",
+      midSingle: "$0.049/run (~511 runs / $25)",
+      paidSingle: "$0.138/run (~180 runs / $25)",
+      midCostShort: "$0.049/run",
+      paidCostShort: "$0.138/run"
+    },
+    metricsByMode: {
+      regular: [
+        { k: "Guide Mode", v: "No-AI (Standard Template)" },
+        { k: "AI Calls / Tokens", v: "0 calls · 0 tokens" },
+        { k: "Run Speed", v: "1.3s (Offline-Capable)" },
+        { k: "Actual Spend", v: "$0.00 / $25.00 Budget" }
+      ],
+      free: [
+        { k: "Tier 1 — Fast Free", v: "gemini-3.5-flash-lite (Free Key)" },
+        { k: "RAG Token Savings", v: "98.0% Context Reduction" },
+        { k: "Speed / Tokens", v: "27.7s · 4,556 tokens (5 calls)" },
+        { k: "Actual Spend", v: "$0.00 (Unlimited Free Runs)" }
+      ],
+      mid: [
+        { k: "Tier 2 — Mid Paid", v: "gemini-4-hydrogen (Live Paid Run)" },
+        { k: "Measured Run Cost", v: "$0.04888 (~511 runs / $25)" },
+        { k: "vs. Flagship Neon", v: "65% Cheaper · 2.6x Faster (28.1s)" },
+        { k: "Prepaid Balance", v: "$1.67 / $25.00 ($23.33 left)" }
+      ],
+      paid: [
+        { k: "Tier 3 — Flagship Paid", v: "gemini-4-neon (Live Paid Run)" },
+        { k: "Measured Run Cost", v: "$0.13815 (3-Tier Hybrid: $0.1102)" },
+        { k: "Latency / Tokens", v: "72.1s · 12,933 tokens (5 calls)" },
+        { k: "Prepaid Balance", v: "$1.67 / $25.00 ($23.33 left)" }
+      ],
+      split: [
+        { k: "4-Way Live Compare", v: "No-AI · Free · Mid Paid · Flagship" },
+        { k: "Cost per Live Run", v: "$0.00 Free · $0.049 Mid · $0.138 Top" },
+        { k: "Best Value Finding", v: "G4 Hydrogen = 65% cheaper, 2.6x faster" },
+        { k: "Actual Total Spent", v: "$1.67 / $25.00 ($23.33 remaining)" }
+      ]
+    },
+    channels: [
+      {
+        ch: "1001", team: "Atlanta Hawks", abbr: "ATL", accent: "#dc2626",
+        logo: "https://a.espncdn.com/i/teamlogos/nba/500-dark/atl.png",
+        title: "NBA Basketball", sub: "Philadelphia 76ers @ Atlanta Hawks",
+        time: "Fri Dec 4 · 7:00 PM ET", mins: 150, country: "US", stars: 5,
+        label: "NBA Cup - Quarterfinals", venue: "State Farm Arena · Atlanta, GA",
+        tier: "Deep",
+        tools: "Live ESPN News (RAG), Injury Report, Official Rosters & Standings",
+        review: "Editor approved (roster-grounded + automated format checks)",
+        regularDesc: "NBA Cup - Quarterfinals. Philadelphia 76ers (18-5) visit Atlanta Hawks (13-8) at State Farm Arena in Atlanta, GA.",
+        freeDesc: "Led by Joel Embiid and Tyrese Maxey, the Philadelphia 76ers travel to State Farm Arena to clash with the Atlanta Hawks in a high-stakes Eastern Conference showdown.",
+        midDesc: "Joel Embiid returns to join Tyrese Maxey as the Eastern Conference-leading Philadelphia 76ers visit Jalen Johnson and the Atlanta Hawks in the NBA Cup Quarterfinals. Philadelphia looks to extend its winning streak while Atlanta aims to snap a two-game skid.",
+        paidDesc: "Joel Embiid and Tyrese Maxey lead the first-place Philadelphia 76ers into an explosive Eastern Conference NBA Cup Quarterfinals clash against the Atlanta Hawks. All-around standout Jalen Johnson aims to halt a two-game skid at State Farm Arena."
+      },
+      {
+        ch: "1002", team: "Dallas Mavericks", abbr: "DAL", accent: "#2563eb",
+        logo: "https://a.espncdn.com/i/teamlogos/nba/500-dark/dal.png",
+        title: "NBA Basketball", sub: "San Antonio Spurs @ Dallas Mavericks",
+        time: "Fri Dec 4 · 9:30 PM ET", mins: 150, country: "US", stars: 5,
+        label: "NBA Cup - Quarterfinals", venue: "American Airlines Center · Dallas, TX",
+        tier: "Quick",
+        tools: "Automatic News Retrieval (3 matched ESPN articles)",
+        review: "Quality check passed (plain text, verified records)",
+        regularDesc: "NBA Cup - Quarterfinals. San Antonio Spurs (18-5) visit Dallas Mavericks (12-9) at American Airlines Center in Dallas, TX.",
+        freeDesc: "An elite Texas rivalry clash takes center stage as the San Antonio Spurs visit the Dallas Mavericks for an intense NBA Cup quarterfinal showdown.",
+        midDesc: "Wembanyama and the Western Conference-leading San Antonio Spurs visit Doncic and the Dallas Mavericks in an NBA Cup quarterfinal clash. The 18-5 Spurs face their 12-9 Texas rivals at American Airlines Center.",
+        paidDesc: "Wembanyama and the Western Conference-leading San Antonio Spurs visit Doncic and the Dallas Mavericks in an elite Texas rivalry clash. The NBA Cup Quarterfinals matchup pits the 18-5 Spurs against the 12-9 Mavericks at American Airlines Center."
+      },
+      {
+        ch: "1003", team: "Detroit Pistons", abbr: "DET", accent: "#1d4ed8",
+        logo: "https://a.espncdn.com/i/teamlogos/nba/500-dark/det.png",
+        title: "NBA Basketball", sub: "Boston Celtics @ Detroit Pistons",
+        time: "Sat Dec 5 · 7:00 PM ET", mins: 150, country: "US", stars: 5,
+        label: "NBA Cup - Quarterfinals", venue: "Little Caesars Arena · Detroit, MI",
+        tier: "Quick",
+        tools: "Automatic News Retrieval (3 matched ESPN articles)",
+        review: "Quality check passed (plain text, verified records)",
+        regularDesc: "NBA Cup - Quarterfinals. Boston Celtics (14-8) visit Detroit Pistons (14-7) at Little Caesars Arena in Detroit, MI.",
+        freeDesc: "The defending champion Boston Celtics hit the road to test their mettle against the Detroit Pistons in an NBA Cup quarterfinal showdown.",
+        midDesc: "The defending champion Boston Celtics hit the road to test their mettle against the Detroit Pistons in the NBA Cup Quarterfinals. Both squads enter this Little Caesars Arena showdown with 14 wins.",
+        paidDesc: "The defending champion Boston Celtics hit the road to test their mettle against the Detroit Pistons in the NBA Cup Quarterfinals at Little Caesars Arena. Both 14-win squads clash for a spot in the next round."
+      },
+      {
+        ch: "1004", team: "Portland Trail Blazers", abbr: "POR", accent: "#0f766e",
+        logo: "https://a.espncdn.com/i/teamlogos/nba/500-dark/por.png",
+        title: "NBA Basketball", sub: "Utah Jazz @ Portland Trail Blazers",
+        time: "Thu Dec 3 · 10:00 PM ET", mins: 150, country: "US", stars: 3,
+        label: "NBA Regular Season", venue: "Moda Center · Portland, OR",
+        tier: "Reuse",
+        tools: "Saved Long-Term Memory (0 AI calls)",
+        review: "Reused unchanged verified description ($0.00)",
+        regularDesc: "NBA. Utah Jazz (5-17) visit Portland Trail Blazers (14-7) at Moda Center in Portland, OR.",
+        freeDesc: "The Portland Trail Blazers look to protect their top-six conference standing on their home court against a struggling Utah Jazz squad at the Moda Center.",
+        midDesc: "The Portland Trail Blazers look to protect their top-six conference standing on their home court against a struggling Utah Jazz squad at the Moda Center.",
+        paidDesc: "The Portland Trail Blazers look to protect their top-six conference standing on their home court against a struggling Utah Jazz squad at the Moda Center."
+      }
+    ]
+  },
+  epl: {
+    badges: {
+      freeSplit: "40.7s · $0.00",
+      midSplit: "35.6s · $0.066/run",
+      paidSplit: "60.4s · $0.114/run",
+      midSingle: "$0.066/run (~378 runs / $25)",
+      paidSingle: "$0.114/run (~219 runs / $25)",
+      midCostShort: "$0.066/run",
+      paidCostShort: "$0.114/run"
+    },
+    metricsByMode: {
+      regular: [
+        { k: "Guide Mode", v: "No-AI (Standard Template)" },
+        { k: "AI Calls / Tokens", v: "0 calls · 0 tokens" },
+        { k: "Run Speed", v: "1.3s (Offline-Capable)" },
+        { k: "Actual Spend", v: "$0.00 / $25.00 Budget" }
+      ],
+      free: [
+        { k: "Tier 1 — Fast Free", v: "gemini-3.5-flash-lite (Free Key)" },
+        { k: "RAG Token Savings", v: "97.1% (128 Articles Indexed)" },
+        { k: "Speed / Tokens", v: "40.7s · 6,948 tokens (7 calls)" },
+        { k: "Actual Spend", v: "$0.00 (Unlimited Free Runs)" }
+      ],
+      mid: [
+        { k: "Tier 2 — Mid Paid", v: "gemini-4-hydrogen (Live Paid Run)" },
+        { k: "Measured Run Cost", v: "$0.06597 (~378 runs / $25)" },
+        { k: "vs. Flagship Neon", v: "42% Cheaper · 41% Faster (35.6s)" },
+        { k: "Prepaid Balance", v: "$1.67 / $25.00 ($23.33 left)" }
+      ],
+      paid: [
+        { k: "Tier 3 — Flagship Paid", v: "gemini-4-neon (Live Paid Run)" },
+        { k: "Measured Run Cost", v: "$0.11378 (3-Tier Hybrid: $0.0939)" },
+        { k: "Latency / Tokens", v: "60.4s · 11,413 tokens (5 calls)" },
+        { k: "Prepaid Balance", v: "$1.67 / $25.00 ($23.33 left)" }
+      ],
+      split: [
+        { k: "4-Way Live Compare", v: "No-AI · Free · Mid Paid · Flagship" },
+        { k: "Cost per Live Run", v: "$0.00 Free · $0.066 Mid · $0.114 Top" },
+        { k: "Best Value Finding", v: "G4 Hydrogen = 42% cheaper, faster" },
+        { k: "Actual Total Spent", v: "$1.67 / $25.00 ($23.33 remaining)" }
+      ]
+    },
+    channels: [
+      {
+        ch: "1101", team: "Chelsea", abbr: "CHE", accent: "#1d4ed8",
+        logo: "https://a.espncdn.com/i/teamlogos/soccer/500-dark/363.png",
+        title: "Premier League Soccer", sub: "Liverpool @ Chelsea",
+        time: "Sat Dec 5 · 7:30 AM ET", mins: 130, country: "GB", stars: 5,
+        label: "Premier League · Big Six Clash", venue: "Stamford Bridge · London",
+        tier: "Deep",
+        tools: "Live ESPN News (RAG), Injury Report, Official Rosters & Standings",
+        review: "Editor approved (roster-grounded + automated format checks)",
+        regularDesc: "Premier League. Liverpool (7-4-2) visit Chelsea (6-1-6) at Stamford Bridge in London.",
+        freeDesc: "Title implications hang in the balance as Chelsea hosts Liverpool at Stamford Bridge for a marquee clash. Chelsea relies on goal leader Morgan Rogers to overcome a formidable Liverpool side anchored by goal leader Alexander Isak.",
+        midDesc: "Xabi Alonso's Chelsea hosts Liverpool at Stamford Bridge with extra intrigue after Liverpool chose Andoni Iraola over Alonso. Alexander Isak fuels Liverpool's title push against Cole Palmer and Morgan Rogers following Chelsea's dramatic comeback win.",
+        paidDesc: "Chelsea boss Xabi Alonso faces the Liverpool side that passed him over as Alexander Isak and the title-chasing visitors storm Stamford Bridge. Fresh off late 2-1 wins, Morgan Rogers and Chelsea look to derail Iraola's Premier League push."
+      },
+      {
+        ch: "1102", team: "Manchester United", abbr: "MUN", accent: "#dc2626",
+        logo: "https://a.espncdn.com/i/teamlogos/soccer/500-dark/360.png",
+        title: "Premier League Soccer", sub: "Coventry City @ Manchester United",
+        time: "Sat Dec 5 · 10:00 AM ET", mins: 130, country: "GB", stars: 4,
+        label: "Premier League", venue: "Old Trafford · Manchester",
+        tier: "Quick",
+        tools: "Automatic News Retrieval (3 matched ESPN articles)",
+        review: "Quality check passed (plain text, verified storyline)",
+        regularDesc: "Premier League. Coventry City (5-0-8) visit Manchester United (1-5-7) at Old Trafford in Manchester.",
+        freeDesc: "Coventry City travels to Old Trafford looking to pull off a stunning upset against Manchester United.",
+        midDesc: "Coventry City visits Old Trafford aiming to pull off an upset against a struggling Manchester United side. Following three straight Premier League defeats, Mauricio Pochettino's squad looks to end its worst start in 105 years.",
+        paidDesc: "Coventry City aims for a Premier League upset at Old Trafford against a reeling Manchester United side. Coming off a third straight league defeat, Mauricio Pochettino's squad looks to rebound from the club's worst start in 105 years."
+      },
+      {
+        ch: "1103", team: "Brentford", abbr: "BRE", accent: "#b91c1c",
+        logo: "https://a.espncdn.com/i/teamlogos/soccer/500-dark/337.png",
+        title: "Premier League Soccer", sub: "Manchester City @ Brentford",
+        time: "Sat Dec 5 · 10:00 AM ET", mins: 130, country: "GB", stars: 4,
+        label: "Premier League", venue: "Gtech Community Stadium · Brentford",
+        tier: "Quick",
+        tools: "Automatic News Retrieval (3 matched ESPN articles)",
+        review: "Quality check passed (plain text, verified storyline)",
+        regularDesc: "Premier League. Manchester City (8-2-3) visit Brentford (5-6-2) at Gtech Community Stadium in Brentford.",
+        freeDesc: "Brentford hosts Manchester City at the Gtech Community Stadium in a high-stakes English Premier League showdown.",
+        midDesc: "Manchester City visits Gtech Community Stadium for a critical Premier League clash with Brentford. Fresh off Dango Ouattara's late equalizer to hold Arsenal, Brentford aims to slow down the visitors as the gap at the top shrinks.",
+        paidDesc: "Manchester City visits the Gtech Community Stadium to take on Brentford in a critical Premier League test. Fresh off Dango Ouattara's late equalizer in a 1-1 draw with leaders Arsenal, Brentford looks to frustrate City on home turf."
+      }
+    ]
+  }
+};
+
+let leagueKey = 'nba';
+let mode = 'split'; // 'regular' | 'free' | 'mid' | 'paid' | 'split'
+let selectedIdx = 0;
+
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tierClass = t => ({ Deep:'pill-deep', Quick:'pill-quick', Reuse:'pill-reuse' }[t] || 'pill-template');
+
+function activeDesc(item) {
+  if (mode === 'regular') return item.regularDesc;
+  if (mode === 'mid') return item.midDesc;
+  if (mode === 'paid') return item.paidDesc;
+  return item.freeDesc;
+}
+
+function render() {
+  const L = LEAGUES[leagueKey];
+  document.getElementById('leagueTabs').innerHTML = [
+    { id:'nba', label:'NBA' }, { id:'epl', label:'Premier League' }
+  ].map(b => `<button class="toggle-btn ${leagueKey===b.id?'active-league':''}" data-l="${b.id}">${b.label}</button>`).join('');
+  document.querySelectorAll('[data-l]').forEach(el => el.onclick = () => { leagueKey = el.dataset.l; selectedIdx = 0; render(); });
+
+  document.getElementById('modeTabs').innerHTML = [
+    { id:'regular', label:'No-AI (Template)', cls:'active-regular' },
+    { id:'free', label:'Tier 1: Free (3.5 Lite)', cls:'active-free' },
+    { id:'mid', label:'Tier 2: Mid (G4 Hydrogen)', cls:'active-mid' },
+    { id:'paid', label:'Tier 3: Flagship (G4 Neon)', cls:'active-paid' },
+    { id:'split', label:'Compare All (4-Way)', cls:'active-split' }
+  ].map(b => `<button class="toggle-btn ${mode===b.id?b.cls:''}" data-m="${b.id}">${b.label}</button>`).join('');
+  document.querySelectorAll('[data-m]').forEach(el => el.onclick = () => { mode = el.dataset.m; render(); });
+
+  const metrics = L.metricsByMode[mode];
+  document.getElementById('metrics').innerHTML = metrics.map(m =>
+    `<div class="metric-card"><div class="metric-k">${esc(m.k)}</div><div class="metric-v">${esc(m.v)}</div></div>`
+  ).join('');
+
+  const B = L.badges;
+  document.getElementById('gridModeTitle').textContent =
+    mode === 'regular' ? 'No-AI Guide (Standard Template · $0.00)'
+    : mode === 'free' ? 'Tier 1: Fast Free (gemini-3.5-flash-lite · $0.00)'
+    : mode === 'mid' ? `Tier 2: Mid Paid (gemini-4-hydrogen · ${B.midCostShort})`
+    : mode === 'paid' ? `Tier 3: Flagship Paid (gemini-4-neon · ${B.paidCostShort})`
+    : 'Click any game to compare No-AI vs. all 3 AI tiers side by side';
+
+  const tileCls = mode === 'regular' ? 'tile-regular' : mode === 'mid' ? 'tile-mid' : mode === 'paid' ? 'tile-paid' : 'tile-free';
+
+  document.getElementById('channelList').innerHTML = L.channels.map((ch, idx) => {
+    const isReuse = ch.tier === 'Reuse';
+    const pillHtml = mode === 'regular'
+      ? `<span class="pill pill-template">No-AI</span>`
+      : isReuse
+        ? `<span class="pill pill-reuse">Saved Memory · $0.00</span>`
+        : mode === 'mid'
+          ? `<span class="pill pill-mid">G4 Hydrogen</span>`
+          : mode === 'paid'
+            ? `<span class="pill pill-paid">G4 Neon</span>`
+            : `<span class="pill ${tierClass(ch.tier)}">${esc(ch.tier)}</span>`;
+    return `
+      <div class="channel-row ${idx===selectedIdx?'selected':''}" data-idx="${idx}">
+        <div class="ch-cell">
+          <span class="ch-num">${esc(ch.ch)}</span>
+          <div class="ch-logo" style="background:${ch.accent}">
+            <img src="${esc(ch.logo)}" alt="" onerror="this.remove();" />
+            <span>${esc(ch.abbr)}</span>
+          </div>
+          <div class="ch-name">${esc(ch.team)}</div>
+        </div>
+        <div class="prog-cell">
+          <div class="prog-tile ${tileCls}">
+            <div class="prog-top">
+              <span class="pill pill-live">LIVE</span>
+              <span class="prog-title">${esc(ch.sub)}</span>
+              ${pillHtml}
+              <span class="prog-time">${esc(ch.time)}</span>
+            </div>
+            <p class="prog-desc">${esc(activeDesc(ch))}</p>
+          </div>
+        </div>
+      </div>`;
+  }).join('');
+  document.querySelectorAll('[data-idx]').forEach(el => el.onclick = () => { selectedIdx = Number(el.dataset.idx); render(); });
+
+  const item = L.channels[selectedIdx];
+  const stars = '★'.repeat(item.stars) + '☆'.repeat(5 - item.stars);
+
+  const isItemReuse = item.tier === 'Reuse';
+  let descBlock = '';
+  if (mode === 'split') {
+    descBlock = `
+      <div class="desc-box">
+        <div class="desc-label"><span>0. No-AI · Standard Template</span><span class="pill pill-template">0 tok · $0.00</span></div>
+        <p class="desc-text">${esc(item.regularDesc)}</p>
+      </div>
+      <div class="desc-box free-box">
+        <div class="desc-label"><span>1. Tier 1 Free · gemini-3.5-flash-lite</span><span class="pill ${tierClass(item.tier)}">${isItemReuse ? 'Saved Memory · $0.00' : esc(B.freeSplit)}</span></div>
+        <p class="desc-text">${esc(item.freeDesc)}</p>
+      </div>
+      <div class="desc-box mid-box">
+        <div class="desc-label"><span>2. Tier 2 Mid Paid · gemini-4-hydrogen</span><span class="pill ${isItemReuse ? 'pill-reuse' : 'pill-mid'}">${isItemReuse ? 'Saved Memory · $0.00' : esc(B.midSplit)}</span></div>
+        <p class="desc-text">${esc(item.midDesc)}</p>
+      </div>
+      <div class="desc-box paid-box">
+        <div class="desc-label"><span>3. Tier 3 Flagship Paid · gemini-4-neon</span><span class="pill ${isItemReuse ? 'pill-reuse' : 'pill-paid'}">${isItemReuse ? 'Saved Memory · $0.00' : esc(B.paidSplit)}</span></div>
+        <p class="desc-text">${esc(item.paidDesc)}</p>
+      </div>`;
+  } else if (mode === 'regular') {
+    descBlock = `
+      <div class="desc-box">
+        <div class="desc-label"><span>No-AI · Standard Template</span><span class="pill pill-template">0 tokens · $0.00</span></div>
+        <p class="desc-text">${esc(item.regularDesc)}</p>
+      </div>`;
+  } else if (mode === 'free') {
+    descBlock = `
+      <div class="desc-box free-box">
+        <div class="desc-label"><span>${isItemReuse ? 'Saved Memory Reuse' : 'Tier 1 Free · gemini-3.5-flash-lite'}</span><span class="pill ${tierClass(item.tier)}">${esc(item.tier)} · $0.00</span></div>
+        <p class="desc-text">${esc(item.freeDesc)}</p>
+      </div>`;
+  } else if (mode === 'mid') {
+    descBlock = `
+      <div class="desc-box mid-box">
+        <div class="desc-label"><span>${isItemReuse ? 'Saved Memory Reuse (Skips Paid AI)' : 'Tier 2 Mid Paid · gemini-4-hydrogen'}</span><span class="pill ${isItemReuse ? 'pill-reuse' : 'pill-mid'}">${isItemReuse ? '0 tok · $0.00' : esc(B.midSingle)}</span></div>
+        <p class="desc-text">${esc(item.midDesc)}</p>
+      </div>`;
+  } else {
+    descBlock = `
+      <div class="desc-box paid-box">
+        <div class="desc-label"><span>${isItemReuse ? 'Saved Memory Reuse (Skips Paid AI)' : 'Tier 3 Flagship Paid · gemini-4-neon'}</span><span class="pill ${isItemReuse ? 'pill-reuse' : 'pill-paid'}">${isItemReuse ? '0 tok · $0.00' : esc(B.paidSingle)}</span></div>
+        <p class="desc-text">${esc(item.paidDesc)}</p>
+      </div>`;
+  }
+
+  const activeModelText = mode === 'regular'
+    ? 'None (Template · $0.00)'
+    : isItemReuse && mode !== 'split'
+      ? 'Saved Memory · Free ($0.00, 0 tokens)'
+      : mode === 'mid'
+        ? `gemini-4-hydrogen · Mid Paid (${B.midCostShort})`
+        : mode === 'paid'
+          ? `gemini-4-neon · Flagship Paid (${B.paidCostShort})`
+          : mode === 'free'
+            ? 'gemini-3.5-flash-lite · Free ($0.00)'
+            : (isItemReuse ? 'Saved Memory ($0.00 across all AI modes)' : 'Template vs. 3.5 Lite vs. G4 Hydrogen vs. G4 Neon');
+
+  const activeToolsText = mode === 'regular' ? 'Standard ESPN schedule template (No AI)' : item.tools;
+
+  document.getElementById('detailPanel').innerHTML = `
+    <div class="detail-head">
+      <div class="detail-channel">CH ${esc(item.ch)} · ${esc(item.team)}</div>
+      <h2>${esc(item.title)}</h2>
+      <div class="detail-sub">${esc(item.sub)}</div>
+      <div class="badges">
+        <span class="pill pill-live">LIVE</span>
+        <span class="pill pill-new">NEW</span>
+        <span class="pill pill-hd">HDTV · 16:9</span>
+        <span class="pill pill-template">${esc(item.label)}</span>
+      </div>
+      <div class="meta-line">${esc(item.time)} · ${item.mins} min · ${esc(item.venue)}</div>
+    </div>
+    <div class="detail-body">
+      ${descBlock}
+      <div class="prov-grid">
+        <div class="prov-item"><div class="prov-k">Desk Tier</div><div class="prov-v">${mode==='regular'?'Standard Template':esc(item.tier)}</div></div>
+        <div class="prov-item"><div class="prov-k">Model &amp; Billing</div><div class="prov-v">${esc(activeModelText)}</div></div>
+        <div class="prov-item" style="grid-column:span 2"><div class="prov-k">Data Sources &amp; RAG</div><div class="prov-v">${esc(activeToolsText)}</div></div>
+        <div class="prov-item" style="grid-column:span 2"><div class="prov-k">Quality Check</div><div class="prov-v">${mode==='regular'?'Standard TV guide template':esc(item.review)}</div></div>
+      </div>
+      <div class="footer-meta"><span>Country: ${esc(item.country)} · English</span><span>${stars} (${item.stars}/5)</span></div>
+    </div>`;
+}
+render();
+</script>
+</body>
+</html>
