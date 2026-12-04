@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261204034812 +0000" generator-info-name="epgxmltv-ai-nba/1.0">
+<tv date="20261204160436 +0000" generator-info-name="epgxmltv-ai-nba/1.0">
   <channel id="NBA-AtlantaHawks.us">
     <display-name>Atlanta Hawks</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/nba/500-dark/atl.png" />
@@ -123,7 +123,7 @@
   <programme start="20261205000000 +0000" stop="20261205023000 +0000" channel="NBA-Philadelphia76ers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Philadelphia 76ers @ Atlanta Hawks</sub-title>
-    <desc lang="en">Joel Embiid and the first-place Philadelphia 76ers travel to take on the Atlanta Hawks in a high-stakes NBA Cup Quarterfinals showdown.</desc>
+    <desc lang="en">Tyrese Maxey and the first-place Philadelphia 76ers visit the Atlanta Hawks in a high-stakes NBA Cup showdown, with Joel Embiid and LeBron James off the injury report. All-around leader Jalen Johnson looks to snap Atlanta's two-game skid at home.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -160,7 +160,7 @@
   <programme start="20261205000000 +0000" stop="20261205023000 +0000" channel="NBA-AtlantaHawks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Philadelphia 76ers @ Atlanta Hawks</sub-title>
-    <desc lang="en">Joel Embiid and the first-place Philadelphia 76ers travel to take on the Atlanta Hawks in a high-stakes NBA Cup Quarterfinals showdown.</desc>
+    <desc lang="en">Tyrese Maxey and the first-place Philadelphia 76ers visit the Atlanta Hawks in a high-stakes NBA Cup showdown, with Joel Embiid and LeBron James off the injury report. All-around leader Jalen Johnson looks to snap Atlanta's two-game skid at home.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -197,7 +197,7 @@
   <programme start="20261205023000 +0000" stop="20261205050000 +0000" channel="NBA-SanAntonioSpurs.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ Dallas Mavericks</sub-title>
-    <desc lang="en">Victor Wembanyama and the top-seeded San Antonio Spurs visit Kyrie Irving and the Dallas Mavericks for a high-stakes NBA Cup Quarterfinals in-state rivalry clash.</desc>
+    <desc lang="en">The West-leading San Antonio Spurs bring an 18-5 record into American Airlines Center to face the 12-9 Dallas Mavericks in an NBA Cup quarterfinal. Fresh off a win over Toronto, San Antonio looks to stay sharp in this in-state showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -234,7 +234,7 @@
   <programme start="20261205023000 +0000" stop="20261205050000 +0000" channel="NBA-DallasMavericks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ Dallas Mavericks</sub-title>
-    <desc lang="en">Victor Wembanyama and the top-seeded San Antonio Spurs visit Kyrie Irving and the Dallas Mavericks for a high-stakes NBA Cup Quarterfinals in-state rivalry clash.</desc>
+    <desc lang="en">The West-leading San Antonio Spurs bring an 18-5 record into American Airlines Center to face the 12-9 Dallas Mavericks in an NBA Cup quarterfinal. Fresh off a win over Toronto, San Antonio looks to stay sharp in this in-state showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -271,7 +271,7 @@
   <programme start="20261206003000 +0000" stop="20261206030000 +0000" channel="NBA-BostonCeltics.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Boston Celtics @ Detroit Pistons</sub-title>
-    <desc lang="en">The Boston Celtics take their championship pedigree on the road to face the Detroit Pistons in an NBA Cup quarterfinal matchup at Little Caesars Arena.</desc>
+    <desc lang="en">Jayson Tatum and the Boston Celtics visit the shorthanded Detroit Pistons in the NBA Cup Quarterfinals with a semifinals berth at stake. Both surging East foes carry two-game winning streaks, though Detroit must rally without Cade Cunningham and Jalen Duren.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -308,7 +308,7 @@
   <programme start="20261206003000 +0000" stop="20261206030000 +0000" channel="NBA-DetroitPistons.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Boston Celtics @ Detroit Pistons</sub-title>
-    <desc lang="en">The Boston Celtics take their championship pedigree on the road to face the Detroit Pistons in an NBA Cup quarterfinal matchup at Little Caesars Arena.</desc>
+    <desc lang="en">Jayson Tatum and the Boston Celtics visit the shorthanded Detroit Pistons in the NBA Cup Quarterfinals with a semifinals berth at stake. Both surging East foes carry two-game winning streaks, though Detroit must rally without Cade Cunningham and Jalen Duren.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -345,7 +345,7 @@
   <programme start="20261206030000 +0000" stop="20261206053000 +0000" channel="NBA-MemphisGrizzlies.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Memphis Grizzlies @ Portland Trail Blazers</sub-title>
-    <desc lang="en">The Memphis Grizzlies head northwest to battle the Portland Trail Blazers in a high-stakes NBA Cup Quarterfinals showdown at the Moda Center.</desc>
+    <desc lang="en">The Memphis Grizzlies and Portland Trail Blazers clash out West in an NBA Cup quarterfinal matchup at the Moda Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -382,7 +382,7 @@
   <programme start="20261206030000 +0000" stop="20261206053000 +0000" channel="NBA-PortlandTrailBlazers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Memphis Grizzlies @ Portland Trail Blazers</sub-title>
-    <desc lang="en">The Memphis Grizzlies head northwest to battle the Portland Trail Blazers in a high-stakes NBA Cup Quarterfinals showdown at the Moda Center.</desc>
+    <desc lang="en">The Memphis Grizzlies and Portland Trail Blazers clash out West in an NBA Cup quarterfinal matchup at the Moda Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -489,7 +489,7 @@
   <programme start="20261206220000 +0000" stop="20261207003000 +0000" channel="NBA-MilwaukeeBucks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ Utah Jazz</sub-title>
-    <desc lang="en">Kyle Kuzma and the Milwaukee Bucks travel to face the Utah Jazz at the Delta Center in an NBA regular-season matchup.</desc>
+    <desc lang="en">The Milwaukee Bucks hit the road to take on the Utah Jazz in Salt Lake City for an interconference regular-season matchup.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -524,7 +524,7 @@
   <programme start="20261206220000 +0000" stop="20261207003000 +0000" channel="NBA-UtahJazz.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ Utah Jazz</sub-title>
-    <desc lang="en">Kyle Kuzma and the Milwaukee Bucks travel to face the Utah Jazz at the Delta Center in an NBA regular-season matchup.</desc>
+    <desc lang="en">The Milwaukee Bucks hit the road to take on the Utah Jazz in Salt Lake City for an interconference regular-season matchup.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -559,7 +559,7 @@
   <programme start="20261206230000 +0000" stop="20261207013000 +0000" channel="NBA-OrlandoMagic.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Orlando Magic @ Cleveland Cavaliers</sub-title>
-    <desc lang="en">The Orlando Magic travel to take on the Cleveland Cavaliers in an Eastern Conference matchup. Both teams look to secure a crucial win on the road to the playoffs.</desc>
+    <desc lang="en">Fresh off a win that snapped their recent slide, the Cleveland Cavaliers host the Orlando Magic in an Eastern Conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -594,7 +594,7 @@
   <programme start="20261206230000 +0000" stop="20261207013000 +0000" channel="NBA-ClevelandCavaliers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Orlando Magic @ Cleveland Cavaliers</sub-title>
-    <desc lang="en">The Orlando Magic travel to take on the Cleveland Cavaliers in an Eastern Conference matchup. Both teams look to secure a crucial win on the road to the playoffs.</desc>
+    <desc lang="en">Fresh off a win that snapped their recent slide, the Cleveland Cavaliers host the Orlando Magic in an Eastern Conference showdown.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -629,7 +629,7 @@
   <programme start="20261206230000 +0000" stop="20261207013000 +0000" channel="NBA-WashingtonWizards.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Washington Wizards @ New York Knicks</sub-title>
-    <desc lang="en">The Washington Wizards travel to take on the New York Knicks at Madison Square Garden for an exciting NBA regular season matchup.</desc>
+    <desc lang="en">The New York Knicks host the Washington Wizards at Madison Square Garden as both squads battle for momentum in the regular season.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -664,7 +664,7 @@
   <programme start="20261206230000 +0000" stop="20261207013000 +0000" channel="NBA-NewYorkKnicks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Washington Wizards @ New York Knicks</sub-title>
-    <desc lang="en">The Washington Wizards travel to take on the New York Knicks at Madison Square Garden for an exciting NBA regular season matchup.</desc>
+    <desc lang="en">The New York Knicks host the Washington Wizards at Madison Square Garden as both squads battle for momentum in the regular season.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -769,7 +769,7 @@
   <programme start="20261207000000 +0000" stop="20261207023000 +0000" channel="NBA-LosAngelesLakers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Los Angeles Lakers @ Oklahoma City Thunder</sub-title>
-    <desc lang="en">The Los Angeles Lakers travel to Oklahoma City to take on the Oklahoma City Thunder in a high-stakes regular season NBA matchup.</desc>
+    <desc lang="en">The Los Angeles Lakers travel to take on the Oklahoma City Thunder in a compelling Western Conference matchup at Paycom Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -804,7 +804,7 @@
   <programme start="20261207000000 +0000" stop="20261207023000 +0000" channel="NBA-OklahomaCityThunder.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Los Angeles Lakers @ Oklahoma City Thunder</sub-title>
-    <desc lang="en">The Los Angeles Lakers travel to Oklahoma City to take on the Oklahoma City Thunder in a high-stakes regular season NBA matchup.</desc>
+    <desc lang="en">The Los Angeles Lakers travel to take on the Oklahoma City Thunder in a compelling Western Conference matchup at Paycom Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -839,7 +839,7 @@
   <programme start="20261207020000 +0000" stop="20261207043000 +0000" channel="NBA-SacramentoKings.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Sacramento Kings @ Denver Nuggets</sub-title>
-    <desc lang="en">NBA. Sacramento Kings (2-19) visit Denver Nuggets (11-9) at Ball Arena in Denver, CO.</desc>
+    <desc lang="en">Following a coaching change after their 2-19 start, the Sacramento Kings travel to Ball Arena to take on the Denver Nuggets in regular season NBA action.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -874,7 +874,7 @@
   <programme start="20261207020000 +0000" stop="20261207043000 +0000" channel="NBA-DenverNuggets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Sacramento Kings @ Denver Nuggets</sub-title>
-    <desc lang="en">NBA. Sacramento Kings (2-19) visit Denver Nuggets (11-9) at Ball Arena in Denver, CO.</desc>
+    <desc lang="en">Following a coaching change after their 2-19 start, the Sacramento Kings travel to Ball Arena to take on the Denver Nuggets in regular season NBA action.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -909,7 +909,7 @@
   <programme start="20261208000000 +0000" stop="20261208023000 +0000" channel="NBA-MiamiHeat.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Miami Heat @ Indiana Pacers</sub-title>
-    <desc lang="en">The Miami Heat hit the road to take on the Indiana Pacers in an Eastern Conference matchup at Gainbridge Fieldhouse.</desc>
+    <desc lang="en">The Miami Heat head on the road to take on the Indiana Pacers in a high-stakes basketball showdown. Bam Adebayo and the Heat look to keep their momentum rolling against the Pacers at Gainbridge Fieldhouse.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -944,7 +944,7 @@
   <programme start="20261208000000 +0000" stop="20261208023000 +0000" channel="NBA-IndianaPacers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Miami Heat @ Indiana Pacers</sub-title>
-    <desc lang="en">The Miami Heat hit the road to take on the Indiana Pacers in an Eastern Conference matchup at Gainbridge Fieldhouse.</desc>
+    <desc lang="en">The Miami Heat head on the road to take on the Indiana Pacers in a high-stakes basketball showdown. Bam Adebayo and the Heat look to keep their momentum rolling against the Pacers at Gainbridge Fieldhouse.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1049,7 +1049,7 @@
   <programme start="20261208010000 +0000" stop="20261208033000 +0000" channel="NBA-BrooklynNets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Brooklyn Nets @ Chicago Bulls</sub-title>
-    <desc lang="en">The Brooklyn Nets hit the road to take on the Chicago Bulls in an Eastern Conference matchup at the United Center.</desc>
+    <desc lang="en">The Brooklyn Nets hit the road to take on the Chicago Bulls at the United Center in an Eastern Conference regular-season matchup.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1084,7 +1084,7 @@
   <programme start="20261208010000 +0000" stop="20261208033000 +0000" channel="NBA-ChicagoBulls.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Brooklyn Nets @ Chicago Bulls</sub-title>
-    <desc lang="en">The Brooklyn Nets hit the road to take on the Chicago Bulls in an Eastern Conference matchup at the United Center.</desc>
+    <desc lang="en">The Brooklyn Nets hit the road to take on the Chicago Bulls at the United Center in an Eastern Conference regular-season matchup.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1119,7 +1119,7 @@
   <programme start="20261208010000 +0000" stop="20261208033000 +0000" channel="NBA-GoldenStateWarriors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ New Orleans Pelicans</sub-title>
-    <desc lang="en">The Golden State Warriors hit the road to take on the New Orleans Pelicans in an exciting NBA regular season matchup at the Smoothie King Center.</desc>
+    <desc lang="en">The Golden State Warriors travel to the Smoothie King Center to take on the New Orleans Pelicans in NBA regular season action.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1154,7 +1154,7 @@
   <programme start="20261208010000 +0000" stop="20261208033000 +0000" channel="NBA-NewOrleansPelicans.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ New Orleans Pelicans</sub-title>
-    <desc lang="en">The Golden State Warriors hit the road to take on the New Orleans Pelicans in an exciting NBA regular season matchup at the Smoothie King Center.</desc>
+    <desc lang="en">The Golden State Warriors travel to the Smoothie King Center to take on the New Orleans Pelicans in NBA regular season action.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1166,6 +1166,146 @@
     <keyword lang="en">New Orleans Pelicans</keyword>
     <keyword lang="en">Smoothie King Center</keyword>
     <keyword lang="en">New Orleans</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211000000 +0000" stop="20261211023000 +0000" channel="NBA-ChicagoBulls.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Chicago Bulls @ Orlando Magic</sub-title>
+    <desc lang="en">NBA. Chicago Bulls (8-13) visit Orlando Magic (10-10) at Kia Center in Orlando, FL.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Chicago Bulls</keyword>
+    <keyword lang="en">Orlando Magic</keyword>
+    <keyword lang="en">Kia Center</keyword>
+    <keyword lang="en">Orlando</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211000000 +0000" stop="20261211023000 +0000" channel="NBA-OrlandoMagic.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Chicago Bulls @ Orlando Magic</sub-title>
+    <desc lang="en">NBA. Chicago Bulls (8-13) visit Orlando Magic (10-10) at Kia Center in Orlando, FL.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Chicago Bulls</keyword>
+    <keyword lang="en">Orlando Magic</keyword>
+    <keyword lang="en">Kia Center</keyword>
+    <keyword lang="en">Orlando</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211000000 +0000" stop="20261211023000 +0000" channel="NBA-IndianaPacers.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Indiana Pacers @ Washington Wizards</sub-title>
+    <desc lang="en">NBA. Indiana Pacers (8-14) visit Washington Wizards (7-15) at Capital One Arena in Washington, DC.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Indiana Pacers</keyword>
+    <keyword lang="en">Washington Wizards</keyword>
+    <keyword lang="en">Capital One Arena</keyword>
+    <keyword lang="en">Washington</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211000000 +0000" stop="20261211023000 +0000" channel="NBA-WashingtonWizards.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Indiana Pacers @ Washington Wizards</sub-title>
+    <desc lang="en">NBA. Indiana Pacers (8-14) visit Washington Wizards (7-15) at Capital One Arena in Washington, DC.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Indiana Pacers</keyword>
+    <keyword lang="en">Washington Wizards</keyword>
+    <keyword lang="en">Capital One Arena</keyword>
+    <keyword lang="en">Washington</keyword>
     <language>English</language>
     <length units="minutes">150</length>
     <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
@@ -1256,10 +1396,10 @@
       <value>2/5</value>
     </star-rating>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211023000 +0000" channel="NBA-ChicagoBulls.us">
+  <programme start="20261211003000 +0000" stop="20261211030000 +0000" channel="NBA-ClevelandCavaliers.us">
     <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Chicago Bulls @ Orlando Magic</sub-title>
-    <desc lang="en">The Chicago Bulls hit the road to take on the Orlando Magic at the Kia Center in an Eastern Conference matchup.</desc>
+    <sub-title lang="en">Cleveland Cavaliers @ Miami Heat</sub-title>
+    <desc lang="en">NBA. Cleveland Cavaliers (10-12) visit Miami Heat (14-7) at Kaseya Center in Miami, FL.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1267,10 +1407,10 @@
     <category lang="en">Basketball</category>
     <category lang="en">NBA</category>
     <category lang="en">HD</category>
-    <keyword lang="en">Chicago Bulls</keyword>
-    <keyword lang="en">Orlando Magic</keyword>
-    <keyword lang="en">Kia Center</keyword>
-    <keyword lang="en">Orlando</keyword>
+    <keyword lang="en">Cleveland Cavaliers</keyword>
+    <keyword lang="en">Miami Heat</keyword>
+    <keyword lang="en">Kaseya Center</keyword>
+    <keyword lang="en">Miami</keyword>
     <language>English</language>
     <length units="minutes">150</length>
     <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
@@ -1291,10 +1431,10 @@
       <value>2/5</value>
     </star-rating>
   </programme>
-  <programme start="20261211000000 +0000" stop="20261211023000 +0000" channel="NBA-OrlandoMagic.us">
+  <programme start="20261211003000 +0000" stop="20261211030000 +0000" channel="NBA-MiamiHeat.us">
     <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Chicago Bulls @ Orlando Magic</sub-title>
-    <desc lang="en">The Chicago Bulls hit the road to take on the Orlando Magic at the Kia Center in an Eastern Conference matchup.</desc>
+    <sub-title lang="en">Cleveland Cavaliers @ Miami Heat</sub-title>
+    <desc lang="en">NBA. Cleveland Cavaliers (10-12) visit Miami Heat (14-7) at Kaseya Center in Miami, FL.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1302,80 +1442,10 @@
     <category lang="en">Basketball</category>
     <category lang="en">NBA</category>
     <category lang="en">HD</category>
-    <keyword lang="en">Chicago Bulls</keyword>
-    <keyword lang="en">Orlando Magic</keyword>
-    <keyword lang="en">Kia Center</keyword>
-    <keyword lang="en">Orlando</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261211000000 +0000" stop="20261211023000 +0000" channel="NBA-IndianaPacers.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Indiana Pacers @ Washington Wizards</sub-title>
-    <desc lang="en">The Indiana Pacers travel to the nation's capital to face the Washington Wizards in an exciting regular season matchup at Capital One Arena.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Indiana Pacers</keyword>
-    <keyword lang="en">Washington Wizards</keyword>
-    <keyword lang="en">Capital One Arena</keyword>
-    <keyword lang="en">Washington</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261211000000 +0000" stop="20261211023000 +0000" channel="NBA-WashingtonWizards.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Indiana Pacers @ Washington Wizards</sub-title>
-    <desc lang="en">The Indiana Pacers travel to the nation's capital to face the Washington Wizards in an exciting regular season matchup at Capital One Arena.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Indiana Pacers</keyword>
-    <keyword lang="en">Washington Wizards</keyword>
-    <keyword lang="en">Capital One Arena</keyword>
-    <keyword lang="en">Washington</keyword>
+    <keyword lang="en">Cleveland Cavaliers</keyword>
+    <keyword lang="en">Miami Heat</keyword>
+    <keyword lang="en">Kaseya Center</keyword>
+    <keyword lang="en">Miami</keyword>
     <language>English</language>
     <length units="minutes">150</length>
     <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
@@ -1446,76 +1516,6 @@
     <keyword lang="en">Brooklyn Nets</keyword>
     <keyword lang="en">Barclays Center</keyword>
     <keyword lang="en">Brooklyn</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261211003000 +0000" stop="20261211030000 +0000" channel="NBA-ClevelandCavaliers.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Cleveland Cavaliers @ Miami Heat</sub-title>
-    <desc lang="en">The Miami Heat host the Cleveland Cavaliers at the Kaseya Center as both teams clash in an exciting NBA regular season matchup.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Cleveland Cavaliers</keyword>
-    <keyword lang="en">Miami Heat</keyword>
-    <keyword lang="en">Kaseya Center</keyword>
-    <keyword lang="en">Miami</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261211003000 +0000" stop="20261211030000 +0000" channel="NBA-MiamiHeat.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Cleveland Cavaliers @ Miami Heat</sub-title>
-    <desc lang="en">The Miami Heat host the Cleveland Cavaliers at the Kaseya Center as both teams clash in an exciting NBA regular season matchup.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Cleveland Cavaliers</keyword>
-    <keyword lang="en">Miami Heat</keyword>
-    <keyword lang="en">Kaseya Center</keyword>
-    <keyword lang="en">Miami</keyword>
     <language>English</language>
     <length units="minutes">150</length>
     <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
@@ -1676,80 +1676,10 @@
       <value>2/5</value>
     </star-rating>
   </programme>
-  <programme start="20261211030000 +0000" stop="20261211053000 +0000" channel="NBA-DenverNuggets.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Denver Nuggets @ Golden State Warriors</sub-title>
-    <desc lang="en">The Golden State Warriors host the Denver Nuggets for an exciting Western Conference showdown at Chase Center.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Denver Nuggets</keyword>
-    <keyword lang="en">Golden State Warriors</keyword>
-    <keyword lang="en">Chase Center</keyword>
-    <keyword lang="en">San Francisco</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261211030000 +0000" stop="20261211053000 +0000" channel="NBA-GoldenStateWarriors.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Denver Nuggets @ Golden State Warriors</sub-title>
-    <desc lang="en">The Golden State Warriors host the Denver Nuggets for an exciting Western Conference showdown at Chase Center.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Denver Nuggets</keyword>
-    <keyword lang="en">Golden State Warriors</keyword>
-    <keyword lang="en">Chase Center</keyword>
-    <keyword lang="en">San Francisco</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
   <programme start="20261211030000 +0000" stop="20261211053000 +0000" channel="NBA-UtahJazz.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Utah Jazz @ Los Angeles Lakers</sub-title>
-    <desc lang="en">The Utah Jazz hit the road to take on the Los Angeles Lakers in regular season NBA action at crypto.com Arena.</desc>
+    <desc lang="en">NBA. Utah Jazz (5-18) visit Los Angeles Lakers (17-5) at crypto.com Arena in Los Angeles, CA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1784,7 +1714,7 @@
   <programme start="20261211030000 +0000" stop="20261211053000 +0000" channel="NBA-LosAngelesLakers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Utah Jazz @ Los Angeles Lakers</sub-title>
-    <desc lang="en">The Utah Jazz hit the road to take on the Los Angeles Lakers in regular season NBA action at crypto.com Arena.</desc>
+    <desc lang="en">NBA. Utah Jazz (5-18) visit Los Angeles Lakers (17-5) at crypto.com Arena in Los Angeles, CA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1819,7 +1749,7 @@
   <programme start="20261211030000 +0000" stop="20261211053000 +0000" channel="NBA-MinnesotaTimberwolves.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Minnesota Timberwolves @ Sacramento Kings</sub-title>
-    <desc lang="en">The Minnesota Timberwolves hit the road to take on the Sacramento Kings in a Western Conference matchup.</desc>
+    <desc lang="en">NBA. Minnesota Timberwolves (17-6) visit Sacramento Kings (2-19) at Golden 1 Center in Sacramento, CA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1854,7 +1784,7 @@
   <programme start="20261211030000 +0000" stop="20261211053000 +0000" channel="NBA-SacramentoKings.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Minnesota Timberwolves @ Sacramento Kings</sub-title>
-    <desc lang="en">The Minnesota Timberwolves hit the road to take on the Sacramento Kings in a Western Conference matchup.</desc>
+    <desc lang="en">NBA. Minnesota Timberwolves (17-6) visit Sacramento Kings (2-19) at Golden 1 Center in Sacramento, CA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1866,6 +1796,76 @@
     <keyword lang="en">Sacramento Kings</keyword>
     <keyword lang="en">Golden 1 Center</keyword>
     <keyword lang="en">Sacramento</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211030000 +0000" stop="20261211053000 +0000" channel="NBA-DenverNuggets.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Denver Nuggets @ Golden State Warriors</sub-title>
+    <desc lang="en">The Golden State Warriors host the Denver Nuggets in a premier Western Conference matchup at the Chase Center. Both teams battle to climb the standings in this high-stakes regular-season showdown.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Denver Nuggets</keyword>
+    <keyword lang="en">Golden State Warriors</keyword>
+    <keyword lang="en">Chase Center</keyword>
+    <keyword lang="en">San Francisco</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261211030000 +0000" stop="20261211053000 +0000" channel="NBA-GoldenStateWarriors.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Denver Nuggets @ Golden State Warriors</sub-title>
+    <desc lang="en">The Golden State Warriors host the Denver Nuggets in a premier Western Conference matchup at the Chase Center. Both teams battle to climb the standings in this high-stakes regular-season showdown.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Denver Nuggets</keyword>
+    <keyword lang="en">Golden State Warriors</keyword>
+    <keyword lang="en">Chase Center</keyword>
+    <keyword lang="en">San Francisco</keyword>
     <language>English</language>
     <length units="minutes">150</length>
     <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
