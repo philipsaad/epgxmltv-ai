@@ -1,10 +1,10 @@
 {
   "401879216": {
-    "fingerprint": "EBA06B91B03B3CD6",
+    "fingerprint": "04E21A5C19FAD45D",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T16:05:42.7244066+00:00",
-    "desc": "AFC Bournemouth returns to the Vitality Stadium to host Hull City in an intriguing English Premier League mid-table battle."
+    "generatedUtc": "2026-12-05T14:55:02.7915473+00:00",
+    "desc": "Hull City looks to secure an upset away against AFC Bournemouth in this opening fixture at Vitality Stadium."
   },
   "401879215": {
     "fingerprint": "D6B8464C78C7E32D",
@@ -28,45 +28,45 @@
     "desc": "Liverpool manager Iraola aims to validate the club's dugout choice against Chelsea boss Xabi Alonso at Stamford Bridge. Both sides enter off late midweek wins, with Alexander Isak and Cole Palmer headlining a high-stakes Big Six battle."
   },
   "401879210": {
-    "fingerprint": "D6327B4D80F89655",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-04T16:05:55.1131631+00:00",
-    "desc": "Manchester United looks to steer clear of another costly slip-up as they host a determined Coventry City side at Old Trafford."
-  },
-  "401878747": {
-    "fingerprint": "AFA39BADB214348B",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-04T16:06:09.5007363+00:00",
-    "desc": "Brighton & Hove Albion hits the road to take on Nottingham Forest in English Premier League action at The City Ground."
-  },
-  "401879214": {
-    "fingerprint": "C8C4D5DFEA7F3DB4",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-04T16:06:20.2488499+00:00",
-    "desc": "Manchester City travels to take on Brentford as the visitors look to pick up crucial points in the English Premier League title race."
-  },
-  "401879209": {
-    "fingerprint": "C3DE08A1B7C70B2F",
+    "fingerprint": "ED32418A8EB0F428",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-04T16:07:52.2876798+00:00",
-    "desc": "Tottenham Hotspur host Premier League leaders Arsenal in the North London derby as the clubs clash for a historic 200th time. James Maddison returns to spark Roberto De Zerbi's attack against Kai Havertz, Declan Rice, and the table-topping visitors."
+    "generatedUtc": "2026-12-05T14:55:33.5985203+00:00",
+    "desc": "Amid fan protests that blocked their exit from Carrington, 19th-place Manchester United seek redemption against Coventry City at Old Trafford. Bryan Mbeumo and Bruno Fernandes aim to lift Mauricio Pochettino's struggling side past Jack Rudoni and the visitors."
+  },
+  "401878747": {
+    "fingerprint": "026F2982C0E02B1F",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-05T14:55:04.1935039+00:00",
+    "desc": "Nottingham Forest hosts Brighton & Hove Albion at The City Ground for a crucial English Premier League mid-table battle."
+  },
+  "401879214": {
+    "fingerprint": "88990EAAEDB86F23",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-05T14:55:06.4753386+00:00",
+    "desc": "Manchester City travels to take on Brentford at Gtech Community Stadium as they look to keep the pressure on the Premier League leaders."
+  },
+  "401879209": {
+    "fingerprint": "74312683478ABB13",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-05T14:56:26.1197644+00:00",
+    "desc": "Premier League leaders Arsenal visit Tottenham Hotspur for the 200th competitive clash between the North London rivals. Kai Havertz and Arsenal aim to end a run of four straight draws in all competitions against a Spurs side boosted by James Maddison's return."
   },
   "401879212": {
-    "fingerprint": "2766DF8EC7A584C7",
+    "fingerprint": "20BF27A72E92E518",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T16:06:31.2829000+00:00",
-    "desc": "Everton prepares to host Fulham at Hill Dickinson Stadium as both English Premier League sides look to secure a crucial victory."
+    "generatedUtc": "2026-12-05T14:55:09.2886547+00:00",
+    "desc": "Everton battles Fulham in a crucial Premier League clash at Goodison Park as both sides look to secure vital three points."
   },
   "401878748": {
-    "fingerprint": "6061724448115F40",
+    "fingerprint": "F63865CEDFCAABB8",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T16:07:00.1073015+00:00",
-    "desc": "Sunderland and Newcastle United lock horns in a fierce English Premier League regional rivalry clash at St. James' Park."
+    "generatedUtc": "2026-12-05T14:55:11.4529462+00:00",
+    "desc": "Sunderland travel to face Newcastle United in an intense Tyne-Wear derby as both sides renew their fierce rivalry at St. James' Park."
   }
 }
