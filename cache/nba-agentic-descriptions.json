@@ -77,18 +77,18 @@
     "desc": "Bringing a four-game winning streak into this Eastern Conference matchup, the Miami Heat travel to take on the Indiana Pacers at Gainbridge Fieldhouse."
   },
   "401937104": {
-    "fingerprint": "7D715106FFD054B1",
+    "fingerprint": "70B42098932D5F25",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T03:47:22.4377433+00:00",
-    "desc": "The Charlotte Hornets travel north of the border to take on the Toronto Raptors in an inter-conference matchup."
+    "generatedUtc": "2026-12-07T17:52:26.0987210+00:00",
+    "desc": "The Toronto Raptors host the Charlotte Hornets at Scotiabank Arena as both teams look to spark some much-needed momentum. Charlotte enters this matchup aiming to put an end to an ongoing road losing skid."
   },
   "401937105": {
-    "fingerprint": "E131F305BA8C7A48",
+    "fingerprint": "F1189A1C85A38DD1",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T16:04:05.5019184+00:00",
-    "desc": "The Brooklyn Nets hit the road to take on the Chicago Bulls at the United Center in an Eastern Conference regular-season matchup."
+    "generatedUtc": "2026-12-07T17:52:32.1979767+00:00",
+    "desc": "The Brooklyn Nets visit the United Center to take on the Chicago Bulls in an Eastern Conference regular season matchup."
   },
   "401937106": {
     "fingerprint": "3C5C7C86348BE670",
@@ -98,81 +98,81 @@
     "desc": "The Golden State Warriors look to snap a road skid when they travel to face the New Orleans Pelicans at the Smoothie King Center."
   },
   "401937107": {
-    "fingerprint": "157329EA9797A283",
+    "fingerprint": "6388AB09E5B1B5C3",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T03:47:32.5363086+00:00",
-    "desc": "The New York Knicks travel to face the Charlotte Hornets for their second meeting of the season in Charlotte."
+    "generatedUtc": "2026-12-07T17:52:38.4958620+00:00",
+    "desc": "The New York Knicks visit the Charlotte Hornets seeking a statement road victory to snap their current skid."
   },
   "401937108": {
-    "fingerprint": "B86A81B6C444E93C",
+    "fingerprint": "4EBEDD8379EE1B16",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T03:47:33.6221422+00:00",
-    "desc": "The Chicago Bulls hit the road to take on the Orlando Magic at the Kia Center in an Eastern Conference matchup."
+    "generatedUtc": "2026-12-07T17:52:46.8545367+00:00",
+    "desc": "Catch all the action as the Chicago Bulls hit the road to take on the Orlando Magic in a cross-divisional NBA regular season matchup at the Kia Center."
   },
   "401937109": {
-    "fingerprint": "715CAAF71C171D82",
+    "fingerprint": "B5A8B3EE707388F9",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T03:47:40.6732211+00:00",
-    "desc": "The Indiana Pacers travel to the nation's capital to face the Washington Wizards in an exciting regular season matchup at Capital One Arena."
+    "generatedUtc": "2026-12-07T17:52:51.5032249+00:00",
+    "desc": "The Indiana Pacers hit the road to take on the Washington Wizards in an Eastern Conference matchup at Capital One Arena. Both teams look to climb the standings as the regular season heats up."
   },
   "401937110": {
-    "fingerprint": "B417EAA4A9AD87C3",
+    "fingerprint": "E81FAE8D3565ED55",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T03:47:43.6222845+00:00",
-    "desc": "The New Orleans Pelicans travel to take on the Brooklyn Nets in an interconference matchup at Barclays Center."
+    "generatedUtc": "2026-12-07T17:53:00.9636392+00:00",
+    "desc": "The New Orleans Pelicans travel to face the Brooklyn Nets in a cross-conference matchup at Barclays Center. Both squads look to climb the standings as the regular season heats up in Brooklyn."
   },
   "401937111": {
-    "fingerprint": "39369E4534910915",
+    "fingerprint": "D35DBB1BE3FCD909",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-06T14:52:24.9279118+00:00",
-    "desc": "The Cleveland Cavaliers hit the road to take on the Miami Heat in an exciting NBA regular season matchup at the Kaseya Center."
+    "generatedUtc": "2026-12-07T17:53:03.8728209+00:00",
+    "desc": "The Cleveland Cavaliers hit the road to take on the Miami Heat in an Eastern Conference matchup at the Kaseya Center."
   },
   "401937112": {
-    "fingerprint": "DA8E46B830BC0645",
+    "fingerprint": "BB35B1F826F99C67",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T03:47:51.6564673+00:00",
-    "desc": "The Toronto Raptors hit the road to take on the Milwaukee Bucks at Fiserv Forum in Eastern Conference regular-season action."
+    "generatedUtc": "2026-12-07T17:53:08.4202606+00:00",
+    "desc": "The Toronto Raptors hit the road to take on the Milwaukee Bucks at Fiserv Forum in an Eastern Conference matchup."
   },
   "401937113": {
-    "fingerprint": "16F9D76AC31B00EB",
+    "fingerprint": "666979FD81B29A58",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-06T14:52:30.3647396+00:00",
-    "desc": "The Oklahoma City Thunder travel to face the Phoenix Suns in a crucial Western Conference matchup. Both teams look to climb the standings as they battle on the court in Phoenix."
+    "generatedUtc": "2026-12-07T17:53:27.2583555+00:00",
+    "desc": "The Oklahoma City Thunder battle the Phoenix Suns in a marquee Western Conference showdown as both teams look to climb the standings."
   },
   "401937114": {
-    "fingerprint": "3085880CC77F840C",
+    "fingerprint": "F9F7825A54472DB9",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-06T14:52:31.8250590+00:00",
-    "desc": "The Golden State Warriors return home to host the Denver Nuggets in an exciting Western Conference matchup. Both teams look to establish momentum and climb the standings as the NBA regular season heats up."
+    "generatedUtc": "2026-12-07T17:53:32.3409664+00:00",
+    "desc": "Led by Nikola Jokic, the Denver Nuggets travel to take on the Golden State Warriors in a high-stakes Western Conference showdown at Chase Center."
   },
   "401937115": {
-    "fingerprint": "39FCB06EFDDE6534",
+    "fingerprint": "49442C34854C7DCF",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T03:48:03.5052837+00:00",
-    "desc": "The Utah Jazz hit the road to take on the Los Angeles Lakers in regular season NBA action at crypto.com Arena."
+    "generatedUtc": "2026-12-07T17:54:47.5658704+00:00",
+    "desc": "The Utah Jazz travel to take on the Los Angeles Lakers in a regular season matchup at crypto.com Arena."
   },
   "401937116": {
-    "fingerprint": "F768D37B093F9771",
+    "fingerprint": "EE7868B336DCA5AE",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T03:48:07.9450795+00:00",
-    "desc": "The Minnesota Timberwolves hit the road to take on the Sacramento Kings in a Western Conference matchup."
+    "generatedUtc": "2026-12-07T17:54:50.1565726+00:00",
+    "desc": "The Minnesota Timberwolves hit the road to take on the Sacramento Kings in a Western Conference matchup at the Golden 1 Center."
   },
   "401937117": {
-    "fingerprint": "37CA1492726B2D85",
+    "fingerprint": "E4948E505CA6C43C",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-04T03:48:12.2470439+00:00",
-    "desc": "The Houston Rockets wrap up the slate on the road against the LA Clippers at the Intuit Dome."
+    "generatedUtc": "2026-12-07T17:54:58.8730298+00:00",
+    "desc": "The Houston Rockets hit the road to take on the LA Clippers in an exciting NBA regular season matchup at the Intuit Dome."
   },
   "401937102": {
     "fingerprint": "3B3651AD91FCE46C",
@@ -182,52 +182,129 @@
     "desc": "Seeking a statement road win to spark their season, the Sacramento Kings travel to high-altitude Ball Arena to face the Denver Nuggets, who are looking to snap a three-game slide."
   },
   "401938680": {
-    "fingerprint": "75D55F5635FB0BAC",
+    "fingerprint": "554917A0BAA1365D",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-06T14:52:22.0626436+00:00",
-    "desc": "The Philadelphia 76ers host the Detroit Pistons in an exciting regular-season matchup as both teams battle for supremacy in the Eastern Conference standings."
+    "generatedUtc": "2026-12-07T17:53:00.1354407+00:00",
+    "desc": "The Detroit Pistons and Philadelphia 76ers lock horns in an Eastern Conference regular season basketball showdown at Xfinity Mobile Arena."
   },
   "401938765": {
-    "fingerprint": "F9AC8E08BC262280",
+    "fingerprint": "5D975BDCDE0686E7",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-06T14:52:26.9766131+00:00",
-    "desc": "The Dallas Mavericks host the Portland Trail Blazers at the American Airlines Center in an exciting NBA regular season matchup."
+    "generatedUtc": "2026-12-07T17:53:19.8970766+00:00",
+    "desc": "The Portland Trail Blazers hit the road to take on the Dallas Mavericks in an exciting NBA regular season matchup."
   },
   "401910092": {
-    "fingerprint": "1389F5AE816FCDE5",
+    "fingerprint": "34A571466BDAA5D6",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-06T14:52:34.5926989+00:00",
-    "desc": "The Orlando Magic travel to take on the Philadelphia 76ers in an exciting regular-season matchup."
+    "generatedUtc": "2026-12-07T17:55:09.7983155+00:00",
+    "desc": "The Philadelphia 76ers host the Orlando Magic in an exciting NBA regular season matchup."
   },
   "401910094": {
-    "fingerprint": "8CD897F0E0A11630",
+    "fingerprint": "7A3D1C76E118F942",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-06T14:52:36.7770169+00:00",
-    "desc": "The New York Knicks visit the Miami Heat at the Kaseya Center for a fierce Eastern Conference rivalry showdown on the hardwood."
+    "generatedUtc": "2026-12-07T17:55:26.0097611+00:00",
+    "desc": "The Miami Heat host the New York Knicks in a high-stakes NBA regular season matchup at the Kaseya Center."
   },
   "401910097": {
-    "fingerprint": "E964285CF799D1CB",
+    "fingerprint": "5C341D419BCE6423",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-06T14:52:39.4850418+00:00",
-    "desc": "The Atlanta Hawks hit the road to take on the Portland Trail Blazers in an exciting NBA regular season matchup at the Moda Center."
+    "generatedUtc": "2026-12-07T17:55:37.2653944+00:00",
+    "desc": "The Atlanta Hawks hit the road to take on the Portland Trail Blazers in an exciting regular season matchup at the Moda Center."
   },
   "401937079": {
-    "fingerprint": "ABDECBEADA8FC33B",
+    "fingerprint": "21F3C18E4E1AAB84",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-06T14:53:14.2047092+00:00",
-    "desc": "A spot in the NBA Cup Final is on the line as Eastern Conference rivals collide at State Farm Arena. Jayson Tatum and the surging Boston Celtics carry a three-game win streak against Jalen Johnson and the Atlanta Hawks, with just half a game separating the two sides."
+    "generatedUtc": "2026-12-07T17:53:34.5852290+00:00",
+    "desc": "Jayson Tatum and the surging Boston Celtics clash with Jalen Johnson and the shorthanded Atlanta Hawks in high-stakes NBA Cup semifinal action. With Eastern Conference positioning on the line, Boston aims to extend its three-game win streak."
   },
   "401937080": {
-    "fingerprint": "3420DEA9F492AA02",
+    "fingerprint": "DB465E205B7815B6",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-06T14:54:01.4500732+00:00",
-    "desc": "Fresh off a 40-point quarterfinal eruption, Victor Wembanyama leads the San Antonio Spurs against the shorthanded Memphis Grizzlies in the NBA Cup semifinals. Cam Spencer and Ty Jerome look to defend FedExForum and claim a spot in the final."
+    "generatedUtc": "2026-12-07T17:54:26.5283705+00:00",
+    "desc": "Fresh off Victor Wembanyama's 40-point quarterfinal surge, the West-leading San Antonio Spurs face the Memphis Grizzlies for an NBA Cup Finals berth. Without top rebounder Cameron Boozer, Memphis leans on Ty Jerome and Cam Spencer at FedExForum."
+  },
+  "401910090": {
+    "fingerprint": "3CBE8C1B892EC5B0",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-07T17:54:59.9748045+00:00",
+    "desc": "The Memphis Grizzlies host the Milwaukee Bucks in an inter-conference matchup at FedExForum."
+  },
+  "401910091": {
+    "fingerprint": "086D32EB80C7BD71",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-07T17:55:03.0908522+00:00",
+    "desc": "The Charlotte Hornets travel to Capital One Arena to face the Washington Wizards in an Eastern Conference regular-season matchup."
+  },
+  "401910093": {
+    "fingerprint": "079C73CD4DFBAF25",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-07T17:55:23.6803294+00:00",
+    "desc": "The Golden State Warriors hit the road to take on the Cleveland Cavaliers in an interconference matchup."
+  },
+  "401910095": {
+    "fingerprint": "806E974FBDC4DD19",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-07T17:55:26.8665700+00:00",
+    "desc": "The Minnesota Timberwolves hit the road to take on the Phoenix Suns in an exciting NBA regular season matchup."
+  },
+  "401910096": {
+    "fingerprint": "6ADA5A2B927A75C6",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-07T17:55:29.3485984+00:00",
+    "desc": "The Utah Jazz host the Denver Nuggets at the Delta Center as both teams look to build momentum during the NBA regular season."
+  },
+  "401910098": {
+    "fingerprint": "B20B4E341787D38F",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-07T17:55:41.5407067+00:00",
+    "desc": "The Boston Celtics take their 15-8 record on the road to face the Brooklyn Nets at Barclays Center. Brooklyn looks to defend home court against their Eastern Conference rivals."
+  },
+  "401910099": {
+    "fingerprint": "0DFDCE58194D81DA",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-07T17:55:48.2727254+00:00",
+    "desc": "The Toronto Raptors hit the road to take on the Oklahoma City Thunder in an exciting NBA regular season matchup."
+  },
+  "401910100": {
+    "fingerprint": "9FFA28604D5C2FAB",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-07T17:55:53.9041383+00:00",
+    "desc": "The Detroit Pistons hit the road to take on the Indiana Pacers in an Eastern Conference matchup at Gainbridge Fieldhouse."
+  },
+  "401910101": {
+    "fingerprint": "996DC8B99BBEFDC4",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-07T17:56:04.6031012+00:00",
+    "desc": "The Houston Rockets hit the road to take on the Chicago Bulls at the United Center in an exciting NBA regular season matchup."
+  },
+  "401910102": {
+    "fingerprint": "9E03D2E1082FD58A",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-07T17:56:12.3479331+00:00",
+    "desc": "The San Antonio Spurs host the LA Clippers at the Frost Bank Center for an NBA regular season matchup."
+  },
+  "401910103": {
+    "fingerprint": "3B0180B20629E04A",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-07T17:56:13.0880202+00:00",
+    "desc": "The New Orleans Pelicans hit the road to take on the Sacramento Kings in a Western Conference matchup at the Golden 1 Center."
   }
 }
