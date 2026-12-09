@@ -84,18 +84,18 @@
     "desc": "Ipswich Town looks to defend home turf at Portman Road against a surging Newcastle United squad in English Premier League action."
   },
   "401878743": {
-    "fingerprint": "C81469AD99A0E392",
+    "fingerprint": "D88EC07F438ADC1D",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-08T17:40:37.8367198+00:00",
-    "desc": "Just two points separate third-place Liverpool and fifth-place Leeds United in a fierce Premier League clash at Anfield. Seven-goal strikers Alexander Isak and Dominic Calvert-Lewin headline the showdown with a top-four spot on the line."
+    "generatedUtc": "2026-12-09T19:44:15.1226818+00:00",
+    "desc": "Just two points separate Liverpool and Leeds United in a top-five Premier League clash at Anfield. Alexander Isak and Liverpool aim to rebound from a 3-0 loss to Chelsea, while Dominic Calvert-Lewin leads Leeds United with a chance to leapfrog the hosts."
   },
   "401878746": {
-    "fingerprint": "5C6CE56D6EDC3A32",
+    "fingerprint": "8812C14DCB118D09",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-08T17:40:07.1869401+00:00",
-    "desc": "Arsenal looks to defend home turf at Emirates Stadium against a determined AFC Bournemouth side in this English Premier League clash."
+    "generatedUtc": "2026-12-09T19:43:34.7718356+00:00",
+    "desc": "Arsenal returns to Emirates Stadium to assert their dominance at home against a resilient AFC Bournemouth side in English Premier League action."
   },
   "401878745": {
     "fingerprint": "76ACD797F29001C6",
@@ -112,11 +112,11 @@
     "desc": "Sunderland hosts Nottingham Forest at the Stadium of Light in an English Premier League clash with crucial points on the line for both clubs."
   },
   "401878742": {
-    "fingerprint": "C1D940866DBB4644",
+    "fingerprint": "DB48558573B2BD20",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-08T17:41:22.2240310+00:00",
-    "desc": "Erling Haaland brings a team-high 12 goals as second-place Manchester City hosts Cole Palmer and Chelsea in a heavyweight Big Six clash at Etihad Stadium. Amid Premier League rule-breaches scrutiny, City looks to hold off a Chelsea side five points back."
+    "generatedUtc": "2026-12-09T19:44:42.0056431+00:00",
+    "desc": "Midfielder Enzo Fernández faces his former club as second-place Manchester City hosts Chelsea at Etihad Stadium in a high-stakes Big Six battle. Erling Haaland brings 12 goals into the clash against Cole Palmer and Morgan Rogers with five points separating the rivals."
   },
   "401879208": {
     "fingerprint": "40C15C1E6F231CB4",
@@ -126,17 +126,17 @@
     "desc": "Coventry City faces a stern test at Coventry Building Society Arena as they host Aston Villa in English Premier League action."
   },
   "401879207": {
-    "fingerprint": "610AEE009D9F7537",
+    "fingerprint": "377C475D966C0F9C",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-08T17:41:02.3498148+00:00",
-    "desc": "Crystal Palace prepares to host Manchester United for a fiery English Premier League test at Selhurst Park."
+    "generatedUtc": "2026-12-09T19:43:38.1632848+00:00",
+    "desc": "Manchester United travels to Selhurst Park for a crucial English Premier League away test against Crystal Palace as the visitors look to steady their league campaign."
   },
   "401879205": {
-    "fingerprint": "299CFD47697144ED",
+    "fingerprint": "66879E9D7266AE73",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-08T17:41:45.9066607+00:00",
-    "desc": "Hull City welcomes Tottenham Hotspur to The MKM Stadium for an English Premier League clash as both sides look to strengthen their standing. Tottenham arrives following a strong run of form, aiming to continue their climb up the table against a determined Hull City squad."
+    "generatedUtc": "2026-12-09T19:43:44.7563586+00:00",
+    "desc": "Tottenham Hotspur makes a tricky away trip to face Hull City at The MKM Stadium as both English Premier League sides look to secure a crucial victory."
   }
 }
