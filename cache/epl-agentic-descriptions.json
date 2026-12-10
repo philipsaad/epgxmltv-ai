@@ -84,18 +84,18 @@
     "desc": "Ipswich Town looks to defend home turf at Portman Road against a surging Newcastle United squad in English Premier League action."
   },
   "401878743": {
-    "fingerprint": "D88EC07F438ADC1D",
+    "fingerprint": "B848BA846015EC11",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-09T19:44:15.1226818+00:00",
-    "desc": "Just two points separate Liverpool and Leeds United in a top-five Premier League clash at Anfield. Alexander Isak and Liverpool aim to rebound from a 3-0 loss to Chelsea, while Dominic Calvert-Lewin leads Leeds United with a chance to leapfrog the hosts."
+    "generatedUtc": "2026-12-10T21:41:04.1840580+00:00",
+    "desc": "Stung by a Champions League loss to FC Porto, Liverpool lean on Alexander Isak and Florian Wirtz to rebound at Anfield. Only two points back in a tight top-five battle, hungry Leeds United arrive fresh off Dominic Calvert-Lewin's late heroics."
   },
   "401878746": {
-    "fingerprint": "8812C14DCB118D09",
+    "fingerprint": "E9FC86C0093AD7E9",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-09T19:43:34.7718356+00:00",
-    "desc": "Arsenal returns to Emirates Stadium to assert their dominance at home against a resilient AFC Bournemouth side in English Premier League action."
+    "generatedUtc": "2026-12-10T21:40:41.0249881+00:00",
+    "desc": "Arsenal host AFC Bournemouth at Emirates Stadium for an important English Premier League clash near the top of the table."
   },
   "401878745": {
     "fingerprint": "76ACD797F29001C6",
@@ -112,11 +112,11 @@
     "desc": "Sunderland hosts Nottingham Forest at the Stadium of Light in an English Premier League clash with crucial points on the line for both clubs."
   },
   "401878742": {
-    "fingerprint": "DB48558573B2BD20",
+    "fingerprint": "A9E4CE3AC32D0AA9",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-09T19:44:42.0056431+00:00",
-    "desc": "Midfielder Enzo Fernández faces his former club as second-place Manchester City hosts Chelsea at Etihad Stadium in a high-stakes Big Six battle. Erling Haaland brings 12 goals into the clash against Cole Palmer and Morgan Rogers with five points separating the rivals."
+    "generatedUtc": "2026-12-10T21:41:30.3800989+00:00",
+    "desc": "Enzo Fernández faces his former club as second-place Manchester City host Chelsea in a marquee Premier League clash at Etihad Stadium. With five points separating the Big Six rivals, 12-goal scorer Erling Haaland squares off against Cole Palmer and Morgan Rogers."
   },
   "401879208": {
     "fingerprint": "40C15C1E6F231CB4",
@@ -126,11 +126,11 @@
     "desc": "Coventry City faces a stern test at Coventry Building Society Arena as they host Aston Villa in English Premier League action."
   },
   "401879207": {
-    "fingerprint": "377C475D966C0F9C",
+    "fingerprint": "20465734192E6C9A",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-09T19:43:38.1632848+00:00",
-    "desc": "Manchester United travels to Selhurst Park for a crucial English Premier League away test against Crystal Palace as the visitors look to steady their league campaign."
+    "generatedUtc": "2026-12-10T21:40:49.4248259+00:00",
+    "desc": "Crystal Palace welcome Manchester United to Selhurst Park as both sides look to climb the Premier League table and distance themselves from the relegation zone."
   },
   "401879205": {
     "fingerprint": "66879E9D7266AE73",

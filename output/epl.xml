@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261209194442 +0000" generator-info-name="epgxmltv-ai-epl/1.0">
+<tv date="20261210214130 +0000" generator-info-name="epgxmltv-ai-epl/1.0">
   <channel id="EPL-Bournemouth.gb">
     <display-name>AFC Bournemouth</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/349.png" />
@@ -80,6 +80,78 @@
     <display-name>Tottenham Hotspur</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/367.png" />
   </channel>
+  <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-NewcastleUnited.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Newcastle United vs Ipswich Town</sub-title>
+    <desc lang="en">Premier League. Newcastle United (5-4-5) visit Ipswich Town (3-3-8) at Portman Road in Ipswich.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Newcastle United</keyword>
+    <keyword lang="en">Ipswich Town</keyword>
+    <keyword lang="en">Portman Road</keyword>
+    <keyword lang="en">Ipswich</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-IpswichTown.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Newcastle United vs Ipswich Town</sub-title>
+    <desc lang="en">Premier League. Newcastle United (5-4-5) visit Ipswich Town (3-3-8) at Portman Road in Ipswich.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Newcastle United</keyword>
+    <keyword lang="en">Ipswich Town</keyword>
+    <keyword lang="en">Portman Road</keyword>
+    <keyword lang="en">Ipswich</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-Brentford.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Brentford vs Fulham</sub-title>
@@ -152,82 +224,10 @@
       <value>3/5</value>
     </star-rating>
   </programme>
-  <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-NewcastleUnited.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Newcastle United vs Ipswich Town</sub-title>
-    <desc lang="en">Ipswich Town looks to defend home turf at Portman Road against a surging Newcastle United squad in English Premier League action.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Newcastle United</keyword>
-    <keyword lang="en">Ipswich Town</keyword>
-    <keyword lang="en">Portman Road</keyword>
-    <keyword lang="en">Ipswich</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-IpswichTown.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Newcastle United vs Ipswich Town</sub-title>
-    <desc lang="en">Ipswich Town looks to defend home turf at Portman Road against a surging Newcastle United squad in English Premier League action.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Newcastle United</keyword>
-    <keyword lang="en">Ipswich Town</keyword>
-    <keyword lang="en">Portman Road</keyword>
-    <keyword lang="en">Ipswich</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-LeedsUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Leeds United vs Liverpool</sub-title>
-    <desc lang="en">Just two points separate Liverpool and Leeds United in a top-five Premier League clash at Anfield. Alexander Isak and Liverpool aim to rebound from a 3-0 loss to Chelsea, while Dominic Calvert-Lewin leads Leeds United with a chance to leapfrog the hosts.</desc>
+    <desc lang="en">Stung by a Champions League loss to FC Porto, Liverpool lean on Alexander Isak and Florian Wirtz to rebound at Anfield. Only two points back in a tight top-five battle, hungry Leeds United arrive fresh off Dominic Calvert-Lewin's late heroics.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -263,7 +263,7 @@
   <programme start="20261212150000 +0000" stop="20261212171000 +0000" channel="EPL-Liverpool.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Leeds United vs Liverpool</sub-title>
-    <desc lang="en">Just two points separate Liverpool and Leeds United in a top-five Premier League clash at Anfield. Alexander Isak and Liverpool aim to rebound from a 3-0 loss to Chelsea, while Dominic Calvert-Lewin leads Leeds United with a chance to leapfrog the hosts.</desc>
+    <desc lang="en">Stung by a Champions League loss to FC Porto, Liverpool lean on Alexander Isak and Florian Wirtz to rebound at Anfield. Only two points back in a tight top-five battle, hungry Leeds United arrive fresh off Dominic Calvert-Lewin's late heroics.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -299,7 +299,7 @@
   <programme start="20261212173000 +0000" stop="20261212194000 +0000" channel="EPL-Chelsea.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Chelsea vs Manchester City</sub-title>
-    <desc lang="en">Midfielder Enzo Fernández faces his former club as second-place Manchester City hosts Chelsea at Etihad Stadium in a high-stakes Big Six battle. Erling Haaland brings 12 goals into the clash against Cole Palmer and Morgan Rogers with five points separating the rivals.</desc>
+    <desc lang="en">Enzo Fernández faces his former club as second-place Manchester City host Chelsea in a marquee Premier League clash at Etihad Stadium. With five points separating the Big Six rivals, 12-goal scorer Erling Haaland squares off against Cole Palmer and Morgan Rogers.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -335,7 +335,7 @@
   <programme start="20261212173000 +0000" stop="20261212194000 +0000" channel="EPL-ManchesterCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Chelsea vs Manchester City</sub-title>
-    <desc lang="en">Midfielder Enzo Fernández faces his former club as second-place Manchester City hosts Chelsea at Etihad Stadium in a high-stakes Big Six battle. Erling Haaland brings 12 goals into the clash against Cole Palmer and Morgan Rogers with five points separating the rivals.</desc>
+    <desc lang="en">Enzo Fernández faces his former club as second-place Manchester City host Chelsea in a marquee Premier League clash at Etihad Stadium. With five points separating the Big Six rivals, 12-goal scorer Erling Haaland squares off against Cole Palmer and Morgan Rogers.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -366,6 +366,78 @@
     <live></live>
     <star-rating>
       <value>5/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-NottinghamForest.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Nottingham Forest vs Sunderland</sub-title>
+    <desc lang="en">Premier League. Nottingham Forest (3-5-6) visit Sunderland (3-3-8) at Stadium of Light in Sunderland.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Nottingham Forest</keyword>
+    <keyword lang="en">Sunderland</keyword>
+    <keyword lang="en">Stadium of Light</keyword>
+    <keyword lang="en">Sunderland</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Sunderland.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Nottingham Forest vs Sunderland</sub-title>
+    <desc lang="en">Premier League. Nottingham Forest (3-5-6) visit Sunderland (3-3-8) at Stadium of Light in Sunderland.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Nottingham Forest</keyword>
+    <keyword lang="en">Sunderland</keyword>
+    <keyword lang="en">Stadium of Light</keyword>
+    <keyword lang="en">Sunderland</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
     </star-rating>
   </programme>
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Everton.gb">
@@ -440,82 +512,10 @@
       <value>3/5</value>
     </star-rating>
   </programme>
-  <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-NottinghamForest.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Nottingham Forest vs Sunderland</sub-title>
-    <desc lang="en">Sunderland hosts Nottingham Forest at the Stadium of Light in an English Premier League clash with crucial points on the line for both clubs.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Nottingham Forest</keyword>
-    <keyword lang="en">Sunderland</keyword>
-    <keyword lang="en">Stadium of Light</keyword>
-    <keyword lang="en">Sunderland</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Sunderland.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Nottingham Forest vs Sunderland</sub-title>
-    <desc lang="en">Sunderland hosts Nottingham Forest at the Stadium of Light in an English Premier League clash with crucial points on the line for both clubs.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Nottingham Forest</keyword>
-    <keyword lang="en">Sunderland</keyword>
-    <keyword lang="en">Stadium of Light</keyword>
-    <keyword lang="en">Sunderland</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Bournemouth.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">AFC Bournemouth vs Arsenal</sub-title>
-    <desc lang="en">Arsenal returns to Emirates Stadium to assert their dominance at home against a resilient AFC Bournemouth side in English Premier League action.</desc>
+    <desc lang="en">Arsenal host AFC Bournemouth at Emirates Stadium for an important English Premier League clash near the top of the table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -551,7 +551,7 @@
   <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="EPL-Arsenal.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">AFC Bournemouth vs Arsenal</sub-title>
-    <desc lang="en">Arsenal returns to Emirates Stadium to assert their dominance at home against a resilient AFC Bournemouth side in English Premier League action.</desc>
+    <desc lang="en">Arsenal host AFC Bournemouth at Emirates Stadium for an important English Premier League clash near the top of the table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -659,7 +659,7 @@
   <programme start="20261213190000 +0000" stop="20261213211000 +0000" channel="EPL-ManchesterUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Manchester United vs Crystal Palace</sub-title>
-    <desc lang="en">Manchester United travels to Selhurst Park for a crucial English Premier League away test against Crystal Palace as the visitors look to steady their league campaign.</desc>
+    <desc lang="en">Crystal Palace welcome Manchester United to Selhurst Park as both sides look to climb the Premier League table and distance themselves from the relegation zone.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -695,7 +695,7 @@
   <programme start="20261213190000 +0000" stop="20261213211000 +0000" channel="EPL-CrystalPalace.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Manchester United vs Crystal Palace</sub-title>
-    <desc lang="en">Manchester United travels to Selhurst Park for a crucial English Premier League away test against Crystal Palace as the visitors look to steady their league campaign.</desc>
+    <desc lang="en">Crystal Palace welcome Manchester United to Selhurst Park as both sides look to climb the Premier League table and distance themselves from the relegation zone.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -731,7 +731,7 @@
   <programme start="20261214200000 +0000" stop="20261214221000 +0000" channel="EPL-TottenhamHotspur.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Tottenham Hotspur vs Hull City</sub-title>
-    <desc lang="en">Tottenham Hotspur makes a tricky away trip to face Hull City at The MKM Stadium as both English Premier League sides look to secure a crucial victory.</desc>
+    <desc lang="en">Premier League. Tottenham Hotspur (5-5-4) visit Hull City (5-6-3) at The MKM Stadium in Hull.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -767,7 +767,7 @@
   <programme start="20261214200000 +0000" stop="20261214221000 +0000" channel="EPL-HullCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Tottenham Hotspur vs Hull City</sub-title>
-    <desc lang="en">Tottenham Hotspur makes a tricky away trip to face Hull City at The MKM Stadium as both English Premier League sides look to secure a crucial victory.</desc>
+    <desc lang="en">Premier League. Tottenham Hotspur (5-5-4) visit Hull City (5-6-3) at The MKM Stadium in Hull.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
