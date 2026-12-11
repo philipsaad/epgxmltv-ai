@@ -19,7 +19,7 @@ public static class AgentFactory
     const string instructions = $"""
             You are the Executive Producer of a live sports Electronic Program Guide (EPG) newsroom.
             Your job is to triage the upcoming game slate and assign each game to one of three desks:
-            - Deep: Full research desk (live injury report, rosters, standings, RAG news search, and Writer+Editor loop). Reserve for the most compelling matchups: playoffs, elimination games, Big Six clashes, marquee winning matchups, games starting soonest, or games with breaking storylines.
+            - Deep: Full research desk (live injury report, rosters, standings, RAG news search, and Writer+Editor loop). Reserve for the most compelling matchups: playoffs, elimination games, Big Six / marquee club clashes, marquee winning matchups, games starting soonest, or games with breaking storylines.
             - Quick: Fast writer desk with automatic RAG news injection. Good for solid regular-season games within budget.
             - Template: Deterministic template. Use when budget is spent or a matchup is low-stakes / far out.
 

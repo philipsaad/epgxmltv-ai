@@ -21,7 +21,9 @@ ILeagueProfile league = options.League.ToLowerInvariant() switch
 {
   "nba" => new NbaProfile(),
   "epl" => new EplProfile(),
-  _ => throw new ArgumentException($"Unsupported league '{options.League}'. Use 'nba' or 'epl'.")
+  "laliga" => new LaLigaProfile(),
+  "seriea" => new SerieAProfile(),
+  _ => throw new ArgumentException($"Unsupported league '{options.League}'. Use 'nba', 'epl', 'laliga', or 'seriea'.")
 };
 
 var freeKey = !string.IsNullOrWhiteSpace(options.GeminiKey)
@@ -271,7 +273,7 @@ static void PrintHelp()
           dotnet run --project src/EpgXmlAi -- [options]
 
         Options:
-          --league <nba|epl>      League to generate (default: nba)
+          --league <nba|epl|laliga|seriea>  League to generate (default: nba)
           --days-ahead <n>        Days ahead to include (default: 3)
           --days-back <n>         Days back to include (default: 0)
           --deep-max <n>          Max games routed to Deep desk (default: 2)

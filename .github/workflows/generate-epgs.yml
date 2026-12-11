@@ -76,12 +76,40 @@ jobs:
           dotnet run --project src/EpgXmlAi --configuration Release --no-build -- \
             --league epl --days-ahead "$DAYS" --deep-max 2 --quick-max 100 --quick-model gemini-3.5-flash-lite $FREE_FLAG --output output/epl.xml
 
+      - name: Generate La Liga EPG
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_PAID_API_KEY: ${{ secrets.GEMINI_PAID_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          DAYS=${{ github.event.inputs.days_ahead || '7' }}
+          FREE_FLAG=""
+          if [ "${{ github.event.inputs.free_only }}" = "true" ]; then
+            FREE_FLAG="--free-only"
+          fi
+          dotnet run --project src/EpgXmlAi --configuration Release --no-build -- \
+            --league laliga --days-ahead "$DAYS" --deep-max 2 --quick-max 100 --quick-model gemini-3.5-flash-lite $FREE_FLAG --output output/laliga.xml
+
+      - name: Generate Serie A EPG
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_PAID_API_KEY: ${{ secrets.GEMINI_PAID_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          DAYS=${{ github.event.inputs.days_ahead || '7' }}
+          FREE_FLAG=""
+          if [ "${{ github.event.inputs.free_only }}" = "true" ]; then
+            FREE_FLAG="--free-only"
+          fi
+          dotnet run --project src/EpgXmlAi --configuration Release --no-build -- \
+            --league seriea --days-ahead "$DAYS" --deep-max 2 --quick-max 100 --quick-model gemini-3.5-flash-lite $FREE_FLAG --output output/seriea.xml
+
       - name: Commit updated EPGs
         uses: stefanzweifel/git-auto-commit-action@d0b01107b5db882071f96de5dd4b54961ea93f4c # v7.2.1
         with:
           commit_message: 'chore: update EPGs [skip ci]'
           add_options: '-f'
           skip_dirty_check: true
-          file_pattern: 'output/nba.xml output/nba.xml.gz output/epl.xml output/epl.xml.gz cache/nba-agentic-descriptions.json cache/epl-agentic-descriptions.json cache/spend-ledger.json'
+          file_pattern: 'output/nba.xml output/nba.xml.gz output/epl.xml output/epl.xml.gz output/laliga.xml output/laliga.xml.gz output/seriea.xml output/seriea.xml.gz cache/nba-agentic-descriptions.json cache/epl-agentic-descriptions.json cache/laliga-agentic-descriptions.json cache/seriea-agentic-descriptions.json cache/spend-ledger.json'
           commit_user_name: 'github-actions[bot]'
           commit_user_email: 'github-actions[bot]@users.noreply.github.com'

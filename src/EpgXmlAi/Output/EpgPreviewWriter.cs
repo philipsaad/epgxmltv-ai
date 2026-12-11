@@ -63,7 +63,7 @@ public static class EpgPreviewWriter
       CancellationToken ct = default)
   {
     var items = new List<PreviewProgramDto>();
-    int chNum = league.Key == "epl" ? 1101 : 1001;
+    int chNum = GetStartingChannelNumber(league.Key);
 
     foreach (var g in games.OrderBy(x => x.Game.StartUtc))
     {
@@ -130,7 +130,7 @@ public static class EpgPreviewWriter
       CancellationToken ct = default)
   {
     var items = new List<PreviewProgramDto>();
-    int chNum = league.Key == "epl" ? 1101 : 1001;
+    int chNum = GetStartingChannelNumber(league.Key);
 
     foreach (var p in r.Pairs)
     {
@@ -190,6 +190,14 @@ public static class EpgPreviewWriter
 
     return await WriteHtmlAsync(payload, previewPath, ct);
   }
+
+  private static int GetStartingChannelNumber(string leagueKey) => leagueKey switch
+  {
+    "epl" => 1101,
+    "laliga" => 1201,
+    "seriea" => 1301,
+    _ => 1001
+  };
 
   private static async Task<string> WriteHtmlAsync(PreviewPayloadDto payload, string previewPath, CancellationToken ct)
   {

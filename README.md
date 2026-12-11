@@ -1,6 +1,6 @@
 # Better Guide Data (`epgxmltv-ai`)
 
-**Better Guide Data** is a personal, code-first C# (.NET 11) AI newsroom that upgrades boring sports TV guide listings (NBA & Premier League) into verified, broadcast-ready previews. It uses **Microsoft Agent Framework**, **Google Gemini**, **RAG** over live public ESPN news, and **long-term JSON memory**—running at **\$0.00 on the Free Key** (`--free-only` or Free key only) and auto-escalating top games to Paid Gemini 4 models under a hard **\$25.00** cutoff when `GEMINI_PAID_API_KEY` is configured.
+**Better Guide Data** is a personal, code-first C# (.NET 11) AI newsroom that upgrades boring sports TV guide listings (NBA, Premier League, La Liga & Serie A) into verified, broadcast-ready previews. It uses **Microsoft Agent Framework**, **Google Gemini**, **RAG** over live public ESPN news, and **long-term JSON memory**—running at **\$0.00 on the Free Key** (`--free-only` or Free key only) and auto-escalating top games to Paid Gemini 4 models under a hard **\$25.00** cutoff when `GEMINI_PAID_API_KEY` is configured.
 
 > **Start Here (Docs):**
 > - [1–2 Page Project Documentation](docs/PROJECT-DOC.md) *(Playbook submission: problem, criteria, architecture, prompt excerpt, cost controls, tests & concepts)*
@@ -21,6 +21,14 @@ You don't need to build or run anything to use the TV guide—GitHub Actions aut
 **Premier League (EPL)**
 - XML: `https://raw.githubusercontent.com/philipsaad/epgxmltv-ai/main/output/epl.xml`
 - Compressed (`.xml.gz`, recommended): `https://raw.githubusercontent.com/philipsaad/epgxmltv-ai/main/output/epl.xml.gz`
+
+**La Liga**
+- XML: `https://raw.githubusercontent.com/philipsaad/epgxmltv-ai/main/output/laliga.xml`
+- Compressed (`.xml.gz`, recommended): `https://raw.githubusercontent.com/philipsaad/epgxmltv-ai/main/output/laliga.xml.gz`
+
+**Serie A**
+- XML: `https://raw.githubusercontent.com/philipsaad/epgxmltv-ai/main/output/seriea.xml`
+- Compressed (`.xml.gz`, recommended): `https://raw.githubusercontent.com/philipsaad/epgxmltv-ai/main/output/seriea.xml.gz`
 
 ---
 

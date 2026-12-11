@@ -38,9 +38,9 @@ public static class DescriptionValidator
     if (text.Length > MaxLength)
       issues.Add($"Too long ({text.Length} chars; maximum is {MaxLength} characters). Tighten to 1-2 punchy sentences.");
 
-    if (!text.Contains(game.Home.DisplayName, StringComparison.OrdinalIgnoreCase))
+    if (!ContainsTeamName(text, game.Home.DisplayName))
       issues.Add($"Missing exact full home team name '{game.Home.DisplayName}'.");
-    if (!text.Contains(game.Away.DisplayName, StringComparison.OrdinalIgnoreCase))
+    if (!ContainsTeamName(text, game.Away.DisplayName))
       issues.Add($"Missing exact full away team name '{game.Away.DisplayName}'.");
 
     if (Regex.IsMatch(text, @"\b(tune in|don't miss|watch live|catch the action)\b", RegexOptions.IgnoreCase))
@@ -84,6 +84,13 @@ public static class DescriptionValidator
     var input = $"v2\n{leagueKey}\n{model}\n{factSheet}\nnews:{string.Join(",", topNewsIds)}";
     return Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(input.Replace("\r\n", "\n"))))[..16];
   }
+
+  private static bool ContainsTeamName(string text, string teamName) =>
+      text.Contains(teamName, StringComparison.OrdinalIgnoreCase)
+      || CultureInfo.InvariantCulture.CompareInfo.IndexOf(
+          text,
+          teamName,
+          CompareOptions.IgnoreCase | CompareOptions.IgnoreNonSpace) >= 0;
 }
 
 public sealed class DescriptionCache
