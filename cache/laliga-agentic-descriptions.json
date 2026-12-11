@@ -1,0 +1,58 @@
+{
+  "401882771": {
+    "fingerprint": "954EEC738E7F556F",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-11T21:49:32.3351893+00:00",
+    "desc": "Levante hosts Alavés in a pivotal Spanish La Liga lower-table clash at Estadi Ciutat de València. Both sides look to secure crucial points as the battle to climb away from the danger zone heats up."
+  },
+  "401882767": {
+    "fingerprint": "6ADBE77032B8A7C8",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-11T21:49:34.8170207+00:00",
+    "desc": "Villarreal hosts Rayo Vallecano at Estadio de la Cerámica in a high-stakes Spanish La Liga fixture as both sides battle to secure a vital position in the European qualification chase."
+  },
+  "401882775": {
+    "fingerprint": "86D87A09897B559A",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-11T21:49:37.3548258+00:00",
+    "desc": "Real Betis hosts Racing Santander at Estadio La Cartuja as the home side looks to build on recent dramatic goalscoring form in Spanish La Liga action."
+  },
+  "401882776": {
+    "fingerprint": "0D99AD3C23AF3466",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-11T21:49:39.6714504+00:00",
+    "desc": "Atlético Madrid hosts Valencia in a Spanish La Liga clash at the Metropolitano as both sides look to secure a crucial victory."
+  },
+  "401882774": {
+    "fingerprint": "44EDBEE3F6A8F0D6",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-11T21:49:42.3334225+00:00",
+    "desc": "Athletic Club hits the road to take on Deportivo in a high-stakes Spanish La Liga showdown at the Riazor. Both sides look to secure vital points as the fierce regional rivals collide on the pitch."
+  },
+  "401882768": {
+    "fingerprint": "BB49E4272798A8F5",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-11T21:49:44.6741532+00:00",
+    "desc": "Real Sociedad returns home to the Reale Arena to lock horns with Getafe in Spanish La Liga action."
+  },
+  "401882770": {
+    "fingerprint": "8EAFC4A8EC83F1F5",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-11T21:49:57.8767529+00:00",
+    "desc": "First-place Barcelona visits winless Málaga at La Rosaleda looking to cement its grip atop La Liga. Powered by Raphinha's 21 goals and Lamine Yamal's 11 assists, the 15-0-1 visitors test Adrián Niño and the last-place hosts."
+  },
+  "401882769": {
+    "fingerprint": "B015266420E3520B",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-11T21:50:27.7751387+00:00",
+    "desc": "Fresh off a 4-2 Champions League win at Arsenal, Real Madrid returns to the Santiago Bernabéu to host Osasuna. Kylian Mbappé and Jude Bellingham look to carry that momentum for the second-place hosts against 10-goal threat Ante Budimir."
+  }
+}

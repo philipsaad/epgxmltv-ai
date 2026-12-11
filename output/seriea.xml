@@ -1,0 +1,875 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv date="20261211215154 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
+  <channel id="SerieA-ACMilan.it">
+    <display-name>AC Milan</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/103.png" />
+  </channel>
+  <channel id="SerieA-ASRoma.it">
+    <display-name>AS Roma</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/104.png" />
+  </channel>
+  <channel id="SerieA-Atalanta.it">
+    <display-name>Atalanta</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/105.png" />
+  </channel>
+  <channel id="SerieA-Bologna.it">
+    <display-name>Bologna</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/107.png" />
+  </channel>
+  <channel id="SerieA-Cagliari.it">
+    <display-name>Cagliari</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/2925.png" />
+  </channel>
+  <channel id="SerieA-Como.it">
+    <display-name>Como</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/2572.png" />
+  </channel>
+  <channel id="SerieA-Fiorentina.it">
+    <display-name>Fiorentina</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/109.png" />
+  </channel>
+  <channel id="SerieA-Frosinone.it">
+    <display-name>Frosinone</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/4057.png" />
+  </channel>
+  <channel id="SerieA-Genoa.it">
+    <display-name>Genoa</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/3263.png" />
+  </channel>
+  <channel id="SerieA-Internazionale.it">
+    <display-name>Internazionale</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/110.png" />
+  </channel>
+  <channel id="SerieA-Juventus.it">
+    <display-name>Juventus</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/111.png" />
+  </channel>
+  <channel id="SerieA-Lazio.it">
+    <display-name>Lazio</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/112.png" />
+  </channel>
+  <channel id="SerieA-Lecce.it">
+    <display-name>Lecce</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/113.png" />
+  </channel>
+  <channel id="SerieA-Monza.it">
+    <display-name>Monza</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/4007.png" />
+  </channel>
+  <channel id="SerieA-Napoli.it">
+    <display-name>Napoli</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/114.png" />
+  </channel>
+  <channel id="SerieA-Parma.it">
+    <display-name>Parma</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/115.png" />
+  </channel>
+  <channel id="SerieA-Sassuolo.it">
+    <display-name>Sassuolo</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/3997.png" />
+  </channel>
+  <channel id="SerieA-Torino.it">
+    <display-name>Torino</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/239.png" />
+  </channel>
+  <channel id="SerieA-Udinese.it">
+    <display-name>Udinese</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/118.png" />
+  </channel>
+  <channel id="SerieA-Venezia.it">
+    <display-name>Venezia</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/17530.png" />
+  </channel>
+  <programme start="20261212140000 +0000" stop="20261212161000 +0000" channel="SerieA-Venezia.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Venezia vs Cagliari</sub-title>
+    <desc lang="en">Venezia looks to escape the drop zone in a crucial early relegation six-pointer at Cagliari as both Italian Serie A sides clash at Unipol Domus.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Venezia</keyword>
+    <keyword lang="en">Cagliari</keyword>
+    <keyword lang="en">Unipol Domus</keyword>
+    <keyword lang="en">Cagliari</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212140000 +0000" stop="20261212161000 +0000" channel="SerieA-Cagliari.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Venezia vs Cagliari</sub-title>
+    <desc lang="en">Venezia looks to escape the drop zone in a crucial early relegation six-pointer at Cagliari as both Italian Serie A sides clash at Unipol Domus.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Venezia</keyword>
+    <keyword lang="en">Cagliari</keyword>
+    <keyword lang="en">Unipol Domus</keyword>
+    <keyword lang="en">Cagliari</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212170000 +0000" stop="20261212191000 +0000" channel="SerieA-Sassuolo.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Sassuolo vs Lecce</sub-title>
+    <desc lang="en">Lecce and Sassuolo clash in a vital mid-table Italian Serie A battle at Stadio Via del Mare as both sides look to build momentum.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Sassuolo</keyword>
+    <keyword lang="en">Lecce</keyword>
+    <keyword lang="en">Via Del Mare</keyword>
+    <keyword lang="en">Lecce</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212170000 +0000" stop="20261212191000 +0000" channel="SerieA-Lecce.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Sassuolo vs Lecce</sub-title>
+    <desc lang="en">Lecce and Sassuolo clash in a vital mid-table Italian Serie A battle at Stadio Via del Mare as both sides look to build momentum.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Sassuolo</keyword>
+    <keyword lang="en">Lecce</keyword>
+    <keyword lang="en">Via Del Mare</keyword>
+    <keyword lang="en">Lecce</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212194500 +0000" stop="20261212215500 +0000" channel="SerieA-Bologna.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Bologna vs Como</sub-title>
+    <desc lang="en">Como hosts Bologna in Italian Serie A action as the home side looks to strengthen its impressive credentials against tough European contenders.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Bologna</keyword>
+    <keyword lang="en">Como</keyword>
+    <keyword lang="en">Giuseppe Sinigaglia</keyword>
+    <keyword lang="en">Como</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212194500 +0000" stop="20261212215500 +0000" channel="SerieA-Como.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Bologna vs Como</sub-title>
+    <desc lang="en">Como hosts Bologna in Italian Serie A action as the home side looks to strengthen its impressive credentials against tough European contenders.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Bologna</keyword>
+    <keyword lang="en">Como</keyword>
+    <keyword lang="en">Giuseppe Sinigaglia</keyword>
+    <keyword lang="en">Como</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213113000 +0000" stop="20261213134000 +0000" channel="SerieA-ASRoma.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">AS Roma vs Lazio</sub-title>
+    <desc lang="en">First place is on the line in the Derby della Capitale as unbeaten Serie A leaders Lazio clash with fierce Stadio Olimpico rivals AS Roma. Powered by 13-goal forward Donyell Malen, second-place AS Roma can pull level on points against Mattia Zaccagni and Lazio.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">AS Roma</keyword>
+    <keyword lang="en">Lazio</keyword>
+    <keyword lang="en">Olimpico</keyword>
+    <keyword lang="en">Roma</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>5/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213113000 +0000" stop="20261213134000 +0000" channel="SerieA-Lazio.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">AS Roma vs Lazio</sub-title>
+    <desc lang="en">First place is on the line in the Derby della Capitale as unbeaten Serie A leaders Lazio clash with fierce Stadio Olimpico rivals AS Roma. Powered by 13-goal forward Donyell Malen, second-place AS Roma can pull level on points against Mattia Zaccagni and Lazio.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">AS Roma</keyword>
+    <keyword lang="en">Lazio</keyword>
+    <keyword lang="en">Olimpico</keyword>
+    <keyword lang="en">Roma</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>5/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="SerieA-Torino.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Torino vs Internazionale</sub-title>
+    <desc lang="en">Internazionale faces a tricky test against Torino at the San Siro as the hosts continue their pursuit of the Italian Serie A Scudetto lead.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Torino</keyword>
+    <keyword lang="en">Internazionale</keyword>
+    <keyword lang="en">San Siro</keyword>
+    <keyword lang="en">Milano</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213140000 +0000" stop="20261213161000 +0000" channel="SerieA-Internazionale.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Torino vs Internazionale</sub-title>
+    <desc lang="en">Internazionale faces a tricky test against Torino at the San Siro as the hosts continue their pursuit of the Italian Serie A Scudetto lead.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Torino</keyword>
+    <keyword lang="en">Internazionale</keyword>
+    <keyword lang="en">San Siro</keyword>
+    <keyword lang="en">Milano</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213170000 +0000" stop="20261213191000 +0000" channel="SerieA-Fiorentina.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Fiorentina vs Parma</sub-title>
+    <desc lang="en">Fiorentina travels to face Parma as they look to solidify their European qualification position in Italian Serie A.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Fiorentina</keyword>
+    <keyword lang="en">Parma</keyword>
+    <keyword lang="en">Ennio Tardini</keyword>
+    <keyword lang="en">Parma</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213170000 +0000" stop="20261213191000 +0000" channel="SerieA-Parma.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Fiorentina vs Parma</sub-title>
+    <desc lang="en">Fiorentina travels to face Parma as they look to solidify their European qualification position in Italian Serie A.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Fiorentina</keyword>
+    <keyword lang="en">Parma</keyword>
+    <keyword lang="en">Ennio Tardini</keyword>
+    <keyword lang="en">Parma</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213194500 +0000" stop="20261213215500 +0000" channel="SerieA-ACMilan.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">AC Milan vs Napoli</sub-title>
+    <desc lang="en">Fourth-place AC Milan brings surging form to Stadio Diego Armando Maradona as Adrien Rabiot and Gonçalo Ramos face Kevin De Bruyne and Napoli in a marquee Serie A clash. Milan aims to strengthen its top-four standing while ninth-place Napoli hunts a statement home win.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">AC Milan</keyword>
+    <keyword lang="en">Napoli</keyword>
+    <keyword lang="en">Stadio Diego Armando Maradona</keyword>
+    <keyword lang="en">Napoli</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>5/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213194500 +0000" stop="20261213215500 +0000" channel="SerieA-Napoli.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">AC Milan vs Napoli</sub-title>
+    <desc lang="en">Fourth-place AC Milan brings surging form to Stadio Diego Armando Maradona as Adrien Rabiot and Gonçalo Ramos face Kevin De Bruyne and Napoli in a marquee Serie A clash. Milan aims to strengthen its top-four standing while ninth-place Napoli hunts a statement home win.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">AC Milan</keyword>
+    <keyword lang="en">Napoli</keyword>
+    <keyword lang="en">Stadio Diego Armando Maradona</keyword>
+    <keyword lang="en">Napoli</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>5/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214173000 +0000" stop="20261214194000 +0000" channel="SerieA-Genoa.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Genoa vs Atalanta</sub-title>
+    <desc lang="en">Atalanta hosts Genoa in Italian Serie A action as the home side continues its aggressive pursuit of a top-four finish.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Genoa</keyword>
+    <keyword lang="en">Atalanta</keyword>
+    <keyword lang="en">New Balance Arena</keyword>
+    <keyword lang="en">Bergamo</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214173000 +0000" stop="20261214194000 +0000" channel="SerieA-Atalanta.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Genoa vs Atalanta</sub-title>
+    <desc lang="en">Atalanta hosts Genoa in Italian Serie A action as the home side continues its aggressive pursuit of a top-four finish.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Genoa</keyword>
+    <keyword lang="en">Atalanta</keyword>
+    <keyword lang="en">New Balance Arena</keyword>
+    <keyword lang="en">Bergamo</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214194500 +0000" stop="20261214215500 +0000" channel="SerieA-Monza.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Monza vs Juventus</sub-title>
+    <desc lang="en">Juventus welcomes Monza to Turin as the Bianconeri look to leverage their home advantage at Allianz Stadium in Italian Serie A action.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Monza</keyword>
+    <keyword lang="en">Juventus</keyword>
+    <keyword lang="en">Allianz Stadium</keyword>
+    <keyword lang="en">Torino</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214194500 +0000" stop="20261214215500 +0000" channel="SerieA-Juventus.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Monza vs Juventus</sub-title>
+    <desc lang="en">Juventus welcomes Monza to Turin as the Bianconeri look to leverage their home advantage at Allianz Stadium in Italian Serie A action.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Monza</keyword>
+    <keyword lang="en">Juventus</keyword>
+    <keyword lang="en">Allianz Stadium</keyword>
+    <keyword lang="en">Torino</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218173000 +0000" stop="20261218194000 +0000" channel="SerieA-Lazio.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Lazio vs Frosinone</sub-title>
+    <desc lang="en">Serie A. Lazio (11-3-0) visit Frosinone (8-3-4) at Stadio Benito Stirpe in Frosinone.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Lazio</keyword>
+    <keyword lang="en">Frosinone</keyword>
+    <keyword lang="en">Stadio Benito Stirpe</keyword>
+    <keyword lang="en">Frosinone</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218173000 +0000" stop="20261218194000 +0000" channel="SerieA-Frosinone.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Lazio vs Frosinone</sub-title>
+    <desc lang="en">Serie A. Lazio (11-3-0) visit Frosinone (8-3-4) at Stadio Benito Stirpe in Frosinone.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Lazio</keyword>
+    <keyword lang="en">Frosinone</keyword>
+    <keyword lang="en">Stadio Benito Stirpe</keyword>
+    <keyword lang="en">Frosinone</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218194500 +0000" stop="20261218215500 +0000" channel="SerieA-Internazionale.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Internazionale vs Lecce</sub-title>
+    <desc lang="en">Serie A. Internazionale (10-3-1) visit Lecce (4-1-9) at Via Del Mare in Lecce.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Internazionale</keyword>
+    <keyword lang="en">Lecce</keyword>
+    <keyword lang="en">Via Del Mare</keyword>
+    <keyword lang="en">Lecce</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261218194500 +0000" stop="20261218215500 +0000" channel="SerieA-Lecce.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Internazionale vs Lecce</sub-title>
+    <desc lang="en">Serie A. Internazionale (10-3-1) visit Lecce (4-1-9) at Via Del Mare in Lecce.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Internazionale</keyword>
+    <keyword lang="en">Lecce</keyword>
+    <keyword lang="en">Via Del Mare</keyword>
+    <keyword lang="en">Lecce</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+</tv>

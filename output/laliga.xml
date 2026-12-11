@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tv date="20261211215027 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
+  <channel id="LaLiga-Alaves.es">
+    <display-name>Alavés</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/96.png" />
+  </channel>
+  <channel id="LaLiga-AthleticClub.es">
+    <display-name>Athletic Club</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/93.png" />
+  </channel>
+  <channel id="LaLiga-AtleticoMadrid.es">
+    <display-name>Atlético Madrid</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/1068.png" />
+  </channel>
+  <channel id="LaLiga-Barcelona.es">
+    <display-name>Barcelona</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/83.png" />
+  </channel>
+  <channel id="LaLiga-CeltaVigo.es">
+    <display-name>Celta Vigo</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/85.png" />
+  </channel>
+  <channel id="LaLiga-Deportivo.es">
+    <display-name>Deportivo</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/90.png" />
+  </channel>
+  <channel id="LaLiga-Elche.es">
+    <display-name>Elche</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/3751.png" />
+  </channel>
+  <channel id="LaLiga-Espanyol.es">
+    <display-name>Espanyol</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/88.png" />
+  </channel>
+  <channel id="LaLiga-Getafe.es">
+    <display-name>Getafe</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/2922.png" />
+  </channel>
+  <channel id="LaLiga-Levante.es">
+    <display-name>Levante</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/1538.png" />
+  </channel>
+  <channel id="LaLiga-Malaga.es">
+    <display-name>Málaga</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/99.png" />
+  </channel>
+  <channel id="LaLiga-Osasuna.es">
+    <display-name>Osasuna</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/97.png" />
+  </channel>
+  <channel id="LaLiga-RacingSantander.es">
+    <display-name>Racing Santander</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/87.png" />
+  </channel>
+  <channel id="LaLiga-RayoVallecano.es">
+    <display-name>Rayo Vallecano</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/101.png" />
+  </channel>
+  <channel id="LaLiga-RealBetis.es">
+    <display-name>Real Betis</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/244.png" />
+  </channel>
+  <channel id="LaLiga-RealMadrid.es">
+    <display-name>Real Madrid</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/86.png" />
+  </channel>
+  <channel id="LaLiga-RealSociedad.es">
+    <display-name>Real Sociedad</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/89.png" />
+  </channel>
+  <channel id="LaLiga-Sevilla.es">
+    <display-name>Sevilla</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/243.png" />
+  </channel>
+  <channel id="LaLiga-Valencia.es">
+    <display-name>Valencia</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/94.png" />
+  </channel>
+  <channel id="LaLiga-Villarreal.es">
+    <display-name>Villarreal</display-name>
+    <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/102.png" />
+  </channel>
+  <programme start="20261212130000 +0000" stop="20261212151000 +0000" channel="LaLiga-Alaves.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Alavés vs Levante</sub-title>
+    <desc lang="en">Levante hosts Alavés in a pivotal Spanish La Liga lower-table clash at Estadi Ciutat de València. Both sides look to secure crucial points as the battle to climb away from the danger zone heats up.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Alavés</keyword>
+    <keyword lang="en">Levante</keyword>
+    <keyword lang="en">Estadi Ciutat de València</keyword>
+    <keyword lang="en">Manises</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212130000 +0000" stop="20261212151000 +0000" channel="LaLiga-Levante.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Alavés vs Levante</sub-title>
+    <desc lang="en">Levante hosts Alavés in a pivotal Spanish La Liga lower-table clash at Estadi Ciutat de València. Both sides look to secure crucial points as the battle to climb away from the danger zone heats up.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Alavés</keyword>
+    <keyword lang="en">Levante</keyword>
+    <keyword lang="en">Estadi Ciutat de València</keyword>
+    <keyword lang="en">Manises</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212151500 +0000" stop="20261212172500 +0000" channel="LaLiga-RayoVallecano.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Rayo Vallecano vs Villarreal</sub-title>
+    <desc lang="en">Villarreal hosts Rayo Vallecano at Estadio de la Cerámica in a high-stakes Spanish La Liga fixture as both sides battle to secure a vital position in the European qualification chase.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Rayo Vallecano</keyword>
+    <keyword lang="en">Villarreal</keyword>
+    <keyword lang="en">Estadio de la Cerámica</keyword>
+    <keyword lang="en">Villarreal</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212151500 +0000" stop="20261212172500 +0000" channel="LaLiga-Villarreal.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Rayo Vallecano vs Villarreal</sub-title>
+    <desc lang="en">Villarreal hosts Rayo Vallecano at Estadio de la Cerámica in a high-stakes Spanish La Liga fixture as both sides battle to secure a vital position in the European qualification chase.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Rayo Vallecano</keyword>
+    <keyword lang="en">Villarreal</keyword>
+    <keyword lang="en">Estadio de la Cerámica</keyword>
+    <keyword lang="en">Villarreal</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212173000 +0000" stop="20261212194000 +0000" channel="LaLiga-Barcelona.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Barcelona vs Málaga</sub-title>
+    <desc lang="en">First-place Barcelona visits winless Málaga at La Rosaleda looking to cement its grip atop La Liga. Powered by Raphinha's 21 goals and Lamine Yamal's 11 assists, the 15-0-1 visitors test Adrián Niño and the last-place hosts.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Barcelona</keyword>
+    <keyword lang="en">Málaga</keyword>
+    <keyword lang="en">La Rosaleda</keyword>
+    <keyword lang="en">Malaga</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212173000 +0000" stop="20261212194000 +0000" channel="LaLiga-Malaga.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Barcelona vs Málaga</sub-title>
+    <desc lang="en">First-place Barcelona visits winless Málaga at La Rosaleda looking to cement its grip atop La Liga. Powered by Raphinha's 21 goals and Lamine Yamal's 11 assists, the 15-0-1 visitors test Adrián Niño and the last-place hosts.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Barcelona</keyword>
+    <keyword lang="en">Málaga</keyword>
+    <keyword lang="en">La Rosaleda</keyword>
+    <keyword lang="en">Malaga</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212221000 +0000" channel="LaLiga-RacingSantander.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Racing Santander vs Real Betis</sub-title>
+    <desc lang="en">Real Betis hosts Racing Santander at Estadio La Cartuja as the home side looks to build on recent dramatic goalscoring form in Spanish La Liga action.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Racing Santander</keyword>
+    <keyword lang="en">Real Betis</keyword>
+    <keyword lang="en">Estadio La Cartuja</keyword>
+    <keyword lang="en">Sevilla</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212200000 +0000" stop="20261212221000 +0000" channel="LaLiga-RealBetis.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Racing Santander vs Real Betis</sub-title>
+    <desc lang="en">Real Betis hosts Racing Santander at Estadio La Cartuja as the home side looks to build on recent dramatic goalscoring form in Spanish La Liga action.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Racing Santander</keyword>
+    <keyword lang="en">Real Betis</keyword>
+    <keyword lang="en">Estadio La Cartuja</keyword>
+    <keyword lang="en">Sevilla</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213130000 +0000" stop="20261213151000 +0000" channel="LaLiga-Valencia.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Valencia vs Atlético Madrid</sub-title>
+    <desc lang="en">Atlético Madrid hosts Valencia in a Spanish La Liga clash at the Metropolitano as both sides look to secure a crucial victory.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Valencia</keyword>
+    <keyword lang="en">Atlético Madrid</keyword>
+    <keyword lang="en">Riyadh Air Metropolitano</keyword>
+    <keyword lang="en">Madrid</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213130000 +0000" stop="20261213151000 +0000" channel="LaLiga-AtleticoMadrid.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Valencia vs Atlético Madrid</sub-title>
+    <desc lang="en">Atlético Madrid hosts Valencia in a Spanish La Liga clash at the Metropolitano as both sides look to secure a crucial victory.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Valencia</keyword>
+    <keyword lang="en">Atlético Madrid</keyword>
+    <keyword lang="en">Riyadh Air Metropolitano</keyword>
+    <keyword lang="en">Madrid</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213151500 +0000" stop="20261213172500 +0000" channel="LaLiga-AthleticClub.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Athletic Club vs Deportivo</sub-title>
+    <desc lang="en">Athletic Club hits the road to take on Deportivo in a high-stakes Spanish La Liga showdown at the Riazor. Both sides look to secure vital points as the fierce regional rivals collide on the pitch.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Athletic Club</keyword>
+    <keyword lang="en">Deportivo</keyword>
+    <keyword lang="en">Riazor</keyword>
+    <keyword lang="en">La Coruña</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213151500 +0000" stop="20261213172500 +0000" channel="LaLiga-Deportivo.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Athletic Club vs Deportivo</sub-title>
+    <desc lang="en">Athletic Club hits the road to take on Deportivo in a high-stakes Spanish La Liga showdown at the Riazor. Both sides look to secure vital points as the fierce regional rivals collide on the pitch.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Athletic Club</keyword>
+    <keyword lang="en">Deportivo</keyword>
+    <keyword lang="en">Riazor</keyword>
+    <keyword lang="en">La Coruña</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213173000 +0000" stop="20261213194000 +0000" channel="LaLiga-Getafe.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Getafe vs Real Sociedad</sub-title>
+    <desc lang="en">Real Sociedad returns home to the Reale Arena to lock horns with Getafe in Spanish La Liga action.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Getafe</keyword>
+    <keyword lang="en">Real Sociedad</keyword>
+    <keyword lang="en">Reale Arena</keyword>
+    <keyword lang="en">San Sebastian</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213173000 +0000" stop="20261213194000 +0000" channel="LaLiga-RealSociedad.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Getafe vs Real Sociedad</sub-title>
+    <desc lang="en">Real Sociedad returns home to the Reale Arena to lock horns with Getafe in Spanish La Liga action.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Getafe</keyword>
+    <keyword lang="en">Real Sociedad</keyword>
+    <keyword lang="en">Reale Arena</keyword>
+    <keyword lang="en">San Sebastian</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213200000 +0000" stop="20261213221000 +0000" channel="LaLiga-Osasuna.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Osasuna vs Real Madrid</sub-title>
+    <desc lang="en">Fresh off a 4-2 Champions League win at Arsenal, Real Madrid returns to the Santiago Bernabéu to host Osasuna. Kylian Mbappé and Jude Bellingham look to carry that momentum for the second-place hosts against 10-goal threat Ante Budimir.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Osasuna</keyword>
+    <keyword lang="en">Real Madrid</keyword>
+    <keyword lang="en">Santiago Bernabéu</keyword>
+    <keyword lang="en">Madrid</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261213200000 +0000" stop="20261213221000 +0000" channel="LaLiga-RealMadrid.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Osasuna vs Real Madrid</sub-title>
+    <desc lang="en">Fresh off a 4-2 Champions League win at Arsenal, Real Madrid returns to the Santiago Bernabéu to host Osasuna. Kylian Mbappé and Jude Bellingham look to carry that momentum for the second-place hosts against 10-goal threat Ante Budimir.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Osasuna</keyword>
+    <keyword lang="en">Real Madrid</keyword>
+    <keyword lang="en">Santiago Bernabéu</keyword>
+    <keyword lang="en">Madrid</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214200000 +0000" stop="20261214221000 +0000" channel="LaLiga-CeltaVigo.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Celta Vigo vs Espanyol</sub-title>
+    <desc lang="en">La Liga. Celta Vigo (2-7-6) visit Espanyol (4-5-6) at RCDE Stadium in Barcelona.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Celta Vigo</keyword>
+    <keyword lang="en">Espanyol</keyword>
+    <keyword lang="en">RCDE Stadium</keyword>
+    <keyword lang="en">Barcelona</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261214200000 +0000" stop="20261214221000 +0000" channel="LaLiga-Espanyol.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Celta Vigo vs Espanyol</sub-title>
+    <desc lang="en">La Liga. Celta Vigo (2-7-6) visit Espanyol (4-5-6) at RCDE Stadium in Barcelona.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Celta Vigo</keyword>
+    <keyword lang="en">Espanyol</keyword>
+    <keyword lang="en">RCDE Stadium</keyword>
+    <keyword lang="en">Barcelona</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+</tv>

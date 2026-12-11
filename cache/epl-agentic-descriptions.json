@@ -70,53 +70,53 @@
     "desc": "Sunderland travel to face Newcastle United in an intense Tyne-Wear derby as both sides renew their fierce rivalry at St. James' Park."
   },
   "401879206": {
-    "fingerprint": "5658F9B052A44A51",
+    "fingerprint": "F79C798E0926ADB2",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-08T17:39:58.2761233+00:00",
-    "desc": "Fulham and Brentford battle for crucial local bragging rights in a tense London derby at Craven Cottage."
+    "generatedUtc": "2026-12-11T21:47:57.6373901+00:00",
+    "desc": "Fulham and Brentford clash in a hard-fought West London derby at Craven Cottage as both sides look to secure vital Premier League points."
   },
   "401878744": {
-    "fingerprint": "F2B9DD557828B2AA",
+    "fingerprint": "DA589359067B135C",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-07T17:57:26.4280832+00:00",
-    "desc": "Ipswich Town looks to defend home turf at Portman Road against a surging Newcastle United squad in English Premier League action."
+    "generatedUtc": "2026-12-11T21:48:00.1854261+00:00",
+    "desc": "Newcastle United hits the road to face Ipswich Town at Portman Road as the visitors look to bounce back from a recent derby defeat."
   },
   "401878743": {
-    "fingerprint": "B848BA846015EC11",
+    "fingerprint": "17570C5C6486F232",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-10T21:41:04.1840580+00:00",
-    "desc": "Stung by a Champions League loss to FC Porto, Liverpool lean on Alexander Isak and Florian Wirtz to rebound at Anfield. Only two points back in a tight top-five battle, hungry Leeds United arrive fresh off Dominic Calvert-Lewin's late heroics."
+    "generatedUtc": "2026-12-11T21:48:29.3140840+00:00",
+    "desc": "Third-place Liverpool defend a two-point edge over fifth-place Leeds United at Anfield with Virgil van Dijk a major injury doubt. Seven-goal forwards Alexander Isak and Dominic Calvert-Lewin collide as Leeds arrive without injured Noah Okafor and Brenden Aaronson."
   },
   "401878746": {
-    "fingerprint": "E9FC86C0093AD7E9",
+    "fingerprint": "817BF532B0940CCD",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-10T21:40:41.0249881+00:00",
-    "desc": "Arsenal host AFC Bournemouth at Emirates Stadium for an important English Premier League clash near the top of the table."
+    "generatedUtc": "2026-12-11T21:48:02.8753596+00:00",
+    "desc": "Arsenal looks to secure vital points at the Emirates Stadium as they host AFC Bournemouth in English Premier League action."
   },
   "401878745": {
-    "fingerprint": "76ACD797F29001C6",
+    "fingerprint": "25FDE065F043B3A3",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-08T17:40:28.0864263+00:00",
-    "desc": "Brighton & Hove Albion host Everton in an English Premier League clash as the visitors look to snap a four-match winless run at the American Express Stadium."
+    "generatedUtc": "2026-12-11T21:48:05.4394016+00:00",
+    "desc": "Brighton & Hove Albion return to the American Express Stadium looking to bounce back in the English Premier League as they host Everton."
   },
   "401878741": {
-    "fingerprint": "CA8C1E5186E1C13D",
+    "fingerprint": "80D640D716007EC1",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-08T17:40:36.4764021+00:00",
-    "desc": "Sunderland hosts Nottingham Forest at the Stadium of Light in an English Premier League clash with crucial points on the line for both clubs."
+    "generatedUtc": "2026-12-11T21:48:12.7866584+00:00",
+    "desc": "Sunderland welcomes Nottingham Forest to the Stadium of Light in an English Premier League clash, with Brian Brobbey expected to return from injury to boost the home side."
   },
   "401878742": {
-    "fingerprint": "A9E4CE3AC32D0AA9",
+    "fingerprint": "F4D64938A731A336",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-10T21:41:30.3800989+00:00",
-    "desc": "Enzo Fernández faces his former club as second-place Manchester City host Chelsea in a marquee Premier League clash at Etihad Stadium. With five points separating the Big Six rivals, 12-goal scorer Erling Haaland squares off against Cole Palmer and Morgan Rogers."
+    "generatedUtc": "2026-12-11T21:49:15.9157293+00:00",
+    "desc": "Manchester City midfielder Enzo Fernández faces former club Chelsea in a high-stakes tactical showdown at Etihad Stadium. With five points separating the Big Six rivals, 12-goal scorer Erling Haaland powers the hosts against Cole Palmer and Morgan Rogers."
   },
   "401879208": {
     "fingerprint": "40C15C1E6F231CB4",
@@ -126,17 +126,17 @@
     "desc": "Coventry City faces a stern test at Coventry Building Society Arena as they host Aston Villa in English Premier League action."
   },
   "401879207": {
-    "fingerprint": "20465734192E6C9A",
+    "fingerprint": "92235C8332F0AFD8",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-10T21:40:49.4248259+00:00",
-    "desc": "Crystal Palace welcome Manchester United to Selhurst Park as both sides look to climb the Premier League table and distance themselves from the relegation zone."
+    "generatedUtc": "2026-12-11T21:48:15.2279180+00:00",
+    "desc": "Manchester United travels to take on Crystal Palace in a high-stakes Premier League clash at Selhurst Park."
   },
   "401879205": {
-    "fingerprint": "66879E9D7266AE73",
+    "fingerprint": "00C38A2FD791790E",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-09T19:43:44.7563586+00:00",
-    "desc": "Tottenham Hotspur makes a tricky away trip to face Hull City at The MKM Stadium as both English Premier League sides look to secure a crucial victory."
+    "generatedUtc": "2026-12-11T21:48:22.7989943+00:00",
+    "desc": "Tottenham Hotspur travels to face Hull City at The MKM Stadium as both English Premier League sides look to secure vital league points."
   }
 }
