@@ -112,18 +112,18 @@
     "desc": "Sunderland welcomes Nottingham Forest to the Stadium of Light in an English Premier League clash, with Brian Brobbey expected to return from injury to boost the home side."
   },
   "401878742": {
-    "fingerprint": "F4D64938A731A336",
+    "fingerprint": "96F63E534A79B324",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-11T21:49:15.9157293+00:00",
-    "desc": "Manchester City midfielder Enzo Fernández faces former club Chelsea in a high-stakes tactical showdown at Etihad Stadium. With five points separating the Big Six rivals, 12-goal scorer Erling Haaland powers the hosts against Cole Palmer and Morgan Rogers."
+    "generatedUtc": "2026-12-11T22:40:29.4192327+00:00",
+    "desc": "In a high-stakes Big Six clash at Etihad Stadium, Manchester City host Chelsea as the hosts' manager faces his former club. With five points separating the sides, 12-goal scorer Erling Haaland leads the attack against Cole Palmer and Morgan Rogers."
   },
   "401879208": {
-    "fingerprint": "40C15C1E6F231CB4",
+    "fingerprint": "EDBE828EB82CA597",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-08T17:40:57.8441153+00:00",
-    "desc": "Coventry City faces a stern test at Coventry Building Society Arena as they host Aston Villa in English Premier League action."
+    "generatedUtc": "2026-12-11T22:39:28.8007175+00:00",
+    "desc": "Aston Villa hits the road to face Coventry City at the Coventry Building Society Arena as both English Premier League sides look to capture crucial three points."
   },
   "401879207": {
     "fingerprint": "92235C8332F0AFD8",
@@ -133,10 +133,10 @@
     "desc": "Manchester United travels to take on Crystal Palace in a high-stakes Premier League clash at Selhurst Park."
   },
   "401879205": {
-    "fingerprint": "00C38A2FD791790E",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-11T21:48:22.7989943+00:00",
-    "desc": "Tottenham Hotspur travels to face Hull City at The MKM Stadium as both English Premier League sides look to secure vital league points."
+    "fingerprint": "9E41B495D12D9A6E",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-11T22:41:10.6513642+00:00",
+    "desc": "Tottenham Hotspur look to bounce back from a 1-1 draw with Fulham as James Maddison aims to spark their attack at The MKM Stadium against Hull City. Separated by one point in a tight top-four race, Hull lean on leading scorer Oliver McBurnie at home."
   }
 }

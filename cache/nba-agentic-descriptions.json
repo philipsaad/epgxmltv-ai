@@ -301,11 +301,11 @@
     "desc": "The San Antonio Spurs host the LA Clippers in a regular season matchup at the Frost Bank Center as the teams clash on the hardwood."
   },
   "401910103": {
-    "fingerprint": "4F36491DA1DD9FD7",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-10T21:38:45.1089794+00:00",
-    "desc": "The New Orleans Pelicans travel to face the Sacramento Kings in an NBA regular season matchup. Both teams look to spark some momentum as the winter schedule heats up."
+    "fingerprint": "A3653CFBF64E7B4A",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-11T22:39:16.0461420+00:00",
+    "desc": "Fresh off a 14-point fourth-quarter comeback led by Darius Acuff Jr., the Sacramento Kings chase consecutive wins against the visiting New Orleans Pelicans. Zion Williamson and newly acquired Jalen Green look to snap a three-game skid in Western Conference action."
   },
   "401910104": {
     "fingerprint": "9DC5A3CB9965E0BA",

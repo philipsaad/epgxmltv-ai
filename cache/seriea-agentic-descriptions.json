@@ -61,5 +61,19 @@
     "tier": "Deep",
     "generatedUtc": "2026-12-11T21:51:54.9051185+00:00",
     "desc": "Fourth-place AC Milan brings surging form to Stadio Diego Armando Maradona as Adrien Rabiot and Gonçalo Ramos face Kevin De Bruyne and Napoli in a marquee Serie A clash. Milan aims to strengthen its top-four standing while ninth-place Napoli hunts a statement home win."
+  },
+  "401875016": {
+    "fingerprint": "B023048221913E29",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-11T22:42:19.9596071+00:00",
+    "desc": "Unbeaten Serie A leader Lazio puts its 11-3-0 record on the line against sixth-place Frosinone at Stadio Benito Stirpe. Playmaker Mattia Zaccagni and leading scorer Tijjani Noslin spearhead the visitors against eight-goal forward Antonio Raimondo in a top-six clash."
+  },
+  "401874996": {
+    "fingerprint": "B9FB14CA5F58AD27",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-11T22:42:58.1294665+00:00",
+    "desc": "Top scorer Marcus Thuram and third-place Internazionale visit Via Del Mare chasing unbeaten Lazio in the Serie A Scudetto race. Fresh off stunning Napoli, Lassana Coulibaly and Lecce aim to spark another upset and pad their relegation cushion."
   }
 }

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261211215154 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
+<tv date="20261211224258 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
   <channel id="SerieA-ACMilan.it">
     <display-name>AC Milan</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/103.png" />
@@ -731,7 +731,7 @@
   <programme start="20261218173000 +0000" stop="20261218194000 +0000" channel="SerieA-Lazio.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Lazio vs Frosinone</sub-title>
-    <desc lang="en">Serie A. Lazio (11-3-0) visit Frosinone (8-3-4) at Stadio Benito Stirpe in Frosinone.</desc>
+    <desc lang="en">Unbeaten Serie A leader Lazio puts its 11-3-0 record on the line against sixth-place Frosinone at Stadio Benito Stirpe. Playmaker Mattia Zaccagni and leading scorer Tijjani Noslin spearhead the visitors against eight-goal forward Antonio Raimondo in a top-six clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -767,7 +767,7 @@
   <programme start="20261218173000 +0000" stop="20261218194000 +0000" channel="SerieA-Frosinone.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Lazio vs Frosinone</sub-title>
-    <desc lang="en">Serie A. Lazio (11-3-0) visit Frosinone (8-3-4) at Stadio Benito Stirpe in Frosinone.</desc>
+    <desc lang="en">Unbeaten Serie A leader Lazio puts its 11-3-0 record on the line against sixth-place Frosinone at Stadio Benito Stirpe. Playmaker Mattia Zaccagni and leading scorer Tijjani Noslin spearhead the visitors against eight-goal forward Antonio Raimondo in a top-six clash.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -803,7 +803,7 @@
   <programme start="20261218194500 +0000" stop="20261218215500 +0000" channel="SerieA-Internazionale.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Internazionale vs Lecce</sub-title>
-    <desc lang="en">Serie A. Internazionale (10-3-1) visit Lecce (4-1-9) at Via Del Mare in Lecce.</desc>
+    <desc lang="en">Top scorer Marcus Thuram and third-place Internazionale visit Via Del Mare chasing unbeaten Lazio in the Serie A Scudetto race. Fresh off stunning Napoli, Lassana Coulibaly and Lecce aim to spark another upset and pad their relegation cushion.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -839,7 +839,7 @@
   <programme start="20261218194500 +0000" stop="20261218215500 +0000" channel="SerieA-Lecce.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Internazionale vs Lecce</sub-title>
-    <desc lang="en">Serie A. Internazionale (10-3-1) visit Lecce (4-1-9) at Via Del Mare in Lecce.</desc>
+    <desc lang="en">Top scorer Marcus Thuram and third-place Internazionale visit Via Del Mare chasing unbeaten Lazio in the Serie A Scudetto race. Fresh off stunning Napoli, Lassana Coulibaly and Lecce aim to spark another upset and pad their relegation cushion.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>

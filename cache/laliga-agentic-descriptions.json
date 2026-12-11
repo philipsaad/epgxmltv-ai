@@ -54,5 +54,12 @@
     "tier": "Deep",
     "generatedUtc": "2026-12-11T21:50:27.7751387+00:00",
     "desc": "Fresh off a 4-2 Champions League win at Arsenal, Real Madrid returns to the Santiago Bernabéu to host Osasuna. Kylian Mbappé and Jude Bellingham look to carry that momentum for the second-place hosts against 10-goal threat Ante Budimir."
+  },
+  "401882772": {
+    "fingerprint": "B2387B1C3BC766F9",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-11T22:41:26.4023494+00:00",
+    "desc": "Espanyol and Celta Vigo clash in a high-stakes Spanish La Liga fixture at RCDE Stadium as both sides battle for crucial mid-table points."
   }
 }

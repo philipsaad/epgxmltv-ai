@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261211215027 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
+<tv date="20261211224126 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
   <channel id="LaLiga-Alaves.es">
     <display-name>Alavés</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/96.png" />
@@ -659,7 +659,7 @@
   <programme start="20261214200000 +0000" stop="20261214221000 +0000" channel="LaLiga-CeltaVigo.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Celta Vigo vs Espanyol</sub-title>
-    <desc lang="en">La Liga. Celta Vigo (2-7-6) visit Espanyol (4-5-6) at RCDE Stadium in Barcelona.</desc>
+    <desc lang="en">Espanyol and Celta Vigo clash in a high-stakes Spanish La Liga fixture at RCDE Stadium as both sides battle for crucial mid-table points.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -695,7 +695,7 @@
   <programme start="20261214200000 +0000" stop="20261214221000 +0000" channel="LaLiga-Espanyol.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Celta Vigo vs Espanyol</sub-title>
-    <desc lang="en">La Liga. Celta Vigo (2-7-6) visit Espanyol (4-5-6) at RCDE Stadium in Barcelona.</desc>
+    <desc lang="en">Espanyol and Celta Vigo clash in a high-stakes Spanish La Liga fixture at RCDE Stadium as both sides battle for crucial mid-table points.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
