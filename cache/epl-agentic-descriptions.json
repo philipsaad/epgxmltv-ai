@@ -126,17 +126,38 @@
     "desc": "Aston Villa hits the road to face Coventry City at the Coventry Building Society Arena as both English Premier League sides look to capture crucial three points."
   },
   "401879207": {
-    "fingerprint": "92235C8332F0AFD8",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-11T21:48:15.2279180+00:00",
-    "desc": "Manchester United travels to take on Crystal Palace in a high-stakes Premier League clash at Selhurst Park."
-  },
-  "401879205": {
-    "fingerprint": "9E41B495D12D9A6E",
+    "fingerprint": "8BE930C647849B1A",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-11T22:41:10.6513642+00:00",
-    "desc": "Tottenham Hotspur look to bounce back from a 1-1 draw with Fulham as James Maddison aims to spark their attack at The MKM Stadium against Hull City. Separated by one point in a tight top-four race, Hull lean on leading scorer Oliver McBurnie at home."
+    "generatedUtc": "2026-12-12T21:18:41.5975143+00:00",
+    "desc": "Stakes are sky-high at Selhurst Park as 19th-place Manchester United visits 20th-place Crystal Palace in a pivotal bottom-of-the-table clash. Separated by just three points, Bruno Fernandes and Yéremy Pino lead their clubs in a desperate Premier League battle."
+  },
+  "401879205": {
+    "fingerprint": "08BD26E3F3A59D3E",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-12T21:18:07.4511029+00:00",
+    "desc": "Hull City hosts Tottenham Hotspur in a crucial English Premier League showdown at The MKM Stadium. Both sides enter the fixture looking to secure vital three points as the league campaign intensifies."
+  },
+  "401879203": {
+    "fingerprint": "C821126FAC439522",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-12T21:18:10.0504738+00:00",
+    "desc": "Fresh off a strong win, Brentford welcomes Newcastle United to Gtech Community Stadium for a crucial mid-winter Premier League clash."
+  },
+  "401879199": {
+    "fingerprint": "EED66CDABDB37F21",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-12T21:18:12.5932344+00:00",
+    "desc": "Hull City faces a daunting Premier League test as they travel to the Etihad Stadium to take on powerhouse Manchester City."
+  },
+  "401879200": {
+    "fingerprint": "0B4ABACE6E4C253C",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-12T21:19:19.3121153+00:00",
+    "desc": "Third-place Liverpool looks to end a goalscoring drought at Anfield in a Big Six clash with Tottenham Hotspur. After a wasteful 0-0 draw with Leeds, Alexander Isak and Florian Wirtz spearhead Andoni Iraola's attack against James Maddison and Roberto De Zerbi's side."
   }
 }

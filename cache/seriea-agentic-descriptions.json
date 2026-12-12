@@ -21,11 +21,11 @@
     "desc": "Como hosts Bologna in Italian Serie A action as the home side looks to strengthen its impressive credentials against tough European contenders."
   },
   "401874766": {
-    "fingerprint": "E8728E9DB758C34C",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-11T21:50:51.1378550+00:00",
-    "desc": "Internazionale faces a tricky test against Torino at the San Siro as the hosts continue their pursuit of the Italian Serie A Scudetto lead."
+    "fingerprint": "9382B2BF337DA4DA",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-12T21:21:25.3928252+00:00",
+    "desc": "Third-place Internazionale reshuffle their defense after dropping Yann Bisseck amid off-field news as Torino visit the San Siro. Nine-goal striker Marcus Thuram leads the hosts' attack against Ché Adams and a visiting side eyeing a major Serie A upset."
   },
   "401874761": {
     "fingerprint": "9134F525B1EBA4C4",
@@ -56,11 +56,11 @@
     "desc": "First place is on the line in the Derby della Capitale as unbeaten Serie A leaders Lazio clash with fierce Stadio Olimpico rivals AS Roma. Powered by 13-goal forward Donyell Malen, second-place AS Roma can pull level on points against Mattia Zaccagni and Lazio."
   },
   "401875028": {
-    "fingerprint": "2D67589D50FA6A8A",
+    "fingerprint": "DBA6CB498712CB0D",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-11T21:51:54.9051185+00:00",
-    "desc": "Fourth-place AC Milan brings surging form to Stadio Diego Armando Maradona as Adrien Rabiot and Gonçalo Ramos face Kevin De Bruyne and Napoli in a marquee Serie A clash. Milan aims to strengthen its top-four standing while ninth-place Napoli hunts a statement home win."
+    "generatedUtc": "2026-12-12T21:21:58.4037647+00:00",
+    "desc": "Fourth-place AC Milan bring momentum from a 3-0 Europa League win into a heavyweight Serie A showdown at Napoli. Adrien Rabiot and Gonçalo Ramos lead the visitors against Kevin De Bruyne, who tops Napoli in goals amid PSV Eindhoven transfer headlines."
   },
   "401875016": {
     "fingerprint": "B023048221913E29",
@@ -70,10 +70,31 @@
     "desc": "Unbeaten Serie A leader Lazio puts its 11-3-0 record on the line against sixth-place Frosinone at Stadio Benito Stirpe. Playmaker Mattia Zaccagni and leading scorer Tijjani Noslin spearhead the visitors against eight-goal forward Antonio Raimondo in a top-six clash."
   },
   "401874996": {
-    "fingerprint": "B9FB14CA5F58AD27",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-11T22:42:58.1294665+00:00",
-    "desc": "Top scorer Marcus Thuram and third-place Internazionale visit Via Del Mare chasing unbeaten Lazio in the Serie A Scudetto race. Fresh off stunning Napoli, Lassana Coulibaly and Lecce aim to spark another upset and pad their relegation cushion."
+    "fingerprint": "04AC7A9C14F9FC03",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-12T21:20:54.4451206+00:00",
+    "desc": "Lecce host Internazionale in Italian Serie A action as the visitors look to maintain their dominant league form away from home."
+  },
+  "401874973": {
+    "fingerprint": "03C129AAA9428BF6",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-12T21:20:56.6922338+00:00",
+    "desc": "Sassuolo and Parma battle for crucial mid-table points in Italian Serie A action at Mapei Stadium."
+  },
+  "401875044": {
+    "fingerprint": "B919DD53D288B594",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-12T21:20:59.3060404+00:00",
+    "desc": "AC Milan host Como in a challenging Italian Serie A test at San Siro as both sides look to secure a crucial victory."
+  },
+  "401874813": {
+    "fingerprint": "8D14B0EDBCA7C3A0",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-12T21:21:01.9681517+00:00",
+    "desc": "Historic Italian rivals AS Roma and Juventus face off in a marquee Serie A clash at the Stadio Olimpico."
   }
 }

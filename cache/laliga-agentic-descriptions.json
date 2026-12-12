@@ -49,11 +49,11 @@
     "desc": "First-place Barcelona visits winless Málaga at La Rosaleda looking to cement its grip atop La Liga. Powered by Raphinha's 21 goals and Lamine Yamal's 11 assists, the 15-0-1 visitors test Adrián Niño and the last-place hosts."
   },
   "401882769": {
-    "fingerprint": "B015266420E3520B",
+    "fingerprint": "0AA84A0C5F1FDC5F",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-11T21:50:27.7751387+00:00",
-    "desc": "Fresh off a 4-2 Champions League win at Arsenal, Real Madrid returns to the Santiago Bernabéu to host Osasuna. Kylian Mbappé and Jude Bellingham look to carry that momentum for the second-place hosts against 10-goal threat Ante Budimir."
+    "generatedUtc": "2026-12-12T21:20:11.5665541+00:00",
+    "desc": "Vinícius Júnior returns to the starting XI under the Santiago Bernabéu lights as Real Madrid host Osasuna. Backed by Jose Mourinho after sitting out the Champions League win at Arsenal, he joins 14-goal star Kylian Mbappé against 10-goal threat Ante Budimir."
   },
   "401882772": {
     "fingerprint": "B2387B1C3BC766F9",
@@ -61,5 +61,19 @@
     "tier": "Quick",
     "generatedUtc": "2026-12-11T22:41:26.4023494+00:00",
     "desc": "Espanyol and Celta Vigo clash in a high-stakes Spanish La Liga fixture at RCDE Stadium as both sides battle for crucial mid-table points."
+  },
+  "401882758": {
+    "fingerprint": "8979027C32FAECDC",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-12T21:19:34.6976368+00:00",
+    "desc": "Sevilla look to defend their home turf against Racing Santander in a crucial mid-winter Spanish La Liga clash at Ramón Sánchez Pizjuán Stadium."
+  },
+  "401882762": {
+    "fingerprint": "BA8F719D157E2EF7",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-12T21:20:38.4800943+00:00",
+    "desc": "League-leading Barcelona look to extend their 10-match winning streak at Spotify Camp Nou, powered by Raphinha's 21 goals and Lamine Yamal's playmaking. Real Sociedad visit hoping Luka Sucic and Mikel Oyarzabal can halt the La Liga leaders' dominant run."
   }
 }
