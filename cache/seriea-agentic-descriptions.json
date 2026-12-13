@@ -63,38 +63,73 @@
     "desc": "Fourth-place AC Milan bring momentum from a 3-0 Europa League win into a heavyweight Serie A showdown at Napoli. Adrien Rabiot and Gonçalo Ramos lead the visitors against Kevin De Bruyne, who tops Napoli in goals amid PSV Eindhoven transfer headlines."
   },
   "401875016": {
-    "fingerprint": "B023048221913E29",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-11T22:42:19.9596071+00:00",
-    "desc": "Unbeaten Serie A leader Lazio puts its 11-3-0 record on the line against sixth-place Frosinone at Stadio Benito Stirpe. Playmaker Mattia Zaccagni and leading scorer Tijjani Noslin spearhead the visitors against eight-goal forward Antonio Raimondo in a top-six clash."
+    "fingerprint": "2731E5907CEA4D89",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:42:16.4497321+00:00",
+    "desc": "Lazio look to maintain their strong momentum as they hit the road to face Frosinone in Italian Serie A action."
   },
   "401874996": {
-    "fingerprint": "04AC7A9C14F9FC03",
+    "fingerprint": "338997AAB7DA6122",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-12T21:20:54.4451206+00:00",
-    "desc": "Lecce host Internazionale in Italian Serie A action as the visitors look to maintain their dominant league form away from home."
+    "generatedUtc": "2026-12-13T20:42:19.3985958+00:00",
+    "desc": "Internazionale travel to face Lecce as the visitors look to secure crucial away points and keep pace in the Italian Serie A title race."
   },
   "401874973": {
-    "fingerprint": "03C129AAA9428BF6",
+    "fingerprint": "4C9D3A403AF2CF8A",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-12T21:20:56.6922338+00:00",
-    "desc": "Sassuolo and Parma battle for crucial mid-table points in Italian Serie A action at Mapei Stadium."
+    "generatedUtc": "2026-12-13T20:42:21.3340184+00:00",
+    "desc": "Sassuolo hosts Parma at Mapei Stadium in a crucial Italian Serie A mid-table tussle as both sides look to climb the league standings."
   },
   "401875044": {
-    "fingerprint": "B919DD53D288B594",
+    "fingerprint": "8FA8A11276F30B16",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-12T21:20:59.3060404+00:00",
-    "desc": "AC Milan host Como in a challenging Italian Serie A test at San Siro as both sides look to secure a crucial victory."
+    "generatedUtc": "2026-12-13T20:42:23.2892060+00:00",
+    "desc": "AC Milan take on Como in a fascinating Lombardy regional matchup at San Siro in Italian Serie A action."
   },
   "401874813": {
-    "fingerprint": "8D14B0EDBCA7C3A0",
+    "fingerprint": "DBEEBA8E6A0E890D",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-13T20:42:45.6243437+00:00",
+    "desc": "Stung by a heated Rome derby loss to Lazio, fourth-place AS Roma look to rebound at the Olimpico behind 13-goal star Donyell Malen. Seventh-place Juventus, featuring Bremer and Randal Kolo Muani, aim for a road upset to cut the nine-point gap to the top four."
+  },
+  "401874836": {
+    "fingerprint": "CA78F567488B0505",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-12T21:21:01.9681517+00:00",
-    "desc": "Historic Italian rivals AS Roma and Juventus face off in a marquee Serie A clash at the Stadio Olimpico."
+    "generatedUtc": "2026-12-13T20:42:25.9782709+00:00",
+    "desc": "Fiorentina host Bologna in an important Italian Serie A European qualification six-pointer at Stadio Artemio Franchi."
+  },
+  "401874785": {
+    "fingerprint": "EA811C573F37CB3E",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:42:36.5981934+00:00",
+    "desc": "Torino welcome Cagliari to Stadio Olimpico Grande Torino for an Italian Serie A clash as both sides look to improve their domestic league standing."
+  },
+  "401875118": {
+    "fingerprint": "FFFCAEA7076DB893",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:42:37.9639955+00:00",
+    "desc": "Venezia battle Monza at Stadio Pier Luigi Penzo in a crucial Italian Serie A relegation six-pointer. Both sides look to secure vital points to climb out of the danger zone."
+  },
+  "401875045": {
+    "fingerprint": "8A48F4F85B1406A5",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:42:43.0806642+00:00",
+    "desc": "Genoa and Udinese square off in a tight mid-table encounter in Italian Serie A action at Stadio Luigi Ferraris."
+  },
+  "401874777": {
+    "fingerprint": "CBC99B4CE7C63FB8",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-13T20:43:22.4738701+00:00",
+    "desc": "Deadlocked on 19 points in Serie A, Atalanta and Napoli clash in Bergamo to break out of mid-table. Nine-goal standout Nikola Krstovic powers the hosts against Napoli and top scorer Kevin De Bruyne, who faces transfer intrigue over an improved PSV Eindhoven bid."
   }
 }

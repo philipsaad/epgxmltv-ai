@@ -147,17 +147,59 @@
     "desc": "Fresh off a strong win, Brentford welcomes Newcastle United to Gtech Community Stadium for a crucial mid-winter Premier League clash."
   },
   "401879199": {
-    "fingerprint": "EED66CDABDB37F21",
+    "fingerprint": "552370E43E5B1868",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-12T21:18:12.5932344+00:00",
-    "desc": "Hull City faces a daunting Premier League test as they travel to the Etihad Stadium to take on powerhouse Manchester City."
+    "generatedUtc": "2026-12-13T20:38:52.7876460+00:00",
+    "desc": "Manchester City host Hull City in a high-stakes English Premier League fixture at the Etihad Stadium. Manchester City looks to bounce back following a chaotic six-goal draw against Chelsea."
   },
   "401879200": {
-    "fingerprint": "0B4ABACE6E4C253C",
+    "fingerprint": "A4C3112DB36C102C",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-12T21:19:19.3121153+00:00",
-    "desc": "Third-place Liverpool looks to end a goalscoring drought at Anfield in a Big Six clash with Tottenham Hotspur. After a wasteful 0-0 draw with Leeds, Alexander Isak and Florian Wirtz spearhead Andoni Iraola's attack against James Maddison and Roberto De Zerbi's side."
+    "generatedUtc": "2026-12-13T20:39:26.3559461+00:00",
+    "desc": "Andoni Iraola's Liverpool aim to snap a growing goalscoring drought at Anfield behind Alexander Isak and Florian Wirtz against a rising Tottenham Hotspur side. Roberto De Zerbi and James Maddison look to test the fourth-place hosts in this Big Six clash."
+  },
+  "401878740": {
+    "fingerprint": "9D1973C442472F7A",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:38:47.5535996+00:00",
+    "desc": "AFC Bournemouth returns to the Vitality Stadium to host Coventry City in English Premier League action as both sides look to bounce back from recent defeats."
+  },
+  "401879201": {
+    "fingerprint": "371D1A81DE4EA254",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:38:49.8609833+00:00",
+    "desc": "Leeds United host Fulham at Elland Road for an intriguing mid-table Premier League battle as both sides look to secure a crucial three points."
+  },
+  "401878739": {
+    "fingerprint": "4CA9A5332278BEFD",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:39:02.1306539+00:00",
+    "desc": "Brighton & Hove Albion host Ipswich Town as the home side looks to build on their recent victory, while the visitors seek a crucial turnaround in form."
+  },
+  "401879198": {
+    "fingerprint": "79CDE59E69C55FA3",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:39:10.5928234+00:00",
+    "desc": "Nottingham Forest and Everton face off in a crucial relegation-six-pointer battle at The City Ground as both Premier League sides look to secure vital points."
+  },
+  "401878738": {
+    "fingerprint": "4344F36CCA300AFB",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:39:17.1694364+00:00",
+    "desc": "Sunderland play host to Crystal Palace in an English Premier League fixture at the Stadium of Light."
+  },
+  "401879204": {
+    "fingerprint": "6182D4652AF59FC0",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-13T20:39:57.2000026+00:00",
+    "desc": "First-place Arsenal host 19th-place Manchester United in a stark Big Six clash at Emirates Stadium. Fresh off Martin Ødegaard's brace, the reigning champions look to keep top spot while Bruno Fernandes and United battle to escape the relegation zone."
   }
 }

@@ -63,17 +63,66 @@
     "desc": "Espanyol and Celta Vigo clash in a high-stakes Spanish La Liga fixture at RCDE Stadium as both sides battle for crucial mid-table points."
   },
   "401882758": {
-    "fingerprint": "8979027C32FAECDC",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-12T21:19:34.6976368+00:00",
-    "desc": "Sevilla look to defend their home turf against Racing Santander in a crucial mid-winter Spanish La Liga clash at Ramón Sánchez Pizjuán Stadium."
-  },
-  "401882762": {
-    "fingerprint": "BA8F719D157E2EF7",
+    "fingerprint": "F8CF20E9377ACA10",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-12T21:20:38.4800943+00:00",
-    "desc": "League-leading Barcelona look to extend their 10-match winning streak at Spotify Camp Nou, powered by Raphinha's 21 goals and Lamine Yamal's playmaking. Real Sociedad visit hoping Luka Sucic and Mikel Oyarzabal can halt the La Liga leaders' dominant run."
+    "generatedUtc": "2026-12-13T20:40:45.2362245+00:00",
+    "desc": "Fifth-place Sevilla looks to assert home dominance at Ramón Sánchez Pizjuán Stadium and extend its five-point La Liga edge over Racing Santander. Isaac Romero and Youssouf Fofana pace the hosts against a dangerous Racing attack led by 13-goal scorer Yassir Zabiri."
+  },
+  "401882762": {
+    "fingerprint": "9140268631480749",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-13T20:41:17.2588727+00:00",
+    "desc": "Table-topping Barcelona put a 10-match winning streak on the line at Spotify Camp Nou behind 22-goal scorer Raphinha and Lamine Yamal. Sixth-place Real Sociedad look to Mikel Oyarzabal and Luka Sucic to test their tactical discipline against the high-flying leaders."
+  },
+  "401882757": {
+    "fingerprint": "5298B7D217491E14",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:40:32.1025085+00:00",
+    "desc": "Valencia seeks to defend home turf against Espanyol in a tense Spanish La Liga mid-table battle at Mestalla Stadium."
+  },
+  "401882760": {
+    "fingerprint": "A55509CFB8DDD9AD",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:40:39.8460498+00:00",
+    "desc": "Villarreal hits the road to face Osasuna in a high-stakes Spanish La Liga clash as both sides look to solidify their standing in the table."
+  },
+  "401882759": {
+    "fingerprint": "6B9629B49E5F0DF7",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:40:42.7403405+00:00",
+    "desc": "Rayo Vallecano welcomes Málaga to Estadio de Vallecas for an important Spanish La Liga mid-table clash as both sides look to secure vital points."
+  },
+  "401882764": {
+    "fingerprint": "9D83DC3A1010114E",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:40:43.6974287+00:00",
+    "desc": "Celta Vigo looks to upset Atlético Madrid at Balaidos as the visitors attempt to regain momentum following a recent stumble in the LaLiga title race."
+  },
+  "401882766": {
+    "fingerprint": "84631C29AC31E0AD",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:40:53.7380927+00:00",
+    "desc": "Alavés hosts Elche at Mendizorrotza in a high-stakes Spanish La Liga relegation battle as both sides look to secure vital points."
+  },
+  "401882761": {
+    "fingerprint": "E4527E1BD2A929AD",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:40:58.2518024+00:00",
+    "desc": "Getafe squares off against Levante at Estadio Coliseum in a pivotal Spanish La Liga lower-table showdown as both sides search for crucial points."
+  },
+  "401882763": {
+    "fingerprint": "025195E4CA73D959",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-13T20:41:04.4614570+00:00",
+    "desc": "Deportivo hosts Real Madrid at Riazor as Los Blancos look to secure crucial away points in Spanish La Liga action."
   }
 }
