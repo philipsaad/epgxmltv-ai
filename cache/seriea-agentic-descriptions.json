@@ -63,11 +63,11 @@
     "desc": "Fourth-place AC Milan bring momentum from a 3-0 Europa League win into a heavyweight Serie A showdown at Napoli. Adrien Rabiot and Gonçalo Ramos lead the visitors against Kevin De Bruyne, who tops Napoli in goals amid PSV Eindhoven transfer headlines."
   },
   "401875016": {
-    "fingerprint": "2731E5907CEA4D89",
+    "fingerprint": "DD550635E70A07FB",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-13T20:42:16.4497321+00:00",
-    "desc": "Lazio look to maintain their strong momentum as they hit the road to face Frosinone in Italian Serie A action."
+    "generatedUtc": "2026-12-14T23:56:48.0425317+00:00",
+    "desc": "League leaders Lazio look to extend their unbeaten run and maintain their advantage in the Italian Serie A as they travel to face Frosinone."
   },
   "401874996": {
     "fingerprint": "338997AAB7DA6122",
@@ -84,18 +84,18 @@
     "desc": "Sassuolo hosts Parma at Mapei Stadium in a crucial Italian Serie A mid-table tussle as both sides look to climb the league standings."
   },
   "401875044": {
-    "fingerprint": "8FA8A11276F30B16",
+    "fingerprint": "75D13FCEF9706DCC",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-13T20:42:23.2892060+00:00",
-    "desc": "AC Milan take on Como in a fascinating Lombardy regional matchup at San Siro in Italian Serie A action."
+    "generatedUtc": "2026-12-14T23:56:49.5058934+00:00",
+    "desc": "AC Milan travels to face Como in a crucial Italian Serie A fixture at San Siro as the Rossoneri look to get back on track."
   },
   "401874813": {
-    "fingerprint": "DBEEBA8E6A0E890D",
+    "fingerprint": "36093B3248269625",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-13T20:42:45.6243437+00:00",
-    "desc": "Stung by a heated Rome derby loss to Lazio, fourth-place AS Roma look to rebound at the Olimpico behind 13-goal star Donyell Malen. Seventh-place Juventus, featuring Bremer and Randal Kolo Muani, aim for a road upset to cut the nine-point gap to the top four."
+    "generatedUtc": "2026-12-14T23:57:23.0142211+00:00",
+    "desc": "Looking to rebound from a heated Rome derby loss, fourth-place AS Roma lean on 14-goal scorer Donyell Malen to defend their Serie A top-four spot. Seventh-place Juventus visit the Olimpico needing an attacking spark to trim a nine-point deficit in the table."
   },
   "401874836": {
     "fingerprint": "CA78F567488B0505",
@@ -112,24 +112,24 @@
     "desc": "Torino welcome Cagliari to Stadio Olimpico Grande Torino for an Italian Serie A clash as both sides look to improve their domestic league standing."
   },
   "401875118": {
-    "fingerprint": "FFFCAEA7076DB893",
+    "fingerprint": "9558D5DA8378565A",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-13T20:42:37.9639955+00:00",
-    "desc": "Venezia battle Monza at Stadio Pier Luigi Penzo in a crucial Italian Serie A relegation six-pointer. Both sides look to secure vital points to climb out of the danger zone."
+    "generatedUtc": "2026-12-14T23:56:51.9159232+00:00",
+    "desc": "Venezia hosts Monza in an Italian Serie A showdown as both sides look to secure crucial points in the lower half of the table."
   },
   "401875045": {
-    "fingerprint": "8A48F4F85B1406A5",
+    "fingerprint": "30EB203F95D527C2",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-13T20:42:43.0806642+00:00",
-    "desc": "Genoa and Udinese square off in a tight mid-table encounter in Italian Serie A action at Stadio Luigi Ferraris."
+    "generatedUtc": "2026-12-14T23:56:54.5363699+00:00",
+    "desc": "Genoa hosts Udinese in an Italian Serie A mid-table battle at Stadio Luigi Ferraris as both sides fight for three vital points."
   },
   "401874777": {
-    "fingerprint": "CBC99B4CE7C63FB8",
+    "fingerprint": "587978670ECE9FF7",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-13T20:43:22.4738701+00:00",
-    "desc": "Deadlocked on 19 points in Serie A, Atalanta and Napoli clash in Bergamo to break out of mid-table. Nine-goal standout Nikola Krstovic powers the hosts against Napoli and top scorer Kevin De Bruyne, who faces transfer intrigue over an improved PSV Eindhoven bid."
+    "generatedUtc": "2026-12-14T23:57:58.3438234+00:00",
+    "desc": "Separated by two points in the push for European places, Atalanta host Napoli in a marquee Serie A clash in Bergamo. Nine-goal scorer Nikola Krstovic leads Atalanta against Kevin De Bruyne and Scott McTominay after Napoli snapped AC Milan's five-match winning streak."
   }
 }

@@ -70,11 +70,11 @@
     "desc": "Fifth-place Sevilla looks to assert home dominance at Ramón Sánchez Pizjuán Stadium and extend its five-point La Liga edge over Racing Santander. Isaac Romero and Youssouf Fofana pace the hosts against a dangerous Racing attack led by 13-goal scorer Yassir Zabiri."
   },
   "401882762": {
-    "fingerprint": "9140268631480749",
+    "fingerprint": "66CCA95ABD42AED7",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-13T20:41:17.2588727+00:00",
-    "desc": "Table-topping Barcelona put a 10-match winning streak on the line at Spotify Camp Nou behind 22-goal scorer Raphinha and Lamine Yamal. Sixth-place Real Sociedad look to Mikel Oyarzabal and Luka Sucic to test their tactical discipline against the high-flying leaders."
+    "generatedUtc": "2026-12-14T23:55:52.8824534+00:00",
+    "desc": "Fresh off a 6-0 rout, first-place Barcelona hosts Real Sociedad at Spotify Camp Nou behind 22-goal star Raphinha and Lamine Yamal. Luka Sucic and Mikel Oyarzabal aim to spark an upset and protect the visitors' top-six La Liga standing."
   },
   "401882757": {
     "fingerprint": "5298B7D217491E14",
@@ -84,11 +84,11 @@
     "desc": "Valencia seeks to defend home turf against Espanyol in a tense Spanish La Liga mid-table battle at Mestalla Stadium."
   },
   "401882760": {
-    "fingerprint": "A55509CFB8DDD9AD",
+    "fingerprint": "E68F9D6C90940D37",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-13T20:40:39.8460498+00:00",
-    "desc": "Villarreal hits the road to face Osasuna in a high-stakes Spanish La Liga clash as both sides look to solidify their standing in the table."
+    "generatedUtc": "2026-12-14T23:55:24.0018171+00:00",
+    "desc": "Osasuna returns home to El Sadar looking to rebound against Villarreal in a pivotal Spanish La Liga mid-table clash. Villarreal makes the trip aiming to secure crucial away points and climb higher up the league standings."
   },
   "401882759": {
     "fingerprint": "6B9629B49E5F0DF7",
@@ -98,11 +98,11 @@
     "desc": "Rayo Vallecano welcomes Málaga to Estadio de Vallecas for an important Spanish La Liga mid-table clash as both sides look to secure vital points."
   },
   "401882764": {
-    "fingerprint": "9D83DC3A1010114E",
+    "fingerprint": "A53CB0E1A5D6759D",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-13T20:40:43.6974287+00:00",
-    "desc": "Celta Vigo looks to upset Atlético Madrid at Balaidos as the visitors attempt to regain momentum following a recent stumble in the LaLiga title race."
+    "generatedUtc": "2026-12-14T23:55:27.3162898+00:00",
+    "desc": "Celta Vigo hosts Atlético Madrid at Balaidos as Diego Simeone's squad looks to bounce back and secure vital points in the Spanish La Liga campaign."
   },
   "401882766": {
     "fingerprint": "84631C29AC31E0AD",
@@ -119,10 +119,17 @@
     "desc": "Getafe squares off against Levante at Estadio Coliseum in a pivotal Spanish La Liga lower-table showdown as both sides search for crucial points."
   },
   "401882763": {
-    "fingerprint": "025195E4CA73D959",
+    "fingerprint": "A4D97B086373545D",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-13T20:41:04.4614570+00:00",
-    "desc": "Deportivo hosts Real Madrid at Riazor as Los Blancos look to secure crucial away points in Spanish La Liga action."
+    "generatedUtc": "2026-12-14T23:55:28.3647644+00:00",
+    "desc": "Real Madrid hits the road to face Deportivo in Spanish La Liga action at Riazor."
+  },
+  "401882765": {
+    "fingerprint": "9D620E2D576E77DE",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-14T23:56:30.2238222+00:00",
+    "desc": "Fourth-place Real Betis aims to protect its top-four La Liga cushion at San Mamés as seventh-place Athletic Club pushes for the top six. Fresh off a 6-5 win over Atlético Madrid, Abde Ezzalzouli leads Betis against Álex Berenguer in a high-stakes European battle."
   }
 }
