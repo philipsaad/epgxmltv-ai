@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261216014942 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
+<tv date="20261216164619 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
   <channel id="SerieA-ACMilan.it">
     <display-name>AC Milan</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/103.png" />
@@ -299,7 +299,7 @@
   <programme start="20261219170000 +0000" stop="20261219191000 +0000" channel="SerieA-Como.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Como vs AC Milan</sub-title>
-    <desc lang="en">AC Milan travels to face Como in a crucial Italian Serie A fixture at San Siro as the Rossoneri look to get back on track.</desc>
+    <desc lang="en">Christian Pulisic and third-place AC Milan look to rebound after seeing their five-match league winning run snapped as they host fifth-place Como at San Siro. Just two points separate the sides in Serie A, with playmaker Nico Paz powering Como's surge.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -335,7 +335,7 @@
   <programme start="20261219170000 +0000" stop="20261219191000 +0000" channel="SerieA-ACMilan.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Como vs AC Milan</sub-title>
-    <desc lang="en">AC Milan travels to face Como in a crucial Italian Serie A fixture at San Siro as the Rossoneri look to get back on track.</desc>
+    <desc lang="en">Christian Pulisic and third-place AC Milan look to rebound after seeing their five-match league winning run snapped as they host fifth-place Como at San Siro. Just two points separate the sides in Serie A, with playmaker Nico Paz powering Como's surge.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>

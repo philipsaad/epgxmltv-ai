@@ -84,11 +84,11 @@
     "desc": "Sassuolo hosts Parma at Mapei Stadium in a crucial Italian Serie A mid-table tussle as both sides look to climb the league standings."
   },
   "401875044": {
-    "fingerprint": "75D13FCEF9706DCC",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-14T23:56:49.5058934+00:00",
-    "desc": "AC Milan travels to face Como in a crucial Italian Serie A fixture at San Siro as the Rossoneri look to get back on track."
+    "fingerprint": "1EE99884071F2254",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-16T16:46:19.1506300+00:00",
+    "desc": "Christian Pulisic and third-place AC Milan look to rebound after seeing their five-match league winning run snapped as they host fifth-place Como at San Siro. Just two points separate the sides in Serie A, with playmaker Nico Paz powering Como's surge."
   },
   "401874813": {
     "fingerprint": "2BDB352B31E09338",

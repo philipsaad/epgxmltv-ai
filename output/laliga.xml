@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261216014817 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
+<tv date="20261216164501 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
   <channel id="LaLiga-Alaves.es">
     <display-name>Alavés</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/96.png" />
@@ -299,7 +299,7 @@
   <programme start="20261219200000 +0000" stop="20261219221000 +0000" channel="LaLiga-RealSociedad.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Sociedad vs Barcelona</sub-title>
-    <desc lang="en">Runaway La Liga leaders Barcelona defend an eight-point title lead at Spotify Camp Nou against sixth-place Real Sociedad. Powered by Raphinha's 22 goals and Lamine Yamal's 11 assists, the hosts battle Luka Sucic and Mikel Oyarzabal in a clash with major table stakes.</desc>
+    <desc lang="en">First-place Barcelona welcomes sixth-place Real Sociedad to Spotify Camp Nou as both sides chase crucial La Liga points. Scoring sensation Raphinha (22 goals) and Lamine Yamal (11 assists) power the dominant hosts against Mikel Oyarzabal and Luka Sucic.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -335,7 +335,7 @@
   <programme start="20261219200000 +0000" stop="20261219221000 +0000" channel="LaLiga-Barcelona.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Sociedad vs Barcelona</sub-title>
-    <desc lang="en">Runaway La Liga leaders Barcelona defend an eight-point title lead at Spotify Camp Nou against sixth-place Real Sociedad. Powered by Raphinha's 22 goals and Lamine Yamal's 11 assists, the hosts battle Luka Sucic and Mikel Oyarzabal in a clash with major table stakes.</desc>
+    <desc lang="en">First-place Barcelona welcomes sixth-place Real Sociedad to Spotify Camp Nou as both sides chase crucial La Liga points. Scoring sensation Raphinha (22 goals) and Lamine Yamal (11 assists) power the dominant hosts against Mikel Oyarzabal and Luka Sucic.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -659,7 +659,7 @@
   <programme start="20261220200000 +0000" stop="20261220221000 +0000" channel="LaLiga-RealMadrid.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Madrid vs Deportivo</sub-title>
-    <desc lang="en">Real Madrid hits the road to face Deportivo in Spanish La Liga action at Riazor.</desc>
+    <desc lang="en">Second-place Real Madrid faces a crucial La Liga title test at Riazor against Deportivo. Fresh off José Mourinho's 100th La Liga victory with the club, Kylian Mbappé brings his 15-goal form to challenge Pierre-Emerick Aubameyang and the hosts.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -695,7 +695,7 @@
   <programme start="20261220200000 +0000" stop="20261220221000 +0000" channel="LaLiga-Deportivo.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Madrid vs Deportivo</sub-title>
-    <desc lang="en">Real Madrid hits the road to face Deportivo in Spanish La Liga action at Riazor.</desc>
+    <desc lang="en">Second-place Real Madrid faces a crucial La Liga title test at Riazor against Deportivo. Fresh off José Mourinho's 100th La Liga victory with the club, Kylian Mbappé brings his 15-goal form to challenge Pierre-Emerick Aubameyang and the hosts.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
