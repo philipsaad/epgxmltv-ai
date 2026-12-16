@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261214235758 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
+<tv date="20261216014942 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
   <channel id="SerieA-ACMilan.it">
     <display-name>AC Milan</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/103.png" />
@@ -371,7 +371,7 @@
   <programme start="20261219194500 +0000" stop="20261219215500 +0000" channel="SerieA-Juventus.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Juventus vs AS Roma</sub-title>
-    <desc lang="en">Looking to rebound from a heated Rome derby loss, fourth-place AS Roma lean on 14-goal scorer Donyell Malen to defend their Serie A top-four spot. Seventh-place Juventus visit the Olimpico needing an attacking spark to trim a nine-point deficit in the table.</desc>
+    <desc lang="en">Without their suspended coach after a heated derby loss to Lazio, fourth-place AS Roma lean on 14-goal star Donyell Malen at the Olimpico. Seventh-place Juventus and Nick Woltemade arrive needing a win to slash a nine-point deficit in the Serie A top-four race.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -407,7 +407,7 @@
   <programme start="20261219194500 +0000" stop="20261219215500 +0000" channel="SerieA-ASRoma.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Juventus vs AS Roma</sub-title>
-    <desc lang="en">Looking to rebound from a heated Rome derby loss, fourth-place AS Roma lean on 14-goal scorer Donyell Malen to defend their Serie A top-four spot. Seventh-place Juventus visit the Olimpico needing an attacking spark to trim a nine-point deficit in the table.</desc>
+    <desc lang="en">Without their suspended coach after a heated derby loss to Lazio, fourth-place AS Roma lean on 14-goal star Donyell Malen at the Olimpico. Seventh-place Juventus and Nick Woltemade arrive needing a win to slash a nine-point deficit in the Serie A top-four race.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>

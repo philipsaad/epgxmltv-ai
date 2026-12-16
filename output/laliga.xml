@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261214235630 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
+<tv date="20261216014817 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
   <channel id="LaLiga-Alaves.es">
     <display-name>Alavés</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/96.png" />
@@ -83,7 +83,7 @@
   <programme start="20261219130000 +0000" stop="20261219151000 +0000" channel="LaLiga-RacingSantander.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Racing Santander vs Sevilla</sub-title>
-    <desc lang="en">Fifth-place Sevilla looks to assert home dominance at Ramón Sánchez Pizjuán Stadium and extend its five-point La Liga edge over Racing Santander. Isaac Romero and Youssouf Fofana pace the hosts against a dangerous Racing attack led by 13-goal scorer Yassir Zabiri.</desc>
+    <desc lang="en">Sevilla welcomes Racing Santander to Ramón Sánchez Pizjuán Stadium as the hosts look to solidify their home form in Spanish La Liga action. Sevilla enters with a 7-5-4 record against a Racing Santander side holding a 6-3-7 mark.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -119,7 +119,7 @@
   <programme start="20261219130000 +0000" stop="20261219151000 +0000" channel="LaLiga-Sevilla.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Racing Santander vs Sevilla</sub-title>
-    <desc lang="en">Fifth-place Sevilla looks to assert home dominance at Ramón Sánchez Pizjuán Stadium and extend its five-point La Liga edge over Racing Santander. Isaac Romero and Youssouf Fofana pace the hosts against a dangerous Racing attack led by 13-goal scorer Yassir Zabiri.</desc>
+    <desc lang="en">Sevilla welcomes Racing Santander to Ramón Sánchez Pizjuán Stadium as the hosts look to solidify their home form in Spanish La Liga action. Sevilla enters with a 7-5-4 record against a Racing Santander side holding a 6-3-7 mark.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -155,7 +155,7 @@
   <programme start="20261219151500 +0000" stop="20261219172500 +0000" channel="LaLiga-Espanyol.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Espanyol vs Valencia</sub-title>
-    <desc lang="en">La Liga. Espanyol (4-6-6) visit Valencia (4-5-7) at Mestalla Stadium in Manises.</desc>
+    <desc lang="en">Valencia hosts Espanyol at Mestalla Stadium for a crucial Spanish La Liga mid-table battle as both sides look to climb the standings.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -191,7 +191,7 @@
   <programme start="20261219151500 +0000" stop="20261219172500 +0000" channel="LaLiga-Valencia.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Espanyol vs Valencia</sub-title>
-    <desc lang="en">La Liga. Espanyol (4-6-6) visit Valencia (4-5-7) at Mestalla Stadium in Manises.</desc>
+    <desc lang="en">Valencia hosts Espanyol at Mestalla Stadium for a crucial Spanish La Liga mid-table battle as both sides look to climb the standings.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -227,7 +227,7 @@
   <programme start="20261219173000 +0000" stop="20261219194000 +0000" channel="LaLiga-Villarreal.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Villarreal vs Osasuna</sub-title>
-    <desc lang="en">Osasuna returns home to El Sadar looking to rebound against Villarreal in a pivotal Spanish La Liga mid-table clash. Villarreal makes the trip aiming to secure crucial away points and climb higher up the league standings.</desc>
+    <desc lang="en">Osasuna squares off against Villarreal in a high-stakes Spanish La Liga clash as both sides battle for crucial European qualification position.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -263,7 +263,7 @@
   <programme start="20261219173000 +0000" stop="20261219194000 +0000" channel="LaLiga-Osasuna.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Villarreal vs Osasuna</sub-title>
-    <desc lang="en">Osasuna returns home to El Sadar looking to rebound against Villarreal in a pivotal Spanish La Liga mid-table clash. Villarreal makes the trip aiming to secure crucial away points and climb higher up the league standings.</desc>
+    <desc lang="en">Osasuna squares off against Villarreal in a high-stakes Spanish La Liga clash as both sides battle for crucial European qualification position.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -299,7 +299,7 @@
   <programme start="20261219200000 +0000" stop="20261219221000 +0000" channel="LaLiga-RealSociedad.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Sociedad vs Barcelona</sub-title>
-    <desc lang="en">Fresh off a 6-0 rout, first-place Barcelona hosts Real Sociedad at Spotify Camp Nou behind 22-goal star Raphinha and Lamine Yamal. Luka Sucic and Mikel Oyarzabal aim to spark an upset and protect the visitors' top-six La Liga standing.</desc>
+    <desc lang="en">Runaway La Liga leaders Barcelona defend an eight-point title lead at Spotify Camp Nou against sixth-place Real Sociedad. Powered by Raphinha's 22 goals and Lamine Yamal's 11 assists, the hosts battle Luka Sucic and Mikel Oyarzabal in a clash with major table stakes.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -335,7 +335,7 @@
   <programme start="20261219200000 +0000" stop="20261219221000 +0000" channel="LaLiga-Barcelona.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Sociedad vs Barcelona</sub-title>
-    <desc lang="en">Fresh off a 6-0 rout, first-place Barcelona hosts Real Sociedad at Spotify Camp Nou behind 22-goal star Raphinha and Lamine Yamal. Luka Sucic and Mikel Oyarzabal aim to spark an upset and protect the visitors' top-six La Liga standing.</desc>
+    <desc lang="en">Runaway La Liga leaders Barcelona defend an eight-point title lead at Spotify Camp Nou against sixth-place Real Sociedad. Powered by Raphinha's 22 goals and Lamine Yamal's 11 assists, the hosts battle Luka Sucic and Mikel Oyarzabal in a clash with major table stakes.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -371,7 +371,7 @@
   <programme start="20261220130000 +0000" stop="20261220151000 +0000" channel="LaLiga-Malaga.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Málaga vs Rayo Vallecano</sub-title>
-    <desc lang="en">Rayo Vallecano welcomes Málaga to Estadio de Vallecas for an important Spanish La Liga mid-table clash as both sides look to secure vital points.</desc>
+    <desc lang="en">Rayo Vallecano hosts Málaga at Estadio de Vallecas in a crucial Spanish La Liga fixture as both sides look to secure vital league points.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -407,7 +407,7 @@
   <programme start="20261220130000 +0000" stop="20261220151000 +0000" channel="LaLiga-RayoVallecano.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Málaga vs Rayo Vallecano</sub-title>
-    <desc lang="en">Rayo Vallecano welcomes Málaga to Estadio de Vallecas for an important Spanish La Liga mid-table clash as both sides look to secure vital points.</desc>
+    <desc lang="en">Rayo Vallecano hosts Málaga at Estadio de Vallecas in a crucial Spanish La Liga fixture as both sides look to secure vital league points.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -443,7 +443,7 @@
   <programme start="20261220151500 +0000" stop="20261220172500 +0000" channel="LaLiga-AtleticoMadrid.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Atlético Madrid vs Celta Vigo</sub-title>
-    <desc lang="en">Celta Vigo hosts Atlético Madrid at Balaidos as Diego Simeone's squad looks to bounce back and secure vital points in the Spanish La Liga campaign.</desc>
+    <desc lang="en">Looking to bounce back from recent setbacks in the title race, Atlético Madrid hits the road to face Celta Vigo at Balaidos.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -479,7 +479,7 @@
   <programme start="20261220151500 +0000" stop="20261220172500 +0000" channel="LaLiga-CeltaVigo.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Atlético Madrid vs Celta Vigo</sub-title>
-    <desc lang="en">Celta Vigo hosts Atlético Madrid at Balaidos as Diego Simeone's squad looks to bounce back and secure vital points in the Spanish La Liga campaign.</desc>
+    <desc lang="en">Looking to bounce back from recent setbacks in the title race, Atlético Madrid hits the road to face Celta Vigo at Balaidos.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -731,7 +731,7 @@
   <programme start="20261221200000 +0000" stop="20261221221000 +0000" channel="LaLiga-RealBetis.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Betis vs Athletic Club</sub-title>
-    <desc lang="en">Fourth-place Real Betis aims to protect its top-four La Liga cushion at San Mamés as seventh-place Athletic Club pushes for the top six. Fresh off a 6-5 win over Atlético Madrid, Abde Ezzalzouli leads Betis against Álex Berenguer in a high-stakes European battle.</desc>
+    <desc lang="en">European ambitions collide at San Mamés as seventh-place Athletic Club hosts fourth-place Real Betis in a marquee La Liga battle. Álex Berenguer leads Athletic's push to trim Betis's seven-point top-four cushion against Abde Ezzalzouli and Antony.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -767,7 +767,7 @@
   <programme start="20261221200000 +0000" stop="20261221221000 +0000" channel="LaLiga-AthleticClub.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Betis vs Athletic Club</sub-title>
-    <desc lang="en">Fourth-place Real Betis aims to protect its top-four La Liga cushion at San Mamés as seventh-place Athletic Club pushes for the top six. Fresh off a 6-5 win over Atlético Madrid, Abde Ezzalzouli leads Betis against Álex Berenguer in a high-stakes European battle.</desc>
+    <desc lang="en">European ambitions collide at San Mamés as seventh-place Athletic Club hosts fourth-place Real Betis in a marquee La Liga battle. Álex Berenguer leads Athletic's push to trim Betis's seven-point top-four cushion against Abde Ezzalzouli and Antony.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
