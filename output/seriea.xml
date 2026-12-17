@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261216164619 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
+<tv date="20261217121008 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
   <channel id="SerieA-ACMilan.it">
     <display-name>AC Milan</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/103.png" />
@@ -299,7 +299,7 @@
   <programme start="20261219170000 +0000" stop="20261219191000 +0000" channel="SerieA-Como.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Como vs AC Milan</sub-title>
-    <desc lang="en">Christian Pulisic and third-place AC Milan look to rebound after seeing their five-match league winning run snapped as they host fifth-place Como at San Siro. Just two points separate the sides in Serie A, with playmaker Nico Paz powering Como's surge.</desc>
+    <desc lang="en">AC Milan hosts Como at the San Siro in a fascinating Italian Serie A clash as the Rossoneri look to maintain their push near the top of the table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -335,7 +335,7 @@
   <programme start="20261219170000 +0000" stop="20261219191000 +0000" channel="SerieA-ACMilan.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Como vs AC Milan</sub-title>
-    <desc lang="en">Christian Pulisic and third-place AC Milan look to rebound after seeing their five-match league winning run snapped as they host fifth-place Como at San Siro. Just two points separate the sides in Serie A, with playmaker Nico Paz powering Como's surge.</desc>
+    <desc lang="en">AC Milan hosts Como at the San Siro in a fascinating Italian Serie A clash as the Rossoneri look to maintain their push near the top of the table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -371,7 +371,7 @@
   <programme start="20261219194500 +0000" stop="20261219215500 +0000" channel="SerieA-Juventus.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Juventus vs AS Roma</sub-title>
-    <desc lang="en">Without their suspended coach after a heated derby loss to Lazio, fourth-place AS Roma lean on 14-goal star Donyell Malen at the Olimpico. Seventh-place Juventus and Nick Woltemade arrive needing a win to slash a nine-point deficit in the Serie A top-four race.</desc>
+    <desc lang="en">Without their suspended head coach, fourth-place AS Roma turn to 14-goal scorer Donyell Malen to rebound from a derby defeat. Led by Nick Woltemade, Juventus visit Stadio Olimpico seeking a statement win to slash Roma's nine-point top-four cushion.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -407,7 +407,7 @@
   <programme start="20261219194500 +0000" stop="20261219215500 +0000" channel="SerieA-ASRoma.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Juventus vs AS Roma</sub-title>
-    <desc lang="en">Without their suspended coach after a heated derby loss to Lazio, fourth-place AS Roma lean on 14-goal star Donyell Malen at the Olimpico. Seventh-place Juventus and Nick Woltemade arrive needing a win to slash a nine-point deficit in the Serie A top-four race.</desc>
+    <desc lang="en">Without their suspended head coach, fourth-place AS Roma turn to 14-goal scorer Donyell Malen to rebound from a derby defeat. Led by Nick Woltemade, Juventus visit Stadio Olimpico seeking a statement win to slash Roma's nine-point top-four cushion.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -443,7 +443,7 @@
   <programme start="20261220113000 +0000" stop="20261220134000 +0000" channel="SerieA-Bologna.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Bologna vs Fiorentina</sub-title>
-    <desc lang="en">Fiorentina host Bologna in an important Italian Serie A European qualification six-pointer at Stadio Artemio Franchi.</desc>
+    <desc lang="en">Serie A. Bologna (6-4-5) visit Fiorentina (3-3-9) at Stadio Artemio Franchi in Firenze.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -479,7 +479,7 @@
   <programme start="20261220113000 +0000" stop="20261220134000 +0000" channel="SerieA-Fiorentina.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Bologna vs Fiorentina</sub-title>
-    <desc lang="en">Fiorentina host Bologna in an important Italian Serie A European qualification six-pointer at Stadio Artemio Franchi.</desc>
+    <desc lang="en">Serie A. Bologna (6-4-5) visit Fiorentina (3-3-9) at Stadio Artemio Franchi in Firenze.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -731,7 +731,7 @@
   <programme start="20261220194500 +0000" stop="20261220215500 +0000" channel="SerieA-Napoli.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Napoli vs Atalanta</sub-title>
-    <desc lang="en">Separated by two points in the push for European places, Atalanta host Napoli in a marquee Serie A clash in Bergamo. Nine-goal scorer Nikola Krstovic leads Atalanta against Kevin De Bruyne and Scott McTominay after Napoli snapped AC Milan's five-match winning streak.</desc>
+    <desc lang="en">Separated by just two points in the Serie A standings, Atalanta and Napoli collide in Bergamo as both mid-table rivals look to surge upward. Reeling from a turbulent Coppa Italia exit, Kevin De Bruyne's side must contain 10-goal scorer Nikola Krstovic.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -767,7 +767,7 @@
   <programme start="20261220194500 +0000" stop="20261220215500 +0000" channel="SerieA-Atalanta.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Napoli vs Atalanta</sub-title>
-    <desc lang="en">Separated by two points in the push for European places, Atalanta host Napoli in a marquee Serie A clash in Bergamo. Nine-goal scorer Nikola Krstovic leads Atalanta against Kevin De Bruyne and Scott McTominay after Napoli snapped AC Milan's five-match winning streak.</desc>
+    <desc lang="en">Separated by just two points in the Serie A standings, Atalanta and Napoli collide in Bergamo as both mid-table rivals look to surge upward. Reeling from a turbulent Coppa Italia exit, Kevin De Bruyne's side must contain 10-goal scorer Nikola Krstovic.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>

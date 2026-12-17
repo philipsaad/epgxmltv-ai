@@ -84,18 +84,18 @@
     "desc": "Sassuolo hosts Parma at Mapei Stadium in a crucial Italian Serie A mid-table tussle as both sides look to climb the league standings."
   },
   "401875044": {
-    "fingerprint": "1EE99884071F2254",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-16T16:46:19.1506300+00:00",
-    "desc": "Christian Pulisic and third-place AC Milan look to rebound after seeing their five-match league winning run snapped as they host fifth-place Como at San Siro. Just two points separate the sides in Serie A, with playmaker Nico Paz powering Como's surge."
+    "fingerprint": "BD1731257ED8A410",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-17T12:08:41.8887159+00:00",
+    "desc": "AC Milan hosts Como at the San Siro in a fascinating Italian Serie A clash as the Rossoneri look to maintain their push near the top of the table."
   },
   "401874813": {
-    "fingerprint": "2BDB352B31E09338",
+    "fingerprint": "C3EC7A55E2A0112D",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-16T01:49:42.2100150+00:00",
-    "desc": "Without their suspended coach after a heated derby loss to Lazio, fourth-place AS Roma lean on 14-goal star Donyell Malen at the Olimpico. Seventh-place Juventus and Nick Woltemade arrive needing a win to slash a nine-point deficit in the Serie A top-four race."
+    "generatedUtc": "2026-12-17T12:09:32.1672244+00:00",
+    "desc": "Without their suspended head coach, fourth-place AS Roma turn to 14-goal scorer Donyell Malen to rebound from a derby defeat. Led by Nick Woltemade, Juventus visit Stadio Olimpico seeking a statement win to slash Roma's nine-point top-four cushion."
   },
   "401874836": {
     "fingerprint": "CA78F567488B0505",
@@ -126,10 +126,10 @@
     "desc": "Genoa hosts Udinese in an Italian Serie A mid-table battle at Stadio Luigi Ferraris as both sides fight for three vital points."
   },
   "401874777": {
-    "fingerprint": "587978670ECE9FF7",
+    "fingerprint": "FFFA7B364D4118A6",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-14T23:57:58.3438234+00:00",
-    "desc": "Separated by two points in the push for European places, Atalanta host Napoli in a marquee Serie A clash in Bergamo. Nine-goal scorer Nikola Krstovic leads Atalanta against Kevin De Bruyne and Scott McTominay after Napoli snapped AC Milan's five-match winning streak."
+    "generatedUtc": "2026-12-17T12:10:08.8288886+00:00",
+    "desc": "Separated by just two points in the Serie A standings, Atalanta and Napoli collide in Bergamo as both mid-table rivals look to surge upward. Reeling from a turbulent Coppa Italia exit, Kevin De Bruyne's side must contain 10-goal scorer Nikola Krstovic."
   }
 }
