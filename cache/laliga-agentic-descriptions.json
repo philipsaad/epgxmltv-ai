@@ -70,11 +70,11 @@
     "desc": "Sevilla welcomes Racing Santander to Ramón Sánchez Pizjuán Stadium as the hosts look to solidify their home form in Spanish La Liga action. Sevilla enters with a 7-5-4 record against a Racing Santander side holding a 6-3-7 mark."
   },
   "401882762": {
-    "fingerprint": "EEC690EE43602724",
+    "fingerprint": "DFA45E3DAB6ACA99",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-17T12:07:39.4382318+00:00",
-    "desc": "La Liga leaders Barcelona (16-0-1) unleash 22-goal star Raphinha and playmaker Lamine Yamal against sixth-place Real Sociedad at Spotify Camp Nou. Luka Sucic and Mikel Oyarzabal look to spark a stunning road upset against the dominant Spanish giants."
+    "generatedUtc": "2026-12-18T11:50:31.7652942+00:00",
+    "desc": "League-leading Barcelona welcomes sixth-place Real Sociedad to Spotify Camp Nou in a marquee La Liga showdown. Powered by Raphinha's 22 goals and Lamine Yamal's 11 assists, the 16-0-1 hosts face a spirited challenge from Luka Sucic and Mikel Oyarzabal."
   },
   "401882757": {
     "fingerprint": "845E23719CAF83B0",
@@ -119,17 +119,17 @@
     "desc": "Getafe squares off against Levante at Estadio Coliseum in a pivotal Spanish La Liga lower-table showdown as both sides search for crucial points."
   },
   "401882763": {
-    "fingerprint": "71B7747C5939942B",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-17T12:07:26.8317981+00:00",
-    "desc": "Real Madrid hits the road to take on Deportivo in a classic Spanish La Liga fixture at the Riazor. Real Madrid looks to build on their strong campaign against a resilient Deportivo side."
-  },
-  "401882765": {
-    "fingerprint": "7EBA2D7F33EE3132",
+    "fingerprint": "1CDAB88B82AA3795",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-17T12:08:17.1966702+00:00",
-    "desc": "Fourth-place Real Betis defend their top-four cushion at San Mamés as seventh-place Athletic Club chase vital ground in La Liga's European race. Álex Berenguer and Iñaki Williams lead the hosts against Abde Ezzalzouli and Antony in Bilbao."
+    "generatedUtc": "2026-12-18T11:51:03.3088119+00:00",
+    "desc": "Second-place Real Madrid visits Riazor needing points to stay in the La Liga title chase behind 15-goal star Kylian Mbappé. Mid-table Deportivo looks to challenge the heavy road favorites at home with top scorer Pierre-Emerick Aubameyang leading the attack."
+  },
+  "401882765": {
+    "fingerprint": "59F15E4B6D4F02E9",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-18T11:50:03.6198674+00:00",
+    "desc": "European places are on the line as Athletic Club welcomes Real Betis to San Mamés for a high-stakes Spanish La Liga showdown."
   }
 }
