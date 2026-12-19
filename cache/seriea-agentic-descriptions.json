@@ -84,18 +84,18 @@
     "desc": "Sassuolo hosts Parma at Mapei Stadium in a crucial Italian Serie A mid-table tussle as both sides look to climb the league standings."
   },
   "401875044": {
-    "fingerprint": "BD1731257ED8A410",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-17T12:08:41.8887159+00:00",
-    "desc": "AC Milan hosts Como at the San Siro in a fascinating Italian Serie A clash as the Rossoneri look to maintain their push near the top of the table."
-  },
-  "401874813": {
-    "fingerprint": "C3EC7A55E2A0112D",
+    "fingerprint": "5798DF1DB55A2233",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-17T12:09:32.1672244+00:00",
-    "desc": "Without their suspended head coach, fourth-place AS Roma turn to 14-goal scorer Donyell Malen to rebound from a derby defeat. Led by Nick Woltemade, Juventus visit Stadio Olimpico seeking a statement win to slash Roma's nine-point top-four cushion."
+    "generatedUtc": "2026-12-19T11:19:29.0298667+00:00",
+    "desc": "Ruben Amorim's AC Milan looks to regain momentum after a draw snapped its five-match Serie A winning streak when ambitious Como visits San Siro. Separated by two points in the top five, Christian Pulisic and the hosts face playmaker Nico Paz and Tasos Douvikas."
+  },
+  "401874813": {
+    "fingerprint": "3CF925F49BE20AAE",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-19T11:20:17.2267176+00:00",
+    "desc": "AS Roma hosts Juventus at the Olimpico while navigating a touchline ban for its manager after a derby red card. Fourth-place Roma turns to 14-goal star Donyell Malen to hold off Nick Woltemade and seventh-place Juve, who look to close a nine-point gap."
   },
   "401874836": {
     "fingerprint": "CE7ACD9EBC271298",

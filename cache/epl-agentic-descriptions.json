@@ -6,27 +6,6 @@
     "generatedUtc": "2026-12-05T14:55:02.7915473+00:00",
     "desc": "Hull City looks to secure an upset away against AFC Bournemouth in this opening fixture at Vitality Stadium."
   },
-  "401879215": {
-    "fingerprint": "D6B8464C78C7E32D",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-04T16:05:43.8889513+00:00",
-    "desc": "Aston Villa hosts Crystal Palace at Villa Park as Unai Emery's side looks to build momentum following a recent win. Crystal Palace seeks a vital away result on the road to turn around their campaign."
-  },
-  "401879211": {
-    "fingerprint": "A065A118A958748D",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-04T16:05:54.0387136+00:00",
-    "desc": "Leeds United returns to Elland Road looking to bounce back in the English Premier League as they host visiting Ipswich Town."
-  },
-  "401879213": {
-    "fingerprint": "EF477C534E8EDC54",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-04T16:07:11.4669925+00:00",
-    "desc": "Liverpool manager Iraola aims to validate the club's dugout choice against Chelsea boss Xabi Alonso at Stamford Bridge. Both sides enter off late midweek wins, with Alexander Isak and Cole Palmer headlining a high-stakes Big Six battle."
-  },
   "401879210": {
     "fingerprint": "ED32418A8EB0F428",
     "model": "gemini-4-neon",
@@ -147,18 +126,18 @@
     "desc": "Newcastle United hits the road to face Brentford at Gtech Community Stadium as both sides battle for crucial points in the English Premier League standings."
   },
   "401879199": {
-    "fingerprint": "2E664FFE022C801D",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-18T11:48:06.4648038+00:00",
-    "desc": "Manchester City looks to keep rolling at the Etihad Stadium as they host surprising Premier League high-fliers Hull City."
-  },
-  "401879200": {
-    "fingerprint": "630A080E581EC58E",
+    "fingerprint": "33F3AA2B8A1FF179",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-18T11:49:06.9744837+00:00",
-    "desc": "Under the Anfield lights, fourth-place Liverpool carries Carabao Cup momentum into a Big Six clash with Tottenham Hotspur. Alexander Isak and Florian Wirtz power the hosts against James Maddison and a Spurs attack seeking a response after falling at Hull City."
+    "generatedUtc": "2026-12-19T11:15:53.5028301+00:00",
+    "desc": "Second-place Manchester City welcomes surprise package Hull City to Etihad Stadium in a pivotal top-six showdown. Erling Haaland brings 13 goals into the clash as City protects its four-point edge over Oliver McBurnie and sixth-place Hull, fresh off stunning Tottenham."
+  },
+  "401879200": {
+    "fingerprint": "E8AC4E121BAFA00B",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-19T11:16:59.7885300+00:00",
+    "desc": "Fourth-place Liverpool defends its slim top-four cushion at Anfield behind Alexander Isak and Florian Wirtz in a Big Six Premier League clash with Tottenham Hotspur. Roberto De Zerbi's visitors lean on James Maddison to trim a six-point deficit on the hosts."
   },
   "401878740": {
     "fingerprint": "6EDEB054B396AEB4",
@@ -196,17 +175,17 @@
     "desc": "Crystal Palace visits Sunderland at the Stadium of Light for an English Premier League clash as both sides look to climb the table."
   },
   "401879204": {
-    "fingerprint": "12462DB8317CB9DA",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-18T11:49:48.7022001+00:00",
-    "desc": "Premier League leaders Arsenal host relegation-threatened Manchester United in a Big Six clash of stark contrasts at Emirates Stadium. Martin Ødegaard and Declan Rice power the defending champions as Mauricio Pochettino and Bruno Fernandes chase a massive upset."
-  },
-  "401879202": {
-    "fingerprint": "A5AF80E02D2E7EA5",
+    "fingerprint": "BDEE780D76CD4323",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-18T11:48:16.5654796+00:00",
-    "desc": "Chelsea welcomes Aston Villa to Stamford Bridge for a high-stakes top-four showdown as João Pedro returns to contention following a two-month injury absence."
+    "generatedUtc": "2026-12-19T11:15:29.9007231+00:00",
+    "desc": "Arsenal renews its fierce Premier League rivalry against Manchester United in a titanic weekend showdown at Emirates Stadium. Mikel Arteta's squad looks to defend its strong form against a visiting Manchester United side fighting to climb the table."
+  },
+  "401879202": {
+    "fingerprint": "1C596BCDF2ADCB9F",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-19T11:15:32.1748283+00:00",
+    "desc": "Chelsea hosts Aston Villa at Stamford Bridge in a crucial European race battle as João Pedro returns from injury for the Blues."
   }
 }

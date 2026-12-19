@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261218115103 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
+<tv date="20261219111843 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
   <channel id="LaLiga-Alaves.es">
     <display-name>Alavés</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/96.png" />
@@ -299,7 +299,7 @@
   <programme start="20261219200000 +0000" stop="20261219221000 +0000" channel="LaLiga-RealSociedad.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Sociedad vs Barcelona</sub-title>
-    <desc lang="en">League-leading Barcelona welcomes sixth-place Real Sociedad to Spotify Camp Nou in a marquee La Liga showdown. Powered by Raphinha's 22 goals and Lamine Yamal's 11 assists, the 16-0-1 hosts face a spirited challenge from Luka Sucic and Mikel Oyarzabal.</desc>
+    <desc lang="en">Table-topping Barcelona defends its eight-point league lead against Real Sociedad without injured playmaker Lamine Yamal. Prolific scorer Raphinha leads the attack at Spotify Camp Nou against Mikel Oyarzabal and Luka Sucic as the visitors eye the top five.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -335,7 +335,7 @@
   <programme start="20261219200000 +0000" stop="20261219221000 +0000" channel="LaLiga-Barcelona.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Sociedad vs Barcelona</sub-title>
-    <desc lang="en">League-leading Barcelona welcomes sixth-place Real Sociedad to Spotify Camp Nou in a marquee La Liga showdown. Powered by Raphinha's 22 goals and Lamine Yamal's 11 assists, the 16-0-1 hosts face a spirited challenge from Luka Sucic and Mikel Oyarzabal.</desc>
+    <desc lang="en">Table-topping Barcelona defends its eight-point league lead against Real Sociedad without injured playmaker Lamine Yamal. Prolific scorer Raphinha leads the attack at Spotify Camp Nou against Mikel Oyarzabal and Luka Sucic as the visitors eye the top five.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -443,7 +443,7 @@
   <programme start="20261220151500 +0000" stop="20261220172500 +0000" channel="LaLiga-AtleticoMadrid.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Atlético Madrid vs Celta Vigo</sub-title>
-    <desc lang="en">Atlético Madrid visits Celta Vigo in a compelling Spanish La Liga clash at Balaidos. Atlético Madrid looks to assert its tactical discipline against a determined Celta Vigo side.</desc>
+    <desc lang="en">Third-place Atlético Madrid visits Balaídos seeking crucial away points after a 2-2 draw with Valencia. Top scorer Alejandro Grimaldo and Julián Álvarez lead the charge against relegation-threatened Celta Vigo, sitting just one point above the drop zone.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -479,7 +479,7 @@
   <programme start="20261220151500 +0000" stop="20261220172500 +0000" channel="LaLiga-CeltaVigo.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Atlético Madrid vs Celta Vigo</sub-title>
-    <desc lang="en">Atlético Madrid visits Celta Vigo in a compelling Spanish La Liga clash at Balaidos. Atlético Madrid looks to assert its tactical discipline against a determined Celta Vigo side.</desc>
+    <desc lang="en">Third-place Atlético Madrid visits Balaídos seeking crucial away points after a 2-2 draw with Valencia. Top scorer Alejandro Grimaldo and Julián Álvarez lead the charge against relegation-threatened Celta Vigo, sitting just one point above the drop zone.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -659,7 +659,7 @@
   <programme start="20261220200000 +0000" stop="20261220221000 +0000" channel="LaLiga-RealMadrid.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Madrid vs Deportivo</sub-title>
-    <desc lang="en">Second-place Real Madrid visits Riazor needing points to stay in the La Liga title chase behind 15-goal star Kylian Mbappé. Mid-table Deportivo looks to challenge the heavy road favorites at home with top scorer Pierre-Emerick Aubameyang leading the attack.</desc>
+    <desc lang="en">Real Madrid visits Deportivo in a classic Spanish La Liga showdown at the Riazor. Real Madrid looks to keep pace near the top of the table against Deportivo.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -695,7 +695,7 @@
   <programme start="20261220200000 +0000" stop="20261220221000 +0000" channel="LaLiga-Deportivo.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Madrid vs Deportivo</sub-title>
-    <desc lang="en">Second-place Real Madrid visits Riazor needing points to stay in the La Liga title chase behind 15-goal star Kylian Mbappé. Mid-table Deportivo looks to challenge the heavy road favorites at home with top scorer Pierre-Emerick Aubameyang leading the attack.</desc>
+    <desc lang="en">Real Madrid visits Deportivo in a classic Spanish La Liga showdown at the Riazor. Real Madrid looks to keep pace near the top of the table against Deportivo.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -731,7 +731,7 @@
   <programme start="20261221200000 +0000" stop="20261221221000 +0000" channel="LaLiga-RealBetis.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Betis vs Athletic Club</sub-title>
-    <desc lang="en">European places are on the line as Athletic Club welcomes Real Betis to San Mamés for a high-stakes Spanish La Liga showdown.</desc>
+    <desc lang="en">La Liga. Real Betis (9-4-3) visit Athletic Club (6-6-4) at San Mamés in Bilbao.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -767,7 +767,7 @@
   <programme start="20261221200000 +0000" stop="20261221221000 +0000" channel="LaLiga-AthleticClub.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Real Betis vs Athletic Club</sub-title>
-    <desc lang="en">European places are on the line as Athletic Club welcomes Real Betis to San Mamés for a high-stakes Spanish La Liga showdown.</desc>
+    <desc lang="en">La Liga. Real Betis (9-4-3) visit Athletic Club (6-6-4) at San Mamés in Bilbao.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>

@@ -70,11 +70,11 @@
     "desc": "Sevilla welcomes Racing Santander to Ramón Sánchez Pizjuán Stadium as the hosts look to solidify their home form in Spanish La Liga action. Sevilla enters with a 7-5-4 record against a Racing Santander side holding a 6-3-7 mark."
   },
   "401882762": {
-    "fingerprint": "DFA45E3DAB6ACA99",
+    "fingerprint": "3B7FECB7D62DDCFB",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-18T11:50:31.7652942+00:00",
-    "desc": "League-leading Barcelona welcomes sixth-place Real Sociedad to Spotify Camp Nou in a marquee La Liga showdown. Powered by Raphinha's 22 goals and Lamine Yamal's 11 assists, the 16-0-1 hosts face a spirited challenge from Luka Sucic and Mikel Oyarzabal."
+    "generatedUtc": "2026-12-19T11:17:55.1635481+00:00",
+    "desc": "Table-topping Barcelona defends its eight-point league lead against Real Sociedad without injured playmaker Lamine Yamal. Prolific scorer Raphinha leads the attack at Spotify Camp Nou against Mikel Oyarzabal and Luka Sucic as the visitors eye the top five."
   },
   "401882757": {
     "fingerprint": "845E23719CAF83B0",
@@ -98,11 +98,11 @@
     "desc": "Rayo Vallecano hosts Málaga at Estadio de Vallecas in a crucial Spanish La Liga fixture as both sides look to secure vital league points."
   },
   "401882764": {
-    "fingerprint": "1A27C2FAFB19CA88",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-17T12:07:18.9724438+00:00",
-    "desc": "Atlético Madrid visits Celta Vigo in a compelling Spanish La Liga clash at Balaidos. Atlético Madrid looks to assert its tactical discipline against a determined Celta Vigo side."
+    "fingerprint": "0C584F04CA0BC800",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-19T11:18:43.4078683+00:00",
+    "desc": "Third-place Atlético Madrid visits Balaídos seeking crucial away points after a 2-2 draw with Valencia. Top scorer Alejandro Grimaldo and Julián Álvarez lead the charge against relegation-threatened Celta Vigo, sitting just one point above the drop zone."
   },
   "401882766": {
     "fingerprint": "118ADDA9A0E38834",
@@ -119,11 +119,11 @@
     "desc": "Getafe squares off against Levante at Estadio Coliseum in a pivotal Spanish La Liga lower-table showdown as both sides search for crucial points."
   },
   "401882763": {
-    "fingerprint": "1CDAB88B82AA3795",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-18T11:51:03.3088119+00:00",
-    "desc": "Second-place Real Madrid visits Riazor needing points to stay in the La Liga title chase behind 15-goal star Kylian Mbappé. Mid-table Deportivo looks to challenge the heavy road favorites at home with top scorer Pierre-Emerick Aubameyang leading the attack."
+    "fingerprint": "DD552F002600D843",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-19T11:17:14.9863899+00:00",
+    "desc": "Real Madrid visits Deportivo in a classic Spanish La Liga showdown at the Riazor. Real Madrid looks to keep pace near the top of the table against Deportivo."
   },
   "401882765": {
     "fingerprint": "59F15E4B6D4F02E9",
