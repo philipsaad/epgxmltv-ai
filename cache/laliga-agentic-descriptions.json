@@ -119,17 +119,17 @@
     "desc": "Getafe squares off against Levante at Estadio Coliseum in a pivotal Spanish La Liga lower-table showdown as both sides search for crucial points."
   },
   "401882763": {
-    "fingerprint": "DD552F002600D843",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-19T11:17:14.9863899+00:00",
-    "desc": "Real Madrid visits Deportivo in a classic Spanish La Liga showdown at the Riazor. Real Madrid looks to keep pace near the top of the table against Deportivo."
+    "fingerprint": "A6114B5CF248E712",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-20T11:26:14.1089257+00:00",
+    "desc": "Second-place Real Madrid visits Riazor aiming to cement its road dominance behind Kylian Mbappé's 15 goals and Arda Güler's playmaking. Deportivo counters with Pierre-Emerick Aubameyang as the hosts chase a statement La Liga upset."
   },
   "401882765": {
-    "fingerprint": "59F15E4B6D4F02E9",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-18T11:50:03.6198674+00:00",
-    "desc": "European places are on the line as Athletic Club welcomes Real Betis to San Mamés for a high-stakes Spanish La Liga showdown."
+    "fingerprint": "4B799ACD555A828B",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-20T11:26:40.3026215+00:00",
+    "desc": "Real Betis defends its fourth-place La Liga perch at San Mamés against eighth-place Athletic Club in a pivotal battle for European spots. Álex Berenguer leads the Bilbao attack against top scorer Abde Ezzalzouli with seven points separating the two sides."
   }
 }
