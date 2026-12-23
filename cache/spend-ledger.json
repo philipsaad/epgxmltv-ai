@@ -1,6 +1,6 @@
 {
   "prepaidBudgetUsd": 25,
-  "cumulativePaidUsd": 12.384984,
+  "cumulativePaidUsd": 12.700908,
   "entries": [
     {
       "utc": "2026-12-03T21:45:45.8440164+00:00",
@@ -649,6 +649,24 @@
       "paidCalls": 7,
       "paidTokens": 20032,
       "paidUsd": 0.20898
+    },
+    {
+      "utc": "2026-12-23T12:53:39.9296903+00:00",
+      "league": "nba",
+      "mode": "hybrid-tiered",
+      "models": "Triage=gemini-3.5-flash-lite, Quick=gemini-3.5-flash-lite, Deep=gemini-4-neon",
+      "paidCalls": 6,
+      "paidTokens": 15445,
+      "paidUsd": 0.148167
+    },
+    {
+      "utc": "2026-12-23T12:55:07.7076125+00:00",
+      "league": "epl",
+      "mode": "hybrid-tiered",
+      "models": "Triage=gemini-3.5-flash-lite, Quick=gemini-3.5-flash-lite, Deep=gemini-4-neon",
+      "paidCalls": 6,
+      "paidTokens": 16663,
+      "paidUsd": 0.167757
     }
   ]
 }

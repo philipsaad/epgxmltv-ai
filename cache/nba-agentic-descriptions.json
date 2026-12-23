@@ -111,20 +111,6 @@
     "generatedUtc": "2026-12-12T21:15:19.1493635+00:00",
     "desc": "The Atlanta Hawks travel to the Pacific Northwest to square off against the Portland Trail Blazers in a cross-conference matchup at the Moda Center."
   },
-  "401937079": {
-    "fingerprint": "897B4779D8507F0D",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-08T17:27:32.7619219+00:00",
-    "desc": "Riding a three-game win streak, Jayson Tatum and the Boston Celtics aim to dominate on the road against Jalen Johnson and the scrappy Atlanta Hawks in the NBA Cup Semifinals. Missing Luguentz Dort and CJ McCollum, Atlanta seeks another upset for a championship berth."
-  },
-  "401937080": {
-    "fingerprint": "ACFD9941AA1BB211",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-08T17:28:00.4494131+00:00",
-    "desc": "Victor Wembanyama and the first-place San Antonio Spurs travel to FedExForum to face the Memphis Grizzlies in a high-intensity Western Conference NBA Cup Semifinals clash. Fresh off a 40-point outburst, Wembanyama tests Cam Spencer and a shorthanded Memphis squad."
-  },
   "401910090": {
     "fingerprint": "28365857ECA512A4",
     "model": "gemini-4-neon",
@@ -686,74 +672,74 @@
     "desc": "Fresh off a 48-point outburst, Cooper Flagg leads the Dallas Mavericks into Chase Center for a heavyweight Western Conference clash with the Golden State Warriors. Stephen Curry and leading scorer Yaxel Lendeborg aim to defend home court in a tight race."
   },
   "401910172": {
-    "fingerprint": "196C222626789E33",
+    "fingerprint": "17B2E42485C435A0",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-22T13:10:44.5276622+00:00",
-    "desc": "The Detroit Pistons hit the road to take on the Atlanta Hawks at State Farm Arena in an exciting matchup between Eastern Conference contenders."
+    "generatedUtc": "2026-12-23T12:52:38.1919252+00:00",
+    "desc": "The Detroit Pistons visit the Atlanta Hawks for an early-evening showdown at State Farm Arena as both Eastern Conference contenders look to set the tone."
   },
   "401910175": {
-    "fingerprint": "F5CAFA3568EAD51D",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-22T13:10:47.3758630+00:00",
-    "desc": "The Boston Celtics bring a ten-game winning streak into TD Garden to face the Portland Trail Blazers in an exciting NBA matchup."
+    "fingerprint": "FAF84C1FCDA52ECB",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-23T12:53:09.2406685+00:00",
+    "desc": "Deni Avdija and the Portland Trail Blazers test their mettle at TD Garden against Jayson Tatum and the East-leading Boston Celtics. Boston puts a scorching 10-game win streak on the line while Portland battles without Damian Lillard and Shaedon Sharpe."
   },
   "401910179": {
-    "fingerprint": "1E17E9203E7FAE12",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-22T13:10:53.8345834+00:00",
-    "desc": "The Houston Rockets clash with the Philadelphia 76ers in an exciting cross-conference battle as two third-place teams meet on the hardwood."
+    "fingerprint": "B44FD2A93319F3FD",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-23T12:53:39.9079149+00:00",
+    "desc": "Alperen Sengun and Kevin Durant lead the third-place Houston Rockets into a high-stakes showdown with the shorthanded Philadelphia 76ers. With Joel Embiid and LeBron James sidelined, Tyrese Maxey must step up as both contenders look to rebound from a loss."
   },
   "401910184": {
-    "fingerprint": "CF87C9E6A5261372",
+    "fingerprint": "127EDE75A18D33E9",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-22T13:10:56.1966302+00:00",
-    "desc": "The Los Angeles Lakers look to extend their winning streak as they renew their fierce rivalry against the Denver Nuggets in Los Angeles."
+    "generatedUtc": "2026-12-23T12:53:19.7517191+00:00",
+    "desc": "The Denver Nuggets head to Los Angeles to renew their fierce rivalry as the Los Angeles Lakers look to extend their winning streak at crypto.com Arena."
   },
   "401910178": {
-    "fingerprint": "747C0414DC14247C",
+    "fingerprint": "E1D6E5EE166AB831",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-21T13:48:36.8008302+00:00",
-    "desc": "The Utah Jazz travel to Madison Square Garden to take on the New York Knicks in an exciting regular-season matchup."
+    "generatedUtc": "2026-12-23T12:52:50.9609013+00:00",
+    "desc": "The Utah Jazz travel to Madison Square Garden to take on the New York Knicks in an NBA regular season matchup."
   },
   "401910181": {
-    "fingerprint": "AB0017991D612787",
+    "fingerprint": "0B23FD5A0E212822",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-21T13:48:42.0127750+00:00",
-    "desc": "The Minnesota Timberwolves hit the road to take on the Milwaukee Bucks in an interconference matchup at Fiserv Forum."
+    "generatedUtc": "2026-12-23T12:52:58.0317356+00:00",
+    "desc": "The Minnesota Timberwolves hit the road to take on the Milwaukee Bucks at Fiserv Forum in an Eastern versus Western Conference matchup."
   },
   "401910182": {
-    "fingerprint": "7DEF16679A19D1BC",
+    "fingerprint": "CD82A44BFBF0B96D",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-21T13:48:45.0836724+00:00",
-    "desc": "The Oklahoma City Thunder travel to the Smoothie King Center to take on the New Orleans Pelicans in an exciting NBA matchup."
+    "generatedUtc": "2026-12-23T12:52:59.2284685+00:00",
+    "desc": "The Oklahoma City Thunder hit the road to take on the New Orleans Pelicans in a crucial Western Conference matchup at the Smoothie King Center."
   },
   "401910183": {
-    "fingerprint": "D850EDD1EF2EB58F",
+    "fingerprint": "6297D8A54FFA084D",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-21T13:48:46.9016046+00:00",
-    "desc": "The Indiana Pacers hit the road to take on the Phoenix Suns in an interconference matchup as both teams battle to climb the standings."
+    "generatedUtc": "2026-12-23T12:53:02.2754868+00:00",
+    "desc": "The Indiana Pacers travel to the desert to battle the Phoenix Suns as both teams look to climb the standings."
   },
   "401910185": {
-    "fingerprint": "1EE292C1C9DF70D1",
+    "fingerprint": "7E5A28738B8A8EB4",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-21T13:48:51.8938095+00:00",
-    "desc": "The Dallas Mavericks travel to Golden 1 Center to face the Sacramento Kings in a crucial NBA regular season matchup."
+    "generatedUtc": "2026-12-23T12:53:21.9840879+00:00",
+    "desc": "The Dallas Mavericks hit the road to take on the Sacramento Kings at Golden 1 Center during the NBA regular season."
   },
   "401910186": {
-    "fingerprint": "124EA7BB17271C13",
+    "fingerprint": "B633F48C90723E56",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-21T13:48:55.3449897+00:00",
-    "desc": "The Golden State Warriors hit the road to take on the LA Clippers in Pacific Division basketball action at Intuit Dome."
+    "generatedUtc": "2026-12-23T12:53:24.4479273+00:00",
+    "desc": "The LA Clippers host the Golden State Warriors at the Intuit Dome as Los Angeles looks to snap a troublesome home losing streak in this Western Conference clash."
   },
   "401909097": {
     "fingerprint": "48E5C3BAE0CEFDA5",
@@ -845,5 +831,40 @@
     "tier": "Quick",
     "generatedUtc": "2026-12-22T13:11:44.2476029+00:00",
     "desc": "The Minnesota Timberwolves travel to take on the Denver Nuggets in an exciting NBA regular season matchup."
+  },
+  "401910173": {
+    "fingerprint": "DAFB720E08B4476D",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-23T12:52:41.8332494+00:00",
+    "desc": "The Charlotte Hornets hit the road to take on the Orlando Magic in an important Eastern Conference matchup at the Kia Center."
+  },
+  "401910174": {
+    "fingerprint": "0676020E8F0F1DB3",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-23T12:52:43.6950098+00:00",
+    "desc": "The Cleveland Cavaliers travel to the capital to take on the Washington Wizards in an Eastern Conference matchup at Capital One Arena."
+  },
+  "401910176": {
+    "fingerprint": "B8A732371980755A",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-23T12:52:47.3070817+00:00",
+    "desc": "The San Antonio Spurs hit the road to take on the Brooklyn Nets, aiming to secure their fourth consecutive away victory in this interconference matchup."
+  },
+  "401910177": {
+    "fingerprint": "0D0A432180DF852C",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-23T12:52:48.1822283+00:00",
+    "desc": "The Chicago Bulls hit the road to take on the Miami Heat in a high-stakes Eastern Conference matchup."
+  },
+  "401910180": {
+    "fingerprint": "039F465482DF648F",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-23T12:52:55.7719243+00:00",
+    "desc": "Fresh off a 40-point performance, the Toronto Raptors travel to take on the Memphis Grizzlies at FedExForum."
   }
 }
