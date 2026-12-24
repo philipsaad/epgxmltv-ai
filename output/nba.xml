@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261223125339 +0000" generator-info-name="epgxmltv-ai-nba/1.0">
+<tv date="20261224125754 +0000" generator-info-name="epgxmltv-ai-nba/1.0">
   <channel id="NBA-AtlantaHawks.us">
     <display-name>Atlanta Hawks</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/nba/500-dark/atl.png" />
@@ -120,1060 +120,10 @@
     <display-name>Washington Wizards</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/nba/500-dark/wsh.png" />
   </channel>
-  <programme start="20261224000000 +0000" stop="20261224023000 +0000" channel="NBA-DetroitPistons.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Detroit Pistons @ Atlanta Hawks</sub-title>
-    <desc lang="en">The Detroit Pistons visit the Atlanta Hawks for an early-evening showdown at State Farm Arena as both Eastern Conference contenders look to set the tone.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Detroit Pistons</keyword>
-    <keyword lang="en">Atlanta Hawks</keyword>
-    <keyword lang="en">State Farm Arena</keyword>
-    <keyword lang="en">Atlanta</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224000000 +0000" stop="20261224023000 +0000" channel="NBA-AtlantaHawks.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Detroit Pistons @ Atlanta Hawks</sub-title>
-    <desc lang="en">The Detroit Pistons visit the Atlanta Hawks for an early-evening showdown at State Farm Arena as both Eastern Conference contenders look to set the tone.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Detroit Pistons</keyword>
-    <keyword lang="en">Atlanta Hawks</keyword>
-    <keyword lang="en">State Farm Arena</keyword>
-    <keyword lang="en">Atlanta</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224000000 +0000" stop="20261224023000 +0000" channel="NBA-CharlotteHornets.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Charlotte Hornets @ Orlando Magic</sub-title>
-    <desc lang="en">The Charlotte Hornets hit the road to take on the Orlando Magic in an important Eastern Conference matchup at the Kia Center.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Charlotte Hornets</keyword>
-    <keyword lang="en">Orlando Magic</keyword>
-    <keyword lang="en">Kia Center</keyword>
-    <keyword lang="en">Orlando</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224000000 +0000" stop="20261224023000 +0000" channel="NBA-OrlandoMagic.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Charlotte Hornets @ Orlando Magic</sub-title>
-    <desc lang="en">The Charlotte Hornets hit the road to take on the Orlando Magic in an important Eastern Conference matchup at the Kia Center.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Charlotte Hornets</keyword>
-    <keyword lang="en">Orlando Magic</keyword>
-    <keyword lang="en">Kia Center</keyword>
-    <keyword lang="en">Orlando</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224000000 +0000" stop="20261224023000 +0000" channel="NBA-ClevelandCavaliers.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Cleveland Cavaliers @ Washington Wizards</sub-title>
-    <desc lang="en">The Cleveland Cavaliers travel to the capital to take on the Washington Wizards in an Eastern Conference matchup at Capital One Arena.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Cleveland Cavaliers</keyword>
-    <keyword lang="en">Washington Wizards</keyword>
-    <keyword lang="en">Capital One Arena</keyword>
-    <keyword lang="en">Washington</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224000000 +0000" stop="20261224023000 +0000" channel="NBA-WashingtonWizards.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Cleveland Cavaliers @ Washington Wizards</sub-title>
-    <desc lang="en">The Cleveland Cavaliers travel to the capital to take on the Washington Wizards in an Eastern Conference matchup at Capital One Arena.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Cleveland Cavaliers</keyword>
-    <keyword lang="en">Washington Wizards</keyword>
-    <keyword lang="en">Capital One Arena</keyword>
-    <keyword lang="en">Washington</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-SanAntonioSpurs.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">San Antonio Spurs @ Brooklyn Nets</sub-title>
-    <desc lang="en">The San Antonio Spurs hit the road to take on the Brooklyn Nets, aiming to secure their fourth consecutive away victory in this interconference matchup.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">San Antonio Spurs</keyword>
-    <keyword lang="en">Brooklyn Nets</keyword>
-    <keyword lang="en">Barclays Center</keyword>
-    <keyword lang="en">Brooklyn</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-BrooklynNets.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">San Antonio Spurs @ Brooklyn Nets</sub-title>
-    <desc lang="en">The San Antonio Spurs hit the road to take on the Brooklyn Nets, aiming to secure their fourth consecutive away victory in this interconference matchup.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">San Antonio Spurs</keyword>
-    <keyword lang="en">Brooklyn Nets</keyword>
-    <keyword lang="en">Barclays Center</keyword>
-    <keyword lang="en">Brooklyn</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-ChicagoBulls.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Chicago Bulls @ Miami Heat</sub-title>
-    <desc lang="en">The Chicago Bulls hit the road to take on the Miami Heat in a high-stakes Eastern Conference matchup.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Chicago Bulls</keyword>
-    <keyword lang="en">Miami Heat</keyword>
-    <keyword lang="en">Kaseya Center</keyword>
-    <keyword lang="en">Miami</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-MiamiHeat.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Chicago Bulls @ Miami Heat</sub-title>
-    <desc lang="en">The Chicago Bulls hit the road to take on the Miami Heat in a high-stakes Eastern Conference matchup.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Chicago Bulls</keyword>
-    <keyword lang="en">Miami Heat</keyword>
-    <keyword lang="en">Kaseya Center</keyword>
-    <keyword lang="en">Miami</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-UtahJazz.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Utah Jazz @ New York Knicks</sub-title>
-    <desc lang="en">The Utah Jazz travel to Madison Square Garden to take on the New York Knicks in an NBA regular season matchup.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Utah Jazz</keyword>
-    <keyword lang="en">New York Knicks</keyword>
-    <keyword lang="en">Madison Square Garden</keyword>
-    <keyword lang="en">New York</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-NewYorkKnicks.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Utah Jazz @ New York Knicks</sub-title>
-    <desc lang="en">The Utah Jazz travel to Madison Square Garden to take on the New York Knicks in an NBA regular season matchup.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Utah Jazz</keyword>
-    <keyword lang="en">New York Knicks</keyword>
-    <keyword lang="en">Madison Square Garden</keyword>
-    <keyword lang="en">New York</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-PortlandTrailBlazers.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Portland Trail Blazers @ Boston Celtics</sub-title>
-    <desc lang="en">Deni Avdija and the Portland Trail Blazers test their mettle at TD Garden against Jayson Tatum and the East-leading Boston Celtics. Boston puts a scorching 10-game win streak on the line while Portland battles without Damian Lillard and Shaedon Sharpe.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Portland Trail Blazers</keyword>
-    <keyword lang="en">Boston Celtics</keyword>
-    <keyword lang="en">TD Garden</keyword>
-    <keyword lang="en">Boston</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-BostonCeltics.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Portland Trail Blazers @ Boston Celtics</sub-title>
-    <desc lang="en">Deni Avdija and the Portland Trail Blazers test their mettle at TD Garden against Jayson Tatum and the East-leading Boston Celtics. Boston puts a scorching 10-game win streak on the line while Portland battles without Damian Lillard and Shaedon Sharpe.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Portland Trail Blazers</keyword>
-    <keyword lang="en">Boston Celtics</keyword>
-    <keyword lang="en">TD Garden</keyword>
-    <keyword lang="en">Boston</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-HoustonRockets.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Houston Rockets @ Philadelphia 76ers</sub-title>
-    <desc lang="en">Alperen Sengun and Kevin Durant lead the third-place Houston Rockets into a high-stakes showdown with the shorthanded Philadelphia 76ers. With Joel Embiid and LeBron James sidelined, Tyrese Maxey must step up as both contenders look to rebound from a loss.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Houston Rockets</keyword>
-    <keyword lang="en">Philadelphia 76ers</keyword>
-    <keyword lang="en">Xfinity Mobile Arena</keyword>
-    <keyword lang="en">Philadelphia</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224003000 +0000" stop="20261224030000 +0000" channel="NBA-Philadelphia76ers.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Houston Rockets @ Philadelphia 76ers</sub-title>
-    <desc lang="en">Alperen Sengun and Kevin Durant lead the third-place Houston Rockets into a high-stakes showdown with the shorthanded Philadelphia 76ers. With Joel Embiid and LeBron James sidelined, Tyrese Maxey must step up as both contenders look to rebound from a loss.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Houston Rockets</keyword>
-    <keyword lang="en">Philadelphia 76ers</keyword>
-    <keyword lang="en">Xfinity Mobile Arena</keyword>
-    <keyword lang="en">Philadelphia</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224033000 +0000" channel="NBA-TorontoRaptors.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Toronto Raptors @ Memphis Grizzlies</sub-title>
-    <desc lang="en">Fresh off a 40-point performance, the Toronto Raptors travel to take on the Memphis Grizzlies at FedExForum.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Toronto Raptors</keyword>
-    <keyword lang="en">Memphis Grizzlies</keyword>
-    <keyword lang="en">FedExForum</keyword>
-    <keyword lang="en">Memphis</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224033000 +0000" channel="NBA-MemphisGrizzlies.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Toronto Raptors @ Memphis Grizzlies</sub-title>
-    <desc lang="en">Fresh off a 40-point performance, the Toronto Raptors travel to take on the Memphis Grizzlies at FedExForum.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Toronto Raptors</keyword>
-    <keyword lang="en">Memphis Grizzlies</keyword>
-    <keyword lang="en">FedExForum</keyword>
-    <keyword lang="en">Memphis</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224033000 +0000" channel="NBA-MinnesotaTimberwolves.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Minnesota Timberwolves @ Milwaukee Bucks</sub-title>
-    <desc lang="en">The Minnesota Timberwolves hit the road to take on the Milwaukee Bucks at Fiserv Forum in an Eastern versus Western Conference matchup.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Minnesota Timberwolves</keyword>
-    <keyword lang="en">Milwaukee Bucks</keyword>
-    <keyword lang="en">Fiserv Forum</keyword>
-    <keyword lang="en">Milwaukee</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224033000 +0000" channel="NBA-MilwaukeeBucks.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Minnesota Timberwolves @ Milwaukee Bucks</sub-title>
-    <desc lang="en">The Minnesota Timberwolves hit the road to take on the Milwaukee Bucks at Fiserv Forum in an Eastern versus Western Conference matchup.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Minnesota Timberwolves</keyword>
-    <keyword lang="en">Milwaukee Bucks</keyword>
-    <keyword lang="en">Fiserv Forum</keyword>
-    <keyword lang="en">Milwaukee</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224033000 +0000" channel="NBA-OklahomaCityThunder.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Oklahoma City Thunder @ New Orleans Pelicans</sub-title>
-    <desc lang="en">The Oklahoma City Thunder hit the road to take on the New Orleans Pelicans in a crucial Western Conference matchup at the Smoothie King Center.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Oklahoma City Thunder</keyword>
-    <keyword lang="en">New Orleans Pelicans</keyword>
-    <keyword lang="en">Smoothie King Center</keyword>
-    <keyword lang="en">New Orleans</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224010000 +0000" stop="20261224033000 +0000" channel="NBA-NewOrleansPelicans.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Oklahoma City Thunder @ New Orleans Pelicans</sub-title>
-    <desc lang="en">The Oklahoma City Thunder hit the road to take on the New Orleans Pelicans in a crucial Western Conference matchup at the Smoothie King Center.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Oklahoma City Thunder</keyword>
-    <keyword lang="en">New Orleans Pelicans</keyword>
-    <keyword lang="en">Smoothie King Center</keyword>
-    <keyword lang="en">New Orleans</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224020000 +0000" stop="20261224043000 +0000" channel="NBA-IndianaPacers.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Indiana Pacers @ Phoenix Suns</sub-title>
-    <desc lang="en">The Indiana Pacers travel to the desert to battle the Phoenix Suns as both teams look to climb the standings.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Indiana Pacers</keyword>
-    <keyword lang="en">Phoenix Suns</keyword>
-    <keyword lang="en">Mortgage Matchup Center</keyword>
-    <keyword lang="en">Phoenix</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224020000 +0000" stop="20261224043000 +0000" channel="NBA-PhoenixSuns.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Indiana Pacers @ Phoenix Suns</sub-title>
-    <desc lang="en">The Indiana Pacers travel to the desert to battle the Phoenix Suns as both teams look to climb the standings.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Indiana Pacers</keyword>
-    <keyword lang="en">Phoenix Suns</keyword>
-    <keyword lang="en">Mortgage Matchup Center</keyword>
-    <keyword lang="en">Phoenix</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224053000 +0000" channel="NBA-DenverNuggets.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Denver Nuggets @ Los Angeles Lakers</sub-title>
-    <desc lang="en">The Denver Nuggets head to Los Angeles to renew their fierce rivalry as the Los Angeles Lakers look to extend their winning streak at crypto.com Arena.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Denver Nuggets</keyword>
-    <keyword lang="en">Los Angeles Lakers</keyword>
-    <keyword lang="en">crypto.com Arena</keyword>
-    <keyword lang="en">Los Angeles</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224053000 +0000" channel="NBA-LosAngelesLakers.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Denver Nuggets @ Los Angeles Lakers</sub-title>
-    <desc lang="en">The Denver Nuggets head to Los Angeles to renew their fierce rivalry as the Los Angeles Lakers look to extend their winning streak at crypto.com Arena.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Denver Nuggets</keyword>
-    <keyword lang="en">Los Angeles Lakers</keyword>
-    <keyword lang="en">crypto.com Arena</keyword>
-    <keyword lang="en">Los Angeles</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224053000 +0000" channel="NBA-DallasMavericks.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Dallas Mavericks @ Sacramento Kings</sub-title>
-    <desc lang="en">The Dallas Mavericks hit the road to take on the Sacramento Kings at Golden 1 Center during the NBA regular season.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Dallas Mavericks</keyword>
-    <keyword lang="en">Sacramento Kings</keyword>
-    <keyword lang="en">Golden 1 Center</keyword>
-    <keyword lang="en">Sacramento</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224030000 +0000" stop="20261224053000 +0000" channel="NBA-SacramentoKings.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Dallas Mavericks @ Sacramento Kings</sub-title>
-    <desc lang="en">The Dallas Mavericks hit the road to take on the Sacramento Kings at Golden 1 Center during the NBA regular season.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Dallas Mavericks</keyword>
-    <keyword lang="en">Sacramento Kings</keyword>
-    <keyword lang="en">Golden 1 Center</keyword>
-    <keyword lang="en">Sacramento</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224033000 +0000" stop="20261224060000 +0000" channel="NBA-GoldenStateWarriors.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Golden State Warriors @ LA Clippers</sub-title>
-    <desc lang="en">The LA Clippers host the Golden State Warriors at the Intuit Dome as Los Angeles looks to snap a troublesome home losing streak in this Western Conference clash.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Golden State Warriors</keyword>
-    <keyword lang="en">LA Clippers</keyword>
-    <keyword lang="en">Intuit Dome</keyword>
-    <keyword lang="en">Inglewood</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224033000 +0000" stop="20261224060000 +0000" channel="NBA-LAClippers.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Golden State Warriors @ LA Clippers</sub-title>
-    <desc lang="en">The LA Clippers host the Golden State Warriors at the Intuit Dome as Los Angeles looks to snap a troublesome home losing streak in this Western Conference clash.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Golden State Warriors</keyword>
-    <keyword lang="en">LA Clippers</keyword>
-    <keyword lang="en">Intuit Dome</keyword>
-    <keyword lang="en">Inglewood</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
   <programme start="20261225170000 +0000" stop="20261225193000 +0000" channel="NBA-SanAntonioSpurs.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ New York Knicks</sub-title>
-    <desc lang="en">NBA. San Antonio Spurs (25-6) visit New York Knicks (15-14) at Madison Square Garden in New York, NY.</desc>
+    <desc lang="en">Victor Wembanyama and the West-leading San Antonio Spurs bring a three-game winning streak into Madison Square Garden for an NBA Finals rematch with the New York Knicks. Jalen Brunson and Karl-Anthony Towns look to snap New York's three-game slide.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1208,7 +158,7 @@
   <programme start="20261225170000 +0000" stop="20261225193000 +0000" channel="NBA-NewYorkKnicks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">San Antonio Spurs @ New York Knicks</sub-title>
-    <desc lang="en">NBA. San Antonio Spurs (25-6) visit New York Knicks (15-14) at Madison Square Garden in New York, NY.</desc>
+    <desc lang="en">Victor Wembanyama and the West-leading San Antonio Spurs bring a three-game winning streak into Madison Square Garden for an NBA Finals rematch with the New York Knicks. Jalen Brunson and Karl-Anthony Towns look to snap New York's three-game slide.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1243,7 +193,7 @@
   <programme start="20261225193000 +0000" stop="20261225220000 +0000" channel="NBA-MiamiHeat.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Miami Heat @ Boston Celtics</sub-title>
-    <desc lang="en">NBA. Miami Heat (20-9) visit Boston Celtics (21-8) at TD Garden in Boston, MA.</desc>
+    <desc lang="en">Jayson Tatum and the Boston Celtics defend a 10-game winning streak at TD Garden against Giannis Antetokounmpo and the Miami Heat. Eastern Conference heavyweights clash in a hostile Boston environment as Miami looks to close a two-game gap for first.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1278,7 +228,7 @@
   <programme start="20261225193000 +0000" stop="20261225220000 +0000" channel="NBA-BostonCeltics.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Miami Heat @ Boston Celtics</sub-title>
-    <desc lang="en">NBA. Miami Heat (20-9) visit Boston Celtics (21-8) at TD Garden in Boston, MA.</desc>
+    <desc lang="en">Jayson Tatum and the Boston Celtics defend a 10-game winning streak at TD Garden against Giannis Antetokounmpo and the Miami Heat. Eastern Conference heavyweights clash in a hostile Boston environment as Miami looks to close a two-game gap for first.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1313,7 +263,7 @@
   <programme start="20261225220000 +0000" stop="20261226003000 +0000" channel="NBA-Philadelphia76ers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Philadelphia 76ers @ Los Angeles Lakers</sub-title>
-    <desc lang="en">NBA. Philadelphia 76ers (19-10) visit Los Angeles Lakers (23-6) at crypto.com Arena in Los Angeles, CA.</desc>
+    <desc lang="en">Embiid and LeBron headline a marquee primetime cross-conference showdown as the Philadelphia 76ers visit the Los Angeles Lakers at crypto.com Arena.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1348,7 +298,7 @@
   <programme start="20261225220000 +0000" stop="20261226003000 +0000" channel="NBA-LosAngelesLakers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Philadelphia 76ers @ Los Angeles Lakers</sub-title>
-    <desc lang="en">NBA. Philadelphia 76ers (19-10) visit Los Angeles Lakers (23-6) at crypto.com Arena in Los Angeles, CA.</desc>
+    <desc lang="en">Embiid and LeBron headline a marquee primetime cross-conference showdown as the Philadelphia 76ers visit the Los Angeles Lakers at crypto.com Arena.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1383,7 +333,7 @@
   <programme start="20261226010000 +0000" stop="20261226033000 +0000" channel="NBA-OklahomaCityThunder.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Oklahoma City Thunder @ Minnesota Timberwolves</sub-title>
-    <desc lang="en">NBA. Oklahoma City Thunder (15-14) visit Minnesota Timberwolves (20-10) at Target Center in Minneapolis, MN.</desc>
+    <desc lang="en">An early-season Western Conference clash takes center stage as the Oklahoma City Thunder visit the Minnesota Timberwolves at the Target Center for a pivotal matchup.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1418,7 +368,7 @@
   <programme start="20261226010000 +0000" stop="20261226033000 +0000" channel="NBA-MinnesotaTimberwolves.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Oklahoma City Thunder @ Minnesota Timberwolves</sub-title>
-    <desc lang="en">NBA. Oklahoma City Thunder (15-14) visit Minnesota Timberwolves (20-10) at Target Center in Minneapolis, MN.</desc>
+    <desc lang="en">An early-season Western Conference clash takes center stage as the Oklahoma City Thunder visit the Minnesota Timberwolves at the Target Center for a pivotal matchup.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1453,7 +403,7 @@
   <programme start="20261226033000 +0000" stop="20261226060000 +0000" channel="NBA-DenverNuggets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Denver Nuggets @ Golden State Warriors</sub-title>
-    <desc lang="en">NBA. Denver Nuggets (15-12) visit Golden State Warriors (15-14) at Chase Center in San Francisco, CA.</desc>
+    <desc lang="en">Nikola Jokic and the Denver Nuggets visit Stephen Curry and the Golden State Warriors for a high-octane offensive battle at Chase Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1488,7 +438,7 @@
   <programme start="20261226033000 +0000" stop="20261226060000 +0000" channel="NBA-GoldenStateWarriors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Denver Nuggets @ Golden State Warriors</sub-title>
-    <desc lang="en">NBA. Denver Nuggets (15-12) visit Golden State Warriors (15-14) at Chase Center in San Francisco, CA.</desc>
+    <desc lang="en">Nikola Jokic and the Denver Nuggets visit Stephen Curry and the Golden State Warriors for a high-octane offensive battle at Chase Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1523,7 +473,7 @@
   <programme start="20261226180000 +0000" stop="20261226203000 +0000" channel="NBA-PortlandTrailBlazers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Portland Trail Blazers @ Washington Wizards</sub-title>
-    <desc lang="en">NBA. Portland Trail Blazers (17-12) visit Washington Wizards (11-19) at Capital One Arena in Washington, DC.</desc>
+    <desc lang="en">NBA. Portland Trail Blazers (17-13) visit Washington Wizards (11-20) at Capital One Arena in Washington, DC.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1558,7 +508,7 @@
   <programme start="20261226180000 +0000" stop="20261226203000 +0000" channel="NBA-WashingtonWizards.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Portland Trail Blazers @ Washington Wizards</sub-title>
-    <desc lang="en">NBA. Portland Trail Blazers (17-12) visit Washington Wizards (11-19) at Capital One Arena in Washington, DC.</desc>
+    <desc lang="en">NBA. Portland Trail Blazers (17-13) visit Washington Wizards (11-20) at Capital One Arena in Washington, DC.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1593,7 +543,7 @@
   <programme start="20261226203000 +0000" stop="20261226230000 +0000" channel="NBA-CharlotteHornets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Charlotte Hornets @ Atlanta Hawks</sub-title>
-    <desc lang="en">NBA. Charlotte Hornets (10-18) visit Atlanta Hawks (17-11) at State Farm Arena in Atlanta, GA.</desc>
+    <desc lang="en">NBA. Charlotte Hornets (11-18) visit Atlanta Hawks (18-11) at State Farm Arena in Atlanta, GA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1628,7 +578,7 @@
   <programme start="20261226203000 +0000" stop="20261226230000 +0000" channel="NBA-AtlantaHawks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Charlotte Hornets @ Atlanta Hawks</sub-title>
-    <desc lang="en">NBA. Charlotte Hornets (10-18) visit Atlanta Hawks (17-11) at State Farm Arena in Atlanta, GA.</desc>
+    <desc lang="en">NBA. Charlotte Hornets (11-18) visit Atlanta Hawks (18-11) at State Farm Arena in Atlanta, GA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1663,7 +613,7 @@
   <programme start="20261226220000 +0000" stop="20261227003000 +0000" channel="NBA-IndianaPacers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Indiana Pacers @ Utah Jazz</sub-title>
-    <desc lang="en">NBA. Indiana Pacers (12-17) visit Utah Jazz (7-23) at Delta Center in Salt Lake City, UT.</desc>
+    <desc lang="en">NBA. Indiana Pacers (13-17) visit Utah Jazz (8-23) at Delta Center in Salt Lake City, UT.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1698,7 +648,7 @@
   <programme start="20261226220000 +0000" stop="20261227003000 +0000" channel="NBA-UtahJazz.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Indiana Pacers @ Utah Jazz</sub-title>
-    <desc lang="en">NBA. Indiana Pacers (12-17) visit Utah Jazz (7-23) at Delta Center in Salt Lake City, UT.</desc>
+    <desc lang="en">NBA. Indiana Pacers (13-17) visit Utah Jazz (8-23) at Delta Center in Salt Lake City, UT.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1733,7 +683,7 @@
   <programme start="20261226230000 +0000" stop="20261227013000 +0000" channel="NBA-NewOrleansPelicans.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New Orleans Pelicans @ Brooklyn Nets</sub-title>
-    <desc lang="en">NBA. New Orleans Pelicans (8-23) visit Brooklyn Nets (11-18) at Barclays Center in Brooklyn, NY.</desc>
+    <desc lang="en">NBA. New Orleans Pelicans (8-24) visit Brooklyn Nets (11-19) at Barclays Center in Brooklyn, NY.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1768,7 +718,7 @@
   <programme start="20261226230000 +0000" stop="20261227013000 +0000" channel="NBA-BrooklynNets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New Orleans Pelicans @ Brooklyn Nets</sub-title>
-    <desc lang="en">NBA. New Orleans Pelicans (8-23) visit Brooklyn Nets (11-18) at Barclays Center in Brooklyn, NY.</desc>
+    <desc lang="en">NBA. New Orleans Pelicans (8-24) visit Brooklyn Nets (11-19) at Barclays Center in Brooklyn, NY.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1803,7 +753,7 @@
   <programme start="20261227000000 +0000" stop="20261227023000 +0000" channel="NBA-TorontoRaptors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Toronto Raptors @ Orlando Magic</sub-title>
-    <desc lang="en">NBA. Toronto Raptors (12-17) visit Orlando Magic (15-13) at Kia Center in Orlando, FL.</desc>
+    <desc lang="en">NBA. Toronto Raptors (12-18) visit Orlando Magic (15-14) at Kia Center in Orlando, FL.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1838,7 +788,7 @@
   <programme start="20261227000000 +0000" stop="20261227023000 +0000" channel="NBA-OrlandoMagic.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Toronto Raptors @ Orlando Magic</sub-title>
-    <desc lang="en">NBA. Toronto Raptors (12-17) visit Orlando Magic (15-13) at Kia Center in Orlando, FL.</desc>
+    <desc lang="en">NBA. Toronto Raptors (12-18) visit Orlando Magic (15-14) at Kia Center in Orlando, FL.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1873,7 +823,7 @@
   <programme start="20261227010000 +0000" stop="20261227033000 +0000" channel="NBA-DetroitPistons.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Detroit Pistons @ Chicago Bulls</sub-title>
-    <desc lang="en">NBA. Detroit Pistons (17-12) visit Chicago Bulls (12-17) at United Center in Chicago, IL.</desc>
+    <desc lang="en">NBA. Detroit Pistons (17-13) visit Chicago Bulls (13-17) at United Center in Chicago, IL.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1908,7 +858,7 @@
   <programme start="20261227010000 +0000" stop="20261227033000 +0000" channel="NBA-ChicagoBulls.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Detroit Pistons @ Chicago Bulls</sub-title>
-    <desc lang="en">NBA. Detroit Pistons (17-12) visit Chicago Bulls (12-17) at United Center in Chicago, IL.</desc>
+    <desc lang="en">NBA. Detroit Pistons (17-13) visit Chicago Bulls (13-17) at United Center in Chicago, IL.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1943,7 +893,7 @@
   <programme start="20261227010000 +0000" stop="20261227033000 +0000" channel="NBA-PhoenixSuns.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Phoenix Suns @ Dallas Mavericks</sub-title>
-    <desc lang="en">NBA. Phoenix Suns (15-14) visit Dallas Mavericks (17-11) at American Airlines Center in Dallas, TX.</desc>
+    <desc lang="en">Kevin Durant and Devin Booker lead the Phoenix Suns into the Lone Star State for a marquee matchup against the Dallas Mavericks.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1978,7 +928,7 @@
   <programme start="20261227010000 +0000" stop="20261227033000 +0000" channel="NBA-DallasMavericks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Phoenix Suns @ Dallas Mavericks</sub-title>
-    <desc lang="en">NBA. Phoenix Suns (15-14) visit Dallas Mavericks (17-11) at American Airlines Center in Dallas, TX.</desc>
+    <desc lang="en">Kevin Durant and Devin Booker lead the Phoenix Suns into the Lone Star State for a marquee matchup against the Dallas Mavericks.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2013,7 +963,7 @@
   <programme start="20261227033000 +0000" stop="20261227060000 +0000" channel="NBA-MemphisGrizzlies.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Memphis Grizzlies @ LA Clippers</sub-title>
-    <desc lang="en">NBA. Memphis Grizzlies (20-11) visit LA Clippers (5-23) at Intuit Dome in Inglewood, CA.</desc>
+    <desc lang="en">NBA. Memphis Grizzlies (21-11) visit LA Clippers (6-23) at Intuit Dome in Inglewood, CA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2048,7 +998,7 @@
   <programme start="20261227033000 +0000" stop="20261227060000 +0000" channel="NBA-LAClippers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Memphis Grizzlies @ LA Clippers</sub-title>
-    <desc lang="en">NBA. Memphis Grizzlies (20-11) visit LA Clippers (5-23) at Intuit Dome in Inglewood, CA.</desc>
+    <desc lang="en">NBA. Memphis Grizzlies (21-11) visit LA Clippers (6-23) at Intuit Dome in Inglewood, CA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2083,7 +1033,7 @@
   <programme start="20261227203000 +0000" stop="20261227230000 +0000" channel="NBA-OklahomaCityThunder.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Oklahoma City Thunder @ Houston Rockets</sub-title>
-    <desc lang="en">NBA. Oklahoma City Thunder (15-14) visit Houston Rockets (21-8) at Toyota Center (Houston) in Houston, TX.</desc>
+    <desc lang="en">The Oklahoma City Thunder visit the Houston Rockets for a high-stakes divisional battle at the Toyota Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2118,7 +1068,7 @@
   <programme start="20261227203000 +0000" stop="20261227230000 +0000" channel="NBA-HoustonRockets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Oklahoma City Thunder @ Houston Rockets</sub-title>
-    <desc lang="en">NBA. Oklahoma City Thunder (15-14) visit Houston Rockets (21-8) at Toyota Center (Houston) in Houston, TX.</desc>
+    <desc lang="en">The Oklahoma City Thunder visit the Houston Rockets for a high-stakes divisional battle at the Toyota Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2153,7 +1103,7 @@
   <programme start="20261227230000 +0000" stop="20261228013000 +0000" channel="NBA-WashingtonWizards.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Washington Wizards @ Cleveland Cavaliers</sub-title>
-    <desc lang="en">NBA. Washington Wizards (11-19) visit Cleveland Cavaliers (13-17) at Rocket Arena in Cleveland, OH.</desc>
+    <desc lang="en">NBA. Washington Wizards (11-20) visit Cleveland Cavaliers (14-17) at Rocket Arena in Cleveland, OH.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2188,7 +1138,7 @@
   <programme start="20261227230000 +0000" stop="20261228013000 +0000" channel="NBA-ClevelandCavaliers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Washington Wizards @ Cleveland Cavaliers</sub-title>
-    <desc lang="en">NBA. Washington Wizards (11-19) visit Cleveland Cavaliers (13-17) at Rocket Arena in Cleveland, OH.</desc>
+    <desc lang="en">NBA. Washington Wizards (11-20) visit Cleveland Cavaliers (14-17) at Rocket Arena in Cleveland, OH.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2223,7 +1173,7 @@
   <programme start="20261227230000 +0000" stop="20261228013000 +0000" channel="NBA-CharlotteHornets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Charlotte Hornets @ Miami Heat</sub-title>
-    <desc lang="en">NBA. Charlotte Hornets (10-18) visit Miami Heat (20-9) at Kaseya Center in Miami, FL.</desc>
+    <desc lang="en">NBA. Charlotte Hornets (11-18) visit Miami Heat (20-10) at Kaseya Center in Miami, FL.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2258,7 +1208,7 @@
   <programme start="20261227230000 +0000" stop="20261228013000 +0000" channel="NBA-MiamiHeat.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Charlotte Hornets @ Miami Heat</sub-title>
-    <desc lang="en">NBA. Charlotte Hornets (10-18) visit Miami Heat (20-9) at Kaseya Center in Miami, FL.</desc>
+    <desc lang="en">NBA. Charlotte Hornets (11-18) visit Miami Heat (20-10) at Kaseya Center in Miami, FL.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2293,7 +1243,7 @@
   <programme start="20261227230000 +0000" stop="20261228013000 +0000" channel="NBA-BrooklynNets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Brooklyn Nets @ New York Knicks</sub-title>
-    <desc lang="en">NBA. Brooklyn Nets (11-18) visit New York Knicks (15-14) at Madison Square Garden in New York, NY.</desc>
+    <desc lang="en">NBA. Brooklyn Nets (11-19) visit New York Knicks (15-15) at Madison Square Garden in New York, NY.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2328,7 +1278,7 @@
   <programme start="20261227230000 +0000" stop="20261228013000 +0000" channel="NBA-NewYorkKnicks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Brooklyn Nets @ New York Knicks</sub-title>
-    <desc lang="en">NBA. Brooklyn Nets (11-18) visit New York Knicks (15-14) at Madison Square Garden in New York, NY.</desc>
+    <desc lang="en">NBA. Brooklyn Nets (11-19) visit New York Knicks (15-15) at Madison Square Garden in New York, NY.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2363,7 +1313,7 @@
   <programme start="20261227230000 +0000" stop="20261228013000 +0000" channel="NBA-MilwaukeeBucks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ Orlando Magic</sub-title>
-    <desc lang="en">NBA. Milwaukee Bucks (5-26) visit Orlando Magic (15-13) at Kia Center in Orlando, FL.</desc>
+    <desc lang="en">NBA. Milwaukee Bucks (5-27) visit Orlando Magic (15-14) at Kia Center in Orlando, FL.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2398,7 +1348,7 @@
   <programme start="20261227230000 +0000" stop="20261228013000 +0000" channel="NBA-OrlandoMagic.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ Orlando Magic</sub-title>
-    <desc lang="en">NBA. Milwaukee Bucks (5-26) visit Orlando Magic (15-13) at Kia Center in Orlando, FL.</desc>
+    <desc lang="en">NBA. Milwaukee Bucks (5-27) visit Orlando Magic (15-14) at Kia Center in Orlando, FL.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2433,7 +1383,7 @@
   <programme start="20261227230000 +0000" stop="20261228013000 +0000" channel="NBA-UtahJazz.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Utah Jazz @ Sacramento Kings</sub-title>
-    <desc lang="en">NBA. Utah Jazz (7-23) visit Sacramento Kings (4-24) at Golden 1 Center in Sacramento, CA.</desc>
+    <desc lang="en">NBA. Utah Jazz (8-23) visit Sacramento Kings (4-25) at Golden 1 Center in Sacramento, CA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2468,7 +1418,7 @@
   <programme start="20261227230000 +0000" stop="20261228013000 +0000" channel="NBA-SacramentoKings.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Utah Jazz @ Sacramento Kings</sub-title>
-    <desc lang="en">NBA. Utah Jazz (7-23) visit Sacramento Kings (4-24) at Golden 1 Center in Sacramento, CA.</desc>
+    <desc lang="en">NBA. Utah Jazz (8-23) visit Sacramento Kings (4-25) at Golden 1 Center in Sacramento, CA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2503,7 +1453,7 @@
   <programme start="20261228000000 +0000" stop="20261228023000 +0000" channel="NBA-PortlandTrailBlazers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Portland Trail Blazers @ Detroit Pistons</sub-title>
-    <desc lang="en">NBA. Portland Trail Blazers (17-12) visit Detroit Pistons (17-12) at Little Caesars Arena in Detroit, MI.</desc>
+    <desc lang="en">The Portland Trail Blazers head to Little Caesars Arena to square off against the Detroit Pistons in an interconference matchup as both squads look to strengthen their standing.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2538,7 +1488,7 @@
   <programme start="20261228000000 +0000" stop="20261228023000 +0000" channel="NBA-DetroitPistons.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Portland Trail Blazers @ Detroit Pistons</sub-title>
-    <desc lang="en">NBA. Portland Trail Blazers (17-12) visit Detroit Pistons (17-12) at Little Caesars Arena in Detroit, MI.</desc>
+    <desc lang="en">The Portland Trail Blazers head to Little Caesars Arena to square off against the Detroit Pistons in an interconference matchup as both squads look to strengthen their standing.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2573,7 +1523,7 @@
   <programme start="20261228000000 +0000" stop="20261228023000 +0000" channel="NBA-AtlantaHawks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Atlanta Hawks @ San Antonio Spurs</sub-title>
-    <desc lang="en">NBA. Atlanta Hawks (17-11) visit San Antonio Spurs (25-6) at Frost Bank Center in San Antonio, TX.</desc>
+    <desc lang="en">The Atlanta Hawks hit the road for an inter-conference matchup against the San Antonio Spurs at the Frost Bank Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2608,7 +1558,7 @@
   <programme start="20261228000000 +0000" stop="20261228023000 +0000" channel="NBA-SanAntonioSpurs.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Atlanta Hawks @ San Antonio Spurs</sub-title>
-    <desc lang="en">NBA. Atlanta Hawks (17-11) visit San Antonio Spurs (25-6) at Frost Bank Center in San Antonio, TX.</desc>
+    <desc lang="en">The Atlanta Hawks hit the road for an inter-conference matchup against the San Antonio Spurs at the Frost Bank Center.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2643,7 +1593,7 @@
   <programme start="20261228010000 +0000" stop="20261228033000 +0000" channel="NBA-IndianaPacers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Indiana Pacers @ Denver Nuggets</sub-title>
-    <desc lang="en">NBA. Indiana Pacers (12-17) visit Denver Nuggets (15-12) at Ball Arena in Denver, CO.</desc>
+    <desc lang="en">NBA. Indiana Pacers (13-17) visit Denver Nuggets (16-12) at Ball Arena in Denver, CO.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2678,7 +1628,7 @@
   <programme start="20261228010000 +0000" stop="20261228033000 +0000" channel="NBA-DenverNuggets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Indiana Pacers @ Denver Nuggets</sub-title>
-    <desc lang="en">NBA. Indiana Pacers (12-17) visit Denver Nuggets (15-12) at Ball Arena in Denver, CO.</desc>
+    <desc lang="en">NBA. Indiana Pacers (13-17) visit Denver Nuggets (16-12) at Ball Arena in Denver, CO.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2713,7 +1663,7 @@
   <programme start="20261228013000 +0000" stop="20261228040000 +0000" channel="NBA-MinnesotaTimberwolves.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Minnesota Timberwolves @ Golden State Warriors</sub-title>
-    <desc lang="en">NBA. Minnesota Timberwolves (20-10) visit Golden State Warriors (15-14) at Chase Center in San Francisco, CA.</desc>
+    <desc lang="en">The Minnesota Timberwolves travel to the Bay Area to renew hostilities against the Golden State Warriors in a high-stakes regular season matchup.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2748,7 +1698,7 @@
   <programme start="20261228013000 +0000" stop="20261228040000 +0000" channel="NBA-GoldenStateWarriors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Minnesota Timberwolves @ Golden State Warriors</sub-title>
-    <desc lang="en">NBA. Minnesota Timberwolves (20-10) visit Golden State Warriors (15-14) at Chase Center in San Francisco, CA.</desc>
+    <desc lang="en">The Minnesota Timberwolves travel to the Bay Area to renew hostilities against the Golden State Warriors in a high-stakes regular season matchup.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2783,7 +1733,7 @@
   <programme start="20261228020000 +0000" stop="20261228043000 +0000" channel="NBA-Philadelphia76ers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Philadelphia 76ers @ LA Clippers</sub-title>
-    <desc lang="en">NBA. Philadelphia 76ers (19-10) visit LA Clippers (5-23) at Intuit Dome in Inglewood, CA.</desc>
+    <desc lang="en">NBA. Philadelphia 76ers (19-11) visit LA Clippers (6-23) at Intuit Dome in Inglewood, CA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2818,7 +1768,7 @@
   <programme start="20261228020000 +0000" stop="20261228043000 +0000" channel="NBA-LAClippers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Philadelphia 76ers @ LA Clippers</sub-title>
-    <desc lang="en">NBA. Philadelphia 76ers (19-10) visit LA Clippers (5-23) at Intuit Dome in Inglewood, CA.</desc>
+    <desc lang="en">NBA. Philadelphia 76ers (19-11) visit LA Clippers (6-23) at Intuit Dome in Inglewood, CA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2853,7 +1803,7 @@
   <programme start="20261228020000 +0000" stop="20261228043000 +0000" channel="NBA-MemphisGrizzlies.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Memphis Grizzlies @ Los Angeles Lakers</sub-title>
-    <desc lang="en">NBA. Memphis Grizzlies (20-11) visit Los Angeles Lakers (23-6) at crypto.com Arena in Los Angeles, CA.</desc>
+    <desc lang="en">The Memphis Grizzlies travel to face the Los Angeles Lakers in a high-stakes regular season matchup at crypto.com Arena.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2888,7 +1838,7 @@
   <programme start="20261228020000 +0000" stop="20261228043000 +0000" channel="NBA-LosAngelesLakers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Memphis Grizzlies @ Los Angeles Lakers</sub-title>
-    <desc lang="en">NBA. Memphis Grizzlies (20-11) visit Los Angeles Lakers (23-6) at crypto.com Arena in Los Angeles, CA.</desc>
+    <desc lang="en">The Memphis Grizzlies travel to face the Los Angeles Lakers in a high-stakes regular season matchup at crypto.com Arena.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2923,7 +1873,7 @@
   <programme start="20261229003000 +0000" stop="20261229030000 +0000" channel="NBA-NewOrleansPelicans.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New Orleans Pelicans @ Toronto Raptors</sub-title>
-    <desc lang="en">NBA. New Orleans Pelicans (8-23) visit Toronto Raptors (12-17) at Scotiabank Arena in Toronto, ON.</desc>
+    <desc lang="en">NBA. New Orleans Pelicans (8-24) visit Toronto Raptors (12-18) at Scotiabank Arena in Toronto, ON.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2958,7 +1908,7 @@
   <programme start="20261229003000 +0000" stop="20261229030000 +0000" channel="NBA-TorontoRaptors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">New Orleans Pelicans @ Toronto Raptors</sub-title>
-    <desc lang="en">NBA. New Orleans Pelicans (8-23) visit Toronto Raptors (12-17) at Scotiabank Arena in Toronto, ON.</desc>
+    <desc lang="en">NBA. New Orleans Pelicans (8-24) visit Toronto Raptors (12-18) at Scotiabank Arena in Toronto, ON.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -2993,7 +1943,7 @@
   <programme start="20261229010000 +0000" stop="20261229033000 +0000" channel="NBA-ClevelandCavaliers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Cleveland Cavaliers @ Boston Celtics</sub-title>
-    <desc lang="en">NBA. Cleveland Cavaliers (13-17) visit Boston Celtics (21-8) at TD Garden in Boston, MA.</desc>
+    <desc lang="en">NBA. Cleveland Cavaliers (14-17) visit Boston Celtics (22-8) at TD Garden in Boston, MA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3028,7 +1978,7 @@
   <programme start="20261229010000 +0000" stop="20261229033000 +0000" channel="NBA-BostonCeltics.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Cleveland Cavaliers @ Boston Celtics</sub-title>
-    <desc lang="en">NBA. Cleveland Cavaliers (13-17) visit Boston Celtics (21-8) at TD Garden in Boston, MA.</desc>
+    <desc lang="en">NBA. Cleveland Cavaliers (14-17) visit Boston Celtics (22-8) at TD Garden in Boston, MA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3063,7 +2013,7 @@
   <programme start="20261229020000 +0000" stop="20261229043000 +0000" channel="NBA-GoldenStateWarriors.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ Phoenix Suns</sub-title>
-    <desc lang="en">NBA. Golden State Warriors (15-14) visit Phoenix Suns (15-14) at Mortgage Matchup Center in Phoenix, AZ.</desc>
+    <desc lang="en">The Golden State Warriors travel to face the Phoenix Suns as both teams look to break out of a 15-15 tie in the standings.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3098,7 +2048,7 @@
   <programme start="20261229020000 +0000" stop="20261229043000 +0000" channel="NBA-PhoenixSuns.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Golden State Warriors @ Phoenix Suns</sub-title>
-    <desc lang="en">NBA. Golden State Warriors (15-14) visit Phoenix Suns (15-14) at Mortgage Matchup Center in Phoenix, AZ.</desc>
+    <desc lang="en">The Golden State Warriors travel to face the Phoenix Suns as both teams look to break out of a 15-15 tie in the standings.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3133,7 +2083,7 @@
   <programme start="20261229033000 +0000" stop="20261229060000 +0000" channel="NBA-MinnesotaTimberwolves.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Minnesota Timberwolves @ Denver Nuggets</sub-title>
-    <desc lang="en">NBA. Minnesota Timberwolves (20-10) visit Denver Nuggets (15-12) at Ball Arena in Denver, CO.</desc>
+    <desc lang="en">Western Conference powerhouses collide as the Minnesota Timberwolves hit the road to take on the Denver Nuggets in a high-stakes NBA regular season matchup.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3168,7 +2118,7 @@
   <programme start="20261229033000 +0000" stop="20261229060000 +0000" channel="NBA-DenverNuggets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Minnesota Timberwolves @ Denver Nuggets</sub-title>
-    <desc lang="en">NBA. Minnesota Timberwolves (20-10) visit Denver Nuggets (15-12) at Ball Arena in Denver, CO.</desc>
+    <desc lang="en">Western Conference powerhouses collide as the Minnesota Timberwolves hit the road to take on the Denver Nuggets in a high-stakes NBA regular season matchup.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3203,7 +2153,7 @@
   <programme start="20261230000000 +0000" stop="20261230023000 +0000" channel="NBA-ChicagoBulls.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Chicago Bulls @ Atlanta Hawks</sub-title>
-    <desc lang="en">NBA. Chicago Bulls (12-17) visit Atlanta Hawks (17-11) at State Farm Arena in Atlanta, GA.</desc>
+    <desc lang="en">NBA. Chicago Bulls (13-17) visit Atlanta Hawks (18-11) at State Farm Arena in Atlanta, GA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3238,7 +2188,7 @@
   <programme start="20261230000000 +0000" stop="20261230023000 +0000" channel="NBA-AtlantaHawks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Chicago Bulls @ Atlanta Hawks</sub-title>
-    <desc lang="en">NBA. Chicago Bulls (12-17) visit Atlanta Hawks (17-11) at State Farm Arena in Atlanta, GA.</desc>
+    <desc lang="en">NBA. Chicago Bulls (13-17) visit Atlanta Hawks (18-11) at State Farm Arena in Atlanta, GA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3273,7 +2223,7 @@
   <programme start="20261230000000 +0000" stop="20261230023000 +0000" channel="NBA-OrlandoMagic.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Orlando Magic @ Charlotte Hornets</sub-title>
-    <desc lang="en">NBA. Orlando Magic (15-13) visit Charlotte Hornets (10-18) at Spectrum Center in Charlotte, NC.</desc>
+    <desc lang="en">NBA. Orlando Magic (15-14) visit Charlotte Hornets (11-18) at Spectrum Center in Charlotte, NC.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3308,7 +2258,7 @@
   <programme start="20261230000000 +0000" stop="20261230023000 +0000" channel="NBA-CharlotteHornets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Orlando Magic @ Charlotte Hornets</sub-title>
-    <desc lang="en">NBA. Orlando Magic (15-13) visit Charlotte Hornets (10-18) at Spectrum Center in Charlotte, NC.</desc>
+    <desc lang="en">NBA. Orlando Magic (15-14) visit Charlotte Hornets (11-18) at Spectrum Center in Charlotte, NC.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3343,7 +2293,7 @@
   <programme start="20261230000000 +0000" stop="20261230023000 +0000" channel="NBA-LAClippers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">LA Clippers @ Indiana Pacers</sub-title>
-    <desc lang="en">NBA. LA Clippers (5-23) visit Indiana Pacers (12-17) at Gainbridge Fieldhouse in Indianapolis, IN.</desc>
+    <desc lang="en">NBA. LA Clippers (6-23) visit Indiana Pacers (13-17) at Gainbridge Fieldhouse in Indianapolis, IN.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3378,7 +2328,7 @@
   <programme start="20261230000000 +0000" stop="20261230023000 +0000" channel="NBA-IndianaPacers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">LA Clippers @ Indiana Pacers</sub-title>
-    <desc lang="en">NBA. LA Clippers (5-23) visit Indiana Pacers (12-17) at Gainbridge Fieldhouse in Indianapolis, IN.</desc>
+    <desc lang="en">NBA. LA Clippers (6-23) visit Indiana Pacers (13-17) at Gainbridge Fieldhouse in Indianapolis, IN.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3410,150 +2360,10 @@
       <value>2/5</value>
     </star-rating>
   </programme>
-  <programme start="20261230010000 +0000" stop="20261230033000 +0000" channel="NBA-MiamiHeat.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Miami Heat @ Dallas Mavericks</sub-title>
-    <desc lang="en">NBA. Miami Heat (20-9) visit Dallas Mavericks (17-11) at American Airlines Center in Dallas, TX.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Miami Heat</keyword>
-    <keyword lang="en">Dallas Mavericks</keyword>
-    <keyword lang="en">American Airlines Center</keyword>
-    <keyword lang="en">Dallas</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261230010000 +0000" stop="20261230033000 +0000" channel="NBA-DallasMavericks.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">Miami Heat @ Dallas Mavericks</sub-title>
-    <desc lang="en">NBA. Miami Heat (20-9) visit Dallas Mavericks (17-11) at American Airlines Center in Dallas, TX.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Miami Heat</keyword>
-    <keyword lang="en">Dallas Mavericks</keyword>
-    <keyword lang="en">American Airlines Center</keyword>
-    <keyword lang="en">Dallas</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261230010000 +0000" stop="20261230033000 +0000" channel="NBA-SanAntonioSpurs.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">San Antonio Spurs @ Memphis Grizzlies</sub-title>
-    <desc lang="en">NBA. San Antonio Spurs (25-6) visit Memphis Grizzlies (20-11) at FedExForum in Memphis, TN.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">San Antonio Spurs</keyword>
-    <keyword lang="en">Memphis Grizzlies</keyword>
-    <keyword lang="en">FedExForum</keyword>
-    <keyword lang="en">Memphis</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261230010000 +0000" stop="20261230033000 +0000" channel="NBA-MemphisGrizzlies.us">
-    <title lang="en">NBA Basketball</title>
-    <sub-title lang="en">San Antonio Spurs @ Memphis Grizzlies</sub-title>
-    <desc lang="en">NBA. San Antonio Spurs (25-6) visit Memphis Grizzlies (20-11) at FedExForum in Memphis, TN.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Basketball</category>
-    <category lang="en">NBA</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">San Antonio Spurs</keyword>
-    <keyword lang="en">Memphis Grizzlies</keyword>
-    <keyword lang="en">FedExForum</keyword>
-    <keyword lang="en">Memphis</keyword>
-    <language>English</language>
-    <length units="minutes">150</length>
-    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
-    <country>US</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>2/5</value>
-    </star-rating>
-  </programme>
   <programme start="20261230010000 +0000" stop="20261230033000 +0000" channel="NBA-MilwaukeeBucks.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ Oklahoma City Thunder</sub-title>
-    <desc lang="en">NBA. Milwaukee Bucks (5-26) visit Oklahoma City Thunder (15-14) at Paycom Center in Oklahoma City, OK.</desc>
+    <desc lang="en">NBA. Milwaukee Bucks (5-27) visit Oklahoma City Thunder (16-14) at Paycom Center in Oklahoma City, OK.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3588,7 +2398,7 @@
   <programme start="20261230010000 +0000" stop="20261230033000 +0000" channel="NBA-OklahomaCityThunder.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Milwaukee Bucks @ Oklahoma City Thunder</sub-title>
-    <desc lang="en">NBA. Milwaukee Bucks (5-26) visit Oklahoma City Thunder (15-14) at Paycom Center in Oklahoma City, OK.</desc>
+    <desc lang="en">NBA. Milwaukee Bucks (5-27) visit Oklahoma City Thunder (16-14) at Paycom Center in Oklahoma City, OK.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3620,10 +2430,150 @@
       <value>2/5</value>
     </star-rating>
   </programme>
+  <programme start="20261230010000 +0000" stop="20261230033000 +0000" channel="NBA-MiamiHeat.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Miami Heat @ Dallas Mavericks</sub-title>
+    <desc lang="en">The Miami Heat hit the road for a marquee matchup against the Dallas Mavericks at American Airlines Center.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Miami Heat</keyword>
+    <keyword lang="en">Dallas Mavericks</keyword>
+    <keyword lang="en">American Airlines Center</keyword>
+    <keyword lang="en">Dallas</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261230010000 +0000" stop="20261230033000 +0000" channel="NBA-DallasMavericks.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Miami Heat @ Dallas Mavericks</sub-title>
+    <desc lang="en">The Miami Heat hit the road for a marquee matchup against the Dallas Mavericks at American Airlines Center.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Miami Heat</keyword>
+    <keyword lang="en">Dallas Mavericks</keyword>
+    <keyword lang="en">American Airlines Center</keyword>
+    <keyword lang="en">Dallas</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261230010000 +0000" stop="20261230033000 +0000" channel="NBA-SanAntonioSpurs.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">San Antonio Spurs @ Memphis Grizzlies</sub-title>
+    <desc lang="en">The San Antonio Spurs hit the road to take on the Memphis Grizzlies in an exciting matchup featuring two of the league's top young cores.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">San Antonio Spurs</keyword>
+    <keyword lang="en">Memphis Grizzlies</keyword>
+    <keyword lang="en">FedExForum</keyword>
+    <keyword lang="en">Memphis</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261230010000 +0000" stop="20261230033000 +0000" channel="NBA-MemphisGrizzlies.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">San Antonio Spurs @ Memphis Grizzlies</sub-title>
+    <desc lang="en">The San Antonio Spurs hit the road to take on the Memphis Grizzlies in an exciting matchup featuring two of the league's top young cores.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">San Antonio Spurs</keyword>
+    <keyword lang="en">Memphis Grizzlies</keyword>
+    <keyword lang="en">FedExForum</keyword>
+    <keyword lang="en">Memphis</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
   <programme start="20261230030000 +0000" stop="20261230053000 +0000" channel="NBA-BrooklynNets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Brooklyn Nets @ Portland Trail Blazers</sub-title>
-    <desc lang="en">NBA. Brooklyn Nets (11-18) visit Portland Trail Blazers (17-12) at Moda Center in Portland, OR.</desc>
+    <desc lang="en">NBA. Brooklyn Nets (11-19) visit Portland Trail Blazers (17-13) at Moda Center in Portland, OR.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3658,7 +2608,7 @@
   <programme start="20261230030000 +0000" stop="20261230053000 +0000" channel="NBA-PortlandTrailBlazers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Brooklyn Nets @ Portland Trail Blazers</sub-title>
-    <desc lang="en">NBA. Brooklyn Nets (11-18) visit Portland Trail Blazers (17-12) at Moda Center in Portland, OR.</desc>
+    <desc lang="en">NBA. Brooklyn Nets (11-19) visit Portland Trail Blazers (17-13) at Moda Center in Portland, OR.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3693,7 +2643,7 @@
   <programme start="20261230030000 +0000" stop="20261230053000 +0000" channel="NBA-Philadelphia76ers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Philadelphia 76ers @ Sacramento Kings</sub-title>
-    <desc lang="en">NBA. Philadelphia 76ers (19-10) visit Sacramento Kings (4-24) at Golden 1 Center in Sacramento, CA.</desc>
+    <desc lang="en">NBA. Philadelphia 76ers (19-11) visit Sacramento Kings (4-25) at Golden 1 Center in Sacramento, CA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3728,7 +2678,7 @@
   <programme start="20261230030000 +0000" stop="20261230053000 +0000" channel="NBA-SacramentoKings.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Philadelphia 76ers @ Sacramento Kings</sub-title>
-    <desc lang="en">NBA. Philadelphia 76ers (19-10) visit Sacramento Kings (4-24) at Golden 1 Center in Sacramento, CA.</desc>
+    <desc lang="en">NBA. Philadelphia 76ers (19-11) visit Sacramento Kings (4-25) at Golden 1 Center in Sacramento, CA.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3763,7 +2713,7 @@
   <programme start="20261230033000 +0000" stop="20261230060000 +0000" channel="NBA-HoustonRockets.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Houston Rockets @ Los Angeles Lakers</sub-title>
-    <desc lang="en">NBA. Houston Rockets (21-8) visit Los Angeles Lakers (23-6) at crypto.com Arena in Los Angeles, CA.</desc>
+    <desc lang="en">The Los Angeles Lakers return to crypto.com Arena to host the Houston Rockets in a high-stakes Western Conference showdown between two of the league's top contenders.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3798,7 +2748,7 @@
   <programme start="20261230033000 +0000" stop="20261230060000 +0000" channel="NBA-LosAngelesLakers.us">
     <title lang="en">NBA Basketball</title>
     <sub-title lang="en">Houston Rockets @ Los Angeles Lakers</sub-title>
-    <desc lang="en">NBA. Houston Rockets (21-8) visit Los Angeles Lakers (23-6) at crypto.com Arena in Los Angeles, CA.</desc>
+    <desc lang="en">The Los Angeles Lakers return to crypto.com Arena to host the Houston Rockets in a high-stakes Western Conference showdown between two of the league's top contenders.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -3810,6 +2760,426 @@
     <keyword lang="en">Los Angeles Lakers</keyword>
     <keyword lang="en">crypto.com Arena</keyword>
     <keyword lang="en">Los Angeles</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231000000 +0000" stop="20261231023000 +0000" channel="NBA-NewOrleansPelicans.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">New Orleans Pelicans @ Detroit Pistons</sub-title>
+    <desc lang="en">NBA. New Orleans Pelicans (8-24) visit Detroit Pistons (17-13) at Little Caesars Arena in Detroit, MI.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">New Orleans Pelicans</keyword>
+    <keyword lang="en">Detroit Pistons</keyword>
+    <keyword lang="en">Little Caesars Arena</keyword>
+    <keyword lang="en">Detroit</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231000000 +0000" stop="20261231023000 +0000" channel="NBA-DetroitPistons.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">New Orleans Pelicans @ Detroit Pistons</sub-title>
+    <desc lang="en">NBA. New Orleans Pelicans (8-24) visit Detroit Pistons (17-13) at Little Caesars Arena in Detroit, MI.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">New Orleans Pelicans</keyword>
+    <keyword lang="en">Detroit Pistons</keyword>
+    <keyword lang="en">Little Caesars Arena</keyword>
+    <keyword lang="en">Detroit</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231003000 +0000" stop="20261231030000 +0000" channel="NBA-WashingtonWizards.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Washington Wizards @ Toronto Raptors</sub-title>
+    <desc lang="en">NBA. Washington Wizards (11-20) visit Toronto Raptors (12-18) at Scotiabank Arena in Toronto, ON.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Washington Wizards</keyword>
+    <keyword lang="en">Toronto Raptors</keyword>
+    <keyword lang="en">Scotiabank Arena</keyword>
+    <keyword lang="en">Toronto</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>CA</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231003000 +0000" stop="20261231030000 +0000" channel="NBA-TorontoRaptors.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Washington Wizards @ Toronto Raptors</sub-title>
+    <desc lang="en">NBA. Washington Wizards (11-20) visit Toronto Raptors (12-18) at Scotiabank Arena in Toronto, ON.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Washington Wizards</keyword>
+    <keyword lang="en">Toronto Raptors</keyword>
+    <keyword lang="en">Scotiabank Arena</keyword>
+    <keyword lang="en">Toronto</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>CA</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231010000 +0000" stop="20261231033000 +0000" channel="NBA-BostonCeltics.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Boston Celtics @ Chicago Bulls</sub-title>
+    <desc lang="en">NBA. Boston Celtics (22-8) visit Chicago Bulls (13-17) at United Center in Chicago, IL.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Boston Celtics</keyword>
+    <keyword lang="en">Chicago Bulls</keyword>
+    <keyword lang="en">United Center</keyword>
+    <keyword lang="en">Chicago</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231010000 +0000" stop="20261231033000 +0000" channel="NBA-ChicagoBulls.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Boston Celtics @ Chicago Bulls</sub-title>
+    <desc lang="en">NBA. Boston Celtics (22-8) visit Chicago Bulls (13-17) at United Center in Chicago, IL.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Boston Celtics</keyword>
+    <keyword lang="en">Chicago Bulls</keyword>
+    <keyword lang="en">United Center</keyword>
+    <keyword lang="en">Chicago</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231043000 +0000" channel="NBA-NewYorkKnicks.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">New York Knicks @ Utah Jazz</sub-title>
+    <desc lang="en">NBA. New York Knicks (15-15) visit Utah Jazz (8-23) at Delta Center in Salt Lake City, UT.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">New York Knicks</keyword>
+    <keyword lang="en">Utah Jazz</keyword>
+    <keyword lang="en">Delta Center</keyword>
+    <keyword lang="en">Salt Lake City</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231043000 +0000" channel="NBA-UtahJazz.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">New York Knicks @ Utah Jazz</sub-title>
+    <desc lang="en">NBA. New York Knicks (15-15) visit Utah Jazz (8-23) at Delta Center in Salt Lake City, UT.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">New York Knicks</keyword>
+    <keyword lang="en">Utah Jazz</keyword>
+    <keyword lang="en">Delta Center</keyword>
+    <keyword lang="en">Salt Lake City</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231043000 +0000" channel="NBA-Philadelphia76ers.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Philadelphia 76ers @ Phoenix Suns</sub-title>
+    <desc lang="en">The Philadelphia 76ers hit the road to take on the Phoenix Suns in an interconference matchup during the NBA regular season.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Philadelphia 76ers</keyword>
+    <keyword lang="en">Phoenix Suns</keyword>
+    <keyword lang="en">Mortgage Matchup Center</keyword>
+    <keyword lang="en">Phoenix</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231043000 +0000" channel="NBA-PhoenixSuns.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Philadelphia 76ers @ Phoenix Suns</sub-title>
+    <desc lang="en">The Philadelphia 76ers hit the road to take on the Phoenix Suns in an interconference matchup during the NBA regular season.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Philadelphia 76ers</keyword>
+    <keyword lang="en">Phoenix Suns</keyword>
+    <keyword lang="en">Mortgage Matchup Center</keyword>
+    <keyword lang="en">Phoenix</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231030000 +0000" stop="20261231053000 +0000" channel="NBA-HoustonRockets.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Houston Rockets @ Golden State Warriors</sub-title>
+    <desc lang="en">The Houston Rockets and Golden State Warriors clash in a marquee rivalry matchup at the Chase Center in San Francisco.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Houston Rockets</keyword>
+    <keyword lang="en">Golden State Warriors</keyword>
+    <keyword lang="en">Chase Center</keyword>
+    <keyword lang="en">San Francisco</keyword>
+    <language>English</language>
+    <length units="minutes">150</length>
+    <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />
+    <country>US</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>2/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261231030000 +0000" stop="20261231053000 +0000" channel="NBA-GoldenStateWarriors.us">
+    <title lang="en">NBA Basketball</title>
+    <sub-title lang="en">Houston Rockets @ Golden State Warriors</sub-title>
+    <desc lang="en">The Houston Rockets and Golden State Warriors clash in a marquee rivalry matchup at the Chase Center in San Francisco.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Basketball</category>
+    <category lang="en">NBA</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Houston Rockets</keyword>
+    <keyword lang="en">Golden State Warriors</keyword>
+    <keyword lang="en">Chase Center</keyword>
+    <keyword lang="en">San Francisco</keyword>
     <language>English</language>
     <length units="minutes">150</length>
     <icon src="https://a.espncdn.com/i/teamlogos/leagues/500-dark/nba.png" />

@@ -168,46 +168,46 @@
     "desc": "Ipswich Town hosts Brentford at Portman Road as the home side looks to climb the English Premier League standings under search of a new managerial direction."
   },
   "401878733": {
-    "fingerprint": "CC81582D46DD1266",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-23T12:54:08.1557194+00:00",
-    "desc": "Hull City returns to home turf at The MKM Stadium to host Liverpool in an important English Premier League clash."
+    "fingerprint": "841812BE15828E4C",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-24T12:58:43.3484811+00:00",
+    "desc": "Fourth-place Liverpool visits The MKM Stadium aiming to secure crucial away points and become the first visiting team to defeat Hull City at home this season. Alexander Isak and Florian Wirtz lead the attack against seven-goal forward Oliver McBurnie."
   },
   "401878732": {
-    "fingerprint": "C82A6797FCA464B0",
+    "fingerprint": "EEF345BC5CD552D6",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-23T12:54:23.7703336+00:00",
-    "desc": "Second-place Manchester City visits St. James' Park amid off-field scrutiny and festive workload questions for 15-goal star Erling Haaland. Harvey Barnes and Newcastle United look to capitalize on home turf in a high-stakes Premier League clash."
+    "generatedUtc": "2026-12-24T12:59:22.7070893+00:00",
+    "desc": "Second-place Manchester City and 15-goal star Erling Haaland visit St. James' Park amid off-pitch scrutiny to battle Newcastle United. Riding momentum from a 4-1 win over Brentford, Harvey Barnes and the hosts aim to close the six-point Premier League gap."
   },
   "401878731": {
-    "fingerprint": "76F754CFD71551AF",
+    "fingerprint": "8D76D5DD7873D397",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-23T12:54:03.6822741+00:00",
-    "desc": "Tottenham Hotspur hosts AFC Bournemouth at Tottenham Hotspur Stadium in an English Premier League clash as both sides look to solidify their mid-season form."
+    "generatedUtc": "2026-12-24T12:58:10.2016650+00:00",
+    "desc": "Tottenham Hotspur hosts AFC Bournemouth in a crucial Premier League clash at Tottenham Hotspur Stadium as both sides look to climb the table."
   },
   "401878736": {
-    "fingerprint": "CAE237CE0714B55D",
+    "fingerprint": "E0CAE6BCF9C708A2",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-23T12:54:09.6744749+00:00",
-    "desc": "Coventry City hosts Chelsea in a competitive English Premier League fixture at Coventry Building Society Arena. Chelsea looks to rebound on the road following a recent league defeat."
+    "generatedUtc": "2026-12-24T12:58:10.9005092+00:00",
+    "desc": "Coventry City welcomes Chelsea to Coventry Building Society Arena for an English Premier League clash as both sides look to climb the table."
   },
   "401879195": {
-    "fingerprint": "D976570BC3527893",
+    "fingerprint": "17654F8E95DBB984",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-23T12:54:11.6579770+00:00",
-    "desc": "Manchester United hosts Nottingham Forest at Old Trafford in a crucial Premier League battle as the home side looks to climb away from the bottom of the table amid fan protests."
+    "generatedUtc": "2026-12-24T12:58:13.5881549+00:00",
+    "desc": "Manchester United hosts Nottingham Forest at Old Trafford in an English Premier League clash as the home side looks to climb away from the bottom of the table."
   },
   "401878735": {
-    "fingerprint": "7A799A0546469AF0",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-23T12:55:07.6882789+00:00",
-    "desc": "Premier League leaders Arsenal visit Selhurst Park aiming for crucial road points behind Kai Havertz and Declan Rice amid form scrutiny. Sitting 18th, Crystal Palace turn to Jean-Philippe Mateta to build on a 2-1 win over Manchester United and spark an upset."
+    "fingerprint": "DF8D22361ADE58AD",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-24T12:58:23.0160161+00:00",
+    "desc": "Crystal Palace hosts Arsenal in an intense London derby at Selhurst Park. Crystal Palace looks to overcome the absence of the injured Jean-Philippe Mateta against a formidable Arsenal side."
   },
   "401879186": {
     "fingerprint": "434EE69D2658748F",
