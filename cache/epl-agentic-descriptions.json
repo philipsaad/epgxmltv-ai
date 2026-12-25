@@ -140,11 +140,11 @@
     "desc": "Chelsea hosts Aston Villa at Stamford Bridge with just one point separating the clubs in the Premier League standings. Forward João Pedro eyes a return from a two-month layoff for Chelsea, while Aston Villa arrives fresh off a Nicolas Jackson hat trick."
   },
   "401878737": {
-    "fingerprint": "640957F500141CF3",
+    "fingerprint": "AE26E11502F6BCC3",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-23T12:53:55.0389900+00:00",
-    "desc": "Aston Villa hosts Leeds United at Villa Park as the home side looks to extend an impressive unbeaten run in the English Premier League."
+    "generatedUtc": "2026-12-25T12:51:26.7570000+00:00",
+    "desc": "Aston Villa host Leeds United at Villa Park in a crucial English Premier League mid-table showdown with both clubs eager to climb the standings."
   },
   "401879197": {
     "fingerprint": "A09ABF07385C6492",
@@ -154,60 +154,60 @@
     "desc": "Everton hosts Sunderland in a crucial Premier League mid-tier clash at Hill Dickinson Stadium as both sides look to climb the table."
   },
   "401878734": {
-    "fingerprint": "390FD4F7A779FE9E",
+    "fingerprint": "E33819A2712E8DF6",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-23T12:53:58.4674861+00:00",
-    "desc": "Fulham prepares to defend Craven Cottage as Brighton & Hove Albion arrives for a crucial English Premier League clash looking to maintain their impressive momentum."
+    "generatedUtc": "2026-12-25T12:51:29.5875237+00:00",
+    "desc": "Fulham take on Brighton & Hove Albion in a tight mid-table Premier League showdown at Craven Cottage."
   },
   "401879196": {
-    "fingerprint": "C236BECC333B85F7",
+    "fingerprint": "DC6FA945C71D3C0F",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-23T12:54:01.7146442+00:00",
-    "desc": "Ipswich Town hosts Brentford at Portman Road as the home side looks to climb the English Premier League standings under search of a new managerial direction."
+    "generatedUtc": "2026-12-25T12:51:32.0637579+00:00",
+    "desc": "Ipswich Town and Brentford battle at Portman Road in a crucial English Premier League showdown as both sides chase vital league points."
   },
   "401878733": {
-    "fingerprint": "841812BE15828E4C",
+    "fingerprint": "92DCC60B06C97F36",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-24T12:58:43.3484811+00:00",
-    "desc": "Fourth-place Liverpool visits The MKM Stadium aiming to secure crucial away points and become the first visiting team to defeat Hull City at home this season. Alexander Isak and Florian Wirtz lead the attack against seven-goal forward Oliver McBurnie."
+    "generatedUtc": "2026-12-25T12:52:42.9972208+00:00",
+    "desc": "Fourth-place Liverpool visit The MKM Stadium aiming to hand Hull City their first Premier League home defeat of the season. Seven-goal forwards Alexander Isak and Oliver McBurnie headline a pivotal clash with just five points separating the two sides."
   },
   "401878732": {
-    "fingerprint": "EEF345BC5CD552D6",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-24T12:59:22.7070893+00:00",
-    "desc": "Second-place Manchester City and 15-goal star Erling Haaland visit St. James' Park amid off-pitch scrutiny to battle Newcastle United. Riding momentum from a 4-1 win over Brentford, Harvey Barnes and the hosts aim to close the six-point Premier League gap."
+    "fingerprint": "F6B9C686F27893A1",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-25T12:51:34.3963211+00:00",
+    "desc": "Manchester City face a hostile test away at St. James' Park as they look to rediscover their early-season consistency against Newcastle United in the English Premier League."
   },
   "401878731": {
-    "fingerprint": "8D76D5DD7873D397",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-24T12:58:10.2016650+00:00",
-    "desc": "Tottenham Hotspur hosts AFC Bournemouth in a crucial Premier League clash at Tottenham Hotspur Stadium as both sides look to climb the table."
+    "fingerprint": "09A8757660C3291F",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-25T12:52:14.1453861+00:00",
+    "desc": "Following Richarlison's departure, Tottenham Hotspur look to draw level on 23 points when they host AFC Bournemouth in a pivotal Premier League clash. James Maddison leads Roberto De Zerbi's attack against Evanilson, who has six goals and five assists."
   },
   "401878736": {
-    "fingerprint": "E0CAE6BCF9C708A2",
+    "fingerprint": "00579560EC950164",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-24T12:58:10.9005092+00:00",
-    "desc": "Coventry City welcomes Chelsea to Coventry Building Society Arena for an English Premier League clash as both sides look to climb the table."
+    "generatedUtc": "2026-12-25T12:51:41.3730247+00:00",
+    "desc": "Chelsea visit the Coventry Building Society Arena to face Coventry City in a compelling English Premier League clash as both sides look to climb the table."
   },
   "401879195": {
-    "fingerprint": "17654F8E95DBB984",
+    "fingerprint": "DC7B1B51843EBEAA",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-24T12:58:13.5881549+00:00",
-    "desc": "Manchester United hosts Nottingham Forest at Old Trafford in an English Premier League clash as the home side looks to climb away from the bottom of the table."
+    "generatedUtc": "2026-12-25T12:51:42.0270960+00:00",
+    "desc": "Bottom-placed Manchester United host Nottingham Forest at Old Trafford under the lights in a crucial English Premier League clash."
   },
   "401878735": {
-    "fingerprint": "DF8D22361ADE58AD",
+    "fingerprint": "A3ACE93D4CA769E5",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-24T12:58:23.0160161+00:00",
-    "desc": "Crystal Palace hosts Arsenal in an intense London derby at Selhurst Park. Crystal Palace looks to overcome the absence of the injured Jean-Philippe Mateta against a formidable Arsenal side."
+    "generatedUtc": "2026-12-25T12:51:44.6394514+00:00",
+    "desc": "Crystal Palace welcome Arsenal to Selhurst Park for a high-stakes London derby as the hosts look to improve upon their 3-3-10 record against the formidable 11-4-1 visitors."
   },
   "401879186": {
     "fingerprint": "434EE69D2658748F",
@@ -217,10 +217,38 @@
     "desc": "Tottenham Hotspur hosts Brighton & Hove Albion at Tottenham Hotspur Stadium for a high-stakes English Premier League clash."
   },
   "401879192": {
-    "fingerprint": "5D70F7EBBD6A8F87",
+    "fingerprint": "7512AE45BC287C95",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-23T12:54:16.4361972+00:00",
-    "desc": "Everton squares off against Manchester City in English Premier League action at Hill Dickinson Stadium."
+    "generatedUtc": "2026-12-25T12:51:53.5398196+00:00",
+    "desc": "Everton test themselves against Manchester City in English Premier League action at Hill Dickinson Stadium."
+  },
+  "401879191": {
+    "fingerprint": "F4734892984A513B",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-25T12:51:57.6949301+00:00",
+    "desc": "Fulham locks horns with Arsenal in a high-stakes London clash at Craven Cottage as the home side looks to overcome a tough run of form against their fierce rivals."
+  },
+  "401879188": {
+    "fingerprint": "0E53413EB11FBCB8",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-25T12:52:00.9724078+00:00",
+    "desc": "Manchester United host Sunderland at Old Trafford as the hosts look to climb off the bottom of the Premier League table."
+  },
+  "401879194": {
+    "fingerprint": "B9748EF04D985A1A",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-25T12:52:04.2988421+00:00",
+    "desc": "Aston Villa welcome Liverpool to Villa Park for a high-stakes English Premier League showdown as both sides battle for crucial points."
+  },
+  "401879189": {
+    "fingerprint": "BF9DD31EF4000BF1",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-25T12:52:05.0732221+00:00",
+    "desc": "Ipswich Town face a tough uphill battle in the English Premier League as they host Chelsea at Portman Road."
   }
 }
