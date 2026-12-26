@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261225125243 +0000" generator-info-name="epgxmltv-ai-epl/1.0">
+<tv date="20261226120846 +0000" generator-info-name="epgxmltv-ai-epl/1.0">
   <channel id="EPL-Bournemouth.gb">
     <display-name>AFC Bournemouth</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/349.png" />
@@ -371,7 +371,7 @@
   <programme start="20261226150000 +0000" stop="20261226171000 +0000" channel="EPL-Bournemouth.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">AFC Bournemouth vs Tottenham Hotspur</sub-title>
-    <desc lang="en">Following Richarlison's departure, Tottenham Hotspur look to draw level on 23 points when they host AFC Bournemouth in a pivotal Premier League clash. James Maddison leads Roberto De Zerbi's attack against Evanilson, who has six goals and five assists.</desc>
+    <desc lang="en">Tottenham Hotspur hosts AFC Bournemouth with just three points separating the Premier League sides in the standings. Manager Roberto De Zerbi looks to restore Dominic Solanke's form after one goal in nine matches, while Evanilson powers the visitors' attack.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -407,7 +407,7 @@
   <programme start="20261226150000 +0000" stop="20261226171000 +0000" channel="EPL-TottenhamHotspur.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">AFC Bournemouth vs Tottenham Hotspur</sub-title>
-    <desc lang="en">Following Richarlison's departure, Tottenham Hotspur look to draw level on 23 points when they host AFC Bournemouth in a pivotal Premier League clash. James Maddison leads Roberto De Zerbi's attack against Evanilson, who has six goals and five assists.</desc>
+    <desc lang="en">Tottenham Hotspur hosts AFC Bournemouth with just three points separating the Premier League sides in the standings. Manager Roberto De Zerbi looks to restore Dominic Solanke's form after one goal in nine matches, while Evanilson powers the visitors' attack.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -443,7 +443,7 @@
   <programme start="20261226173000 +0000" stop="20261226194000 +0000" channel="EPL-Liverpool.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Liverpool vs Hull City</sub-title>
-    <desc lang="en">Fourth-place Liverpool visit The MKM Stadium aiming to hand Hull City their first Premier League home defeat of the season. Seven-goal forwards Alexander Isak and Oliver McBurnie headline a pivotal clash with just five points separating the two sides.</desc>
+    <desc lang="en">Fourth-place Liverpool head to the MKM Stadium looking to hand Hull City their first Premier League home defeat of the season. Seven-goal forwards Alexander Isak and Oliver McBurnie headline a high-stakes clash with just five points separating the sides.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -479,7 +479,7 @@
   <programme start="20261226173000 +0000" stop="20261226194000 +0000" channel="EPL-HullCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Liverpool vs Hull City</sub-title>
-    <desc lang="en">Fourth-place Liverpool visit The MKM Stadium aiming to hand Hull City their first Premier League home defeat of the season. Seven-goal forwards Alexander Isak and Oliver McBurnie headline a pivotal clash with just five points separating the two sides.</desc>
+    <desc lang="en">Fourth-place Liverpool head to the MKM Stadium looking to hand Hull City their first Premier League home defeat of the season. Seven-goal forwards Alexander Isak and Oliver McBurnie headline a high-stakes clash with just five points separating the sides.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -803,7 +803,7 @@
   <programme start="20261229193000 +0000" stop="20261229214000 +0000" channel="EPL-LeedsUnited.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Leeds United vs Hull City</sub-title>
-    <desc lang="en">Premier League. Leeds United (7-6-3) visit Hull City (6-6-4) at The MKM Stadium in Hull.</desc>
+    <desc lang="en">Leeds United travels to face Hull City in an important English Premier League clash as they test their form away from home against Hull City at the MKM Stadium.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -839,7 +839,7 @@
   <programme start="20261229193000 +0000" stop="20261229214000 +0000" channel="EPL-HullCity.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Leeds United vs Hull City</sub-title>
-    <desc lang="en">Premier League. Leeds United (7-6-3) visit Hull City (6-6-4) at The MKM Stadium in Hull.</desc>
+    <desc lang="en">Leeds United travels to face Hull City in an important English Premier League clash as they test their form away from home against Hull City at the MKM Stadium.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -875,7 +875,7 @@
   <programme start="20261229193000 +0000" stop="20261229214000 +0000" channel="EPL-Brighton.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Brighton &amp; Hove Albion vs Tottenham Hotspur</sub-title>
-    <desc lang="en">Premier League. Brighton &amp; Hove Albion (9-3-4) visit Tottenham Hotspur (5-5-6) at Tottenham Hotspur Stadium in London.</desc>
+    <desc lang="en">Tottenham Hotspur hosts Brighton &amp; Hove Albion at Tottenham Hotspur Stadium as both English Premier League sides look to secure a crucial victory.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -911,7 +911,7 @@
   <programme start="20261229193000 +0000" stop="20261229214000 +0000" channel="EPL-TottenhamHotspur.gb">
     <title lang="en">Premier League Soccer</title>
     <sub-title lang="en">Brighton &amp; Hove Albion vs Tottenham Hotspur</sub-title>
-    <desc lang="en">Premier League. Brighton &amp; Hove Albion (9-3-4) visit Tottenham Hotspur (5-5-6) at Tottenham Hotspur Stadium in London.</desc>
+    <desc lang="en">Tottenham Hotspur hosts Brighton &amp; Hove Albion at Tottenham Hotspur Stadium as both English Premier League sides look to secure a crucial victory.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1014,222 +1014,6 @@
     <live></live>
     <star-rating>
       <value>4/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-Brentford.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Brentford vs Coventry City</sub-title>
-    <desc lang="en">Premier League. Brentford (6-7-3) visit Coventry City (5-1-10) at Coventry Building Society Arena in Coventry.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Brentford</keyword>
-    <keyword lang="en">Coventry City</keyword>
-    <keyword lang="en">Coventry Building Society Arena</keyword>
-    <keyword lang="en">Coventry</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-CoventryCity.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Brentford vs Coventry City</sub-title>
-    <desc lang="en">Premier League. Brentford (6-7-3) visit Coventry City (5-1-10) at Coventry Building Society Arena in Coventry.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Brentford</keyword>
-    <keyword lang="en">Coventry City</keyword>
-    <keyword lang="en">Coventry Building Society Arena</keyword>
-    <keyword lang="en">Coventry</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-Bournemouth.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">AFC Bournemouth vs Crystal Palace</sub-title>
-    <desc lang="en">Premier League. AFC Bournemouth (6-5-5) visit Crystal Palace (3-3-10) at Selhurst Park in London.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">AFC Bournemouth</keyword>
-    <keyword lang="en">Crystal Palace</keyword>
-    <keyword lang="en">Selhurst Park</keyword>
-    <keyword lang="en">London</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-CrystalPalace.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">AFC Bournemouth vs Crystal Palace</sub-title>
-    <desc lang="en">Premier League. AFC Bournemouth (6-5-5) visit Crystal Palace (3-3-10) at Selhurst Park in London.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">AFC Bournemouth</keyword>
-    <keyword lang="en">Crystal Palace</keyword>
-    <keyword lang="en">Selhurst Park</keyword>
-    <keyword lang="en">London</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-NottinghamForest.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Nottingham Forest vs Newcastle United</sub-title>
-    <desc lang="en">Premier League. Nottingham Forest (4-6-6) visit Newcastle United (7-4-5) at St. James' Park in Newcastle-upon-Tyne.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Nottingham Forest</keyword>
-    <keyword lang="en">Newcastle United</keyword>
-    <keyword lang="en">St. James' Park</keyword>
-    <keyword lang="en">Newcastle-upon-Tyne</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
-    </star-rating>
-  </programme>
-  <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-NewcastleUnited.gb">
-    <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Nottingham Forest vs Newcastle United</sub-title>
-    <desc lang="en">Premier League. Nottingham Forest (4-6-6) visit Newcastle United (7-4-5) at St. James' Park in Newcastle-upon-Tyne.</desc>
-    <category lang="en">Live</category>
-    <category lang="en">New</category>
-    <category lang="en">Sports</category>
-    <category lang="en">Sports event</category>
-    <category lang="en">Soccer</category>
-    <category lang="en">Football</category>
-    <category lang="en">Premier League</category>
-    <category lang="en">HD</category>
-    <keyword lang="en">Nottingham Forest</keyword>
-    <keyword lang="en">Newcastle United</keyword>
-    <keyword lang="en">St. James' Park</keyword>
-    <keyword lang="en">Newcastle-upon-Tyne</keyword>
-    <language>English</language>
-    <length units="minutes">130</length>
-    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
-    <country>GB</country>
-    <video>
-      <present>yes</present>
-      <colour>yes</colour>
-      <aspect>16:9</aspect>
-      <quality>HDTV</quality>
-    </video>
-    <audio>
-      <present>yes</present>
-      <stereo>stereo</stereo>
-    </audio>
-    <new></new>
-    <live></live>
-    <star-rating>
-      <value>3/5</value>
     </star-rating>
   </programme>
   <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-Arsenal.gb">
@@ -1376,10 +1160,10 @@
       <value>4/5</value>
     </star-rating>
   </programme>
-  <programme start="20261230201500 +0000" stop="20261230222500 +0000" channel="EPL-Liverpool.gb">
+  <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-Brentford.gb">
     <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Liverpool vs Aston Villa</sub-title>
-    <desc lang="en">Aston Villa welcome Liverpool to Villa Park for a high-stakes English Premier League showdown as both sides battle for crucial points.</desc>
+    <sub-title lang="en">Brentford vs Coventry City</sub-title>
+    <desc lang="en">Brentford travels to face Coventry City at Coventry Building Society Arena in an English Premier League clash as both sides look to climb the table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1388,10 +1172,10 @@
     <category lang="en">Football</category>
     <category lang="en">Premier League</category>
     <category lang="en">HD</category>
-    <keyword lang="en">Liverpool</keyword>
-    <keyword lang="en">Aston Villa</keyword>
-    <keyword lang="en">Villa Park</keyword>
-    <keyword lang="en">Birmingham</keyword>
+    <keyword lang="en">Brentford</keyword>
+    <keyword lang="en">Coventry City</keyword>
+    <keyword lang="en">Coventry Building Society Arena</keyword>
+    <keyword lang="en">Coventry</keyword>
     <language>English</language>
     <length units="minutes">130</length>
     <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
@@ -1409,13 +1193,13 @@
     <new></new>
     <live></live>
     <star-rating>
-      <value>4/5</value>
+      <value>3/5</value>
     </star-rating>
   </programme>
-  <programme start="20261230201500 +0000" stop="20261230222500 +0000" channel="EPL-AstonVilla.gb">
+  <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-CoventryCity.gb">
     <title lang="en">Premier League Soccer</title>
-    <sub-title lang="en">Liverpool vs Aston Villa</sub-title>
-    <desc lang="en">Aston Villa welcome Liverpool to Villa Park for a high-stakes English Premier League showdown as both sides battle for crucial points.</desc>
+    <sub-title lang="en">Brentford vs Coventry City</sub-title>
+    <desc lang="en">Brentford travels to face Coventry City at Coventry Building Society Arena in an English Premier League clash as both sides look to climb the table.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -1424,10 +1208,10 @@
     <category lang="en">Football</category>
     <category lang="en">Premier League</category>
     <category lang="en">HD</category>
-    <keyword lang="en">Liverpool</keyword>
-    <keyword lang="en">Aston Villa</keyword>
-    <keyword lang="en">Villa Park</keyword>
-    <keyword lang="en">Birmingham</keyword>
+    <keyword lang="en">Brentford</keyword>
+    <keyword lang="en">Coventry City</keyword>
+    <keyword lang="en">Coventry Building Society Arena</keyword>
+    <keyword lang="en">Coventry</keyword>
     <language>English</language>
     <length units="minutes">130</length>
     <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
@@ -1445,7 +1229,151 @@
     <new></new>
     <live></live>
     <star-rating>
-      <value>4/5</value>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-Bournemouth.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">AFC Bournemouth vs Crystal Palace</sub-title>
+    <desc lang="en">Crystal Palace hosts AFC Bournemouth at Selhurst Park as the home side looks to climb the table following the news that Jean-Philippe Mateta is sidelined with an injury.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">AFC Bournemouth</keyword>
+    <keyword lang="en">Crystal Palace</keyword>
+    <keyword lang="en">Selhurst Park</keyword>
+    <keyword lang="en">London</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-CrystalPalace.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">AFC Bournemouth vs Crystal Palace</sub-title>
+    <desc lang="en">Crystal Palace hosts AFC Bournemouth at Selhurst Park as the home side looks to climb the table following the news that Jean-Philippe Mateta is sidelined with an injury.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">AFC Bournemouth</keyword>
+    <keyword lang="en">Crystal Palace</keyword>
+    <keyword lang="en">Selhurst Park</keyword>
+    <keyword lang="en">London</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-NottinghamForest.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Nottingham Forest vs Newcastle United</sub-title>
+    <desc lang="en">Newcastle United hosts Nottingham Forest at St. James' Park for a crucial English Premier League showdown as both sides look to climb the table.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Nottingham Forest</keyword>
+    <keyword lang="en">Newcastle United</keyword>
+    <keyword lang="en">St. James' Park</keyword>
+    <keyword lang="en">Newcastle-upon-Tyne</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230214000 +0000" channel="EPL-NewcastleUnited.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Nottingham Forest vs Newcastle United</sub-title>
+    <desc lang="en">Newcastle United hosts Nottingham Forest at St. James' Park for a crucial English Premier League showdown as both sides look to climb the table.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Nottingham Forest</keyword>
+    <keyword lang="en">Newcastle United</keyword>
+    <keyword lang="en">St. James' Park</keyword>
+    <keyword lang="en">Newcastle-upon-Tyne</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
     </star-rating>
   </programme>
   <programme start="20261230201500 +0000" stop="20261230222500 +0000" channel="EPL-Chelsea.gb">
@@ -1518,6 +1446,150 @@
     <live></live>
     <star-rating>
       <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261230201500 +0000" stop="20261230222500 +0000" channel="EPL-Liverpool.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Liverpool vs Aston Villa</sub-title>
+    <desc lang="en">Aston Villa hosts Liverpool in a marquee English Premier League showdown at Villa Park as both sides battle for crucial points.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Liverpool</keyword>
+    <keyword lang="en">Aston Villa</keyword>
+    <keyword lang="en">Villa Park</keyword>
+    <keyword lang="en">Birmingham</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20261230201500 +0000" stop="20261230222500 +0000" channel="EPL-AstonVilla.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Liverpool vs Aston Villa</sub-title>
+    <desc lang="en">Aston Villa hosts Liverpool in a marquee English Premier League showdown at Villa Park as both sides battle for crucial points.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Liverpool</keyword>
+    <keyword lang="en">Aston Villa</keyword>
+    <keyword lang="en">Villa Park</keyword>
+    <keyword lang="en">Birmingham</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101221000 +0000" channel="EPL-Everton.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Everton vs Leeds United</sub-title>
+    <desc lang="en">Everton travels to Elland Road to face Leeds United in an English Premier League clash as both sides look to climb the table.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Everton</keyword>
+    <keyword lang="en">Leeds United</keyword>
+    <keyword lang="en">Elland Road</keyword>
+    <keyword lang="en">Leeds</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101221000 +0000" channel="EPL-LeedsUnited.gb">
+    <title lang="en">Premier League Soccer</title>
+    <sub-title lang="en">Everton vs Leeds United</sub-title>
+    <desc lang="en">Everton travels to Elland Road to face Leeds United in an English Premier League clash as both sides look to climb the table.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Premier League</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Everton</keyword>
+    <keyword lang="en">Leeds United</keyword>
+    <keyword lang="en">Elland Road</keyword>
+    <keyword lang="en">Leeds</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png" />
+    <country>GB</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
     </star-rating>
   </programme>
 </tv>
