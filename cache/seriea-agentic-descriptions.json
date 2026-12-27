@@ -1,18 +1,4 @@
 {
-  "401874766": {
-    "fingerprint": "9382B2BF337DA4DA",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-12T21:21:25.3928252+00:00",
-    "desc": "Third-place Internazionale reshuffle their defense after dropping Yann Bisseck amid off-field news as Torino visit the San Siro. Nine-goal striker Marcus Thuram leads the hosts' attack against Ché Adams and a visiting side eyeing a major Serie A upset."
-  },
-  "401875028": {
-    "fingerprint": "DBA6CB498712CB0D",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-12T21:21:58.4037647+00:00",
-    "desc": "Fourth-place AC Milan bring momentum from a 3-0 Europa League win into a heavyweight Serie A showdown at Napoli. Adrien Rabiot and Gonçalo Ramos lead the visitors against Kevin De Bruyne, who tops Napoli in goals amid PSV Eindhoven transfer headlines."
-  },
   "401875016": {
     "fingerprint": "DD550635E70A07FB",
     "model": "gemini-3.5-flash-lite",
@@ -89,5 +75,40 @@
     "tier": "Quick",
     "generatedUtc": "2026-12-26T12:09:01.0984732+00:00",
     "desc": "Cagliari and Genoa meet in a critical mid-table Italian Serie A clash at Unipol Domus as both sides look to break their identical records."
+  },
+  "401875042": {
+    "fingerprint": "14C4C5E58E6485C7",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-27T12:26:13.4705026+00:00",
+    "desc": "Torino hosts Venezia at Stadio Olimpico Grande Torino for a crucial mid-table Italian Serie A clash. Torino looks to strengthen its standing as Venezia fights for a vital away victory."
+  },
+  "401874986": {
+    "fingerprint": "1988B29B81685EBA",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-27T12:26:15.9487190+00:00",
+    "desc": "AC Milan makes the short trip to face Monza in an important Italian Serie A test at U-Power Stadium."
+  },
+  "401874793": {
+    "fingerprint": "384E2E0987E07DDE",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-27T12:26:19.3546254+00:00",
+    "desc": "Internazionale welcomes Sassuolo to San Siro as the home side looks to bounce back and keep its momentum rolling in the Italian Serie A Scudetto race."
+  },
+  "401875014": {
+    "fingerprint": "BF7EAAEFEE242857",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-27T12:26:44.6012770+00:00",
+    "desc": "Fresh off lifting the Italian Super Cup under Gennaro Gattuso, unbeaten Serie A leaders Lazio visit Florence led by Tijjani Noslin and Mattia Zaccagni. Struggling Fiorentina rely on Mateo Pellegrino to spark a vital home upset."
+  },
+  "401875076": {
+    "fingerprint": "15B55AA47F124DE3",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-27T12:27:19.0965827+00:00",
+    "desc": "Fourth-place AS Roma defends Stadio Olimpico against regional rival Frosinone as both clubs look to rebound from losses to unbeaten Lazio. Prolific 14-goal forward Donyell Malen spearheads the hosts against nine-goal striker Antonio Raimondo."
   }
 }

@@ -1,11 +1,4 @@
 {
-  "401882769": {
-    "fingerprint": "0AA84A0C5F1FDC5F",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-12T21:20:11.5665541+00:00",
-    "desc": "Vinícius Júnior returns to the starting XI under the Santiago Bernabéu lights as Real Madrid host Osasuna. Backed by Jose Mourinho after sitting out the Champions League win at Arsenal, he joins 14-goal star Kylian Mbappé against 10-goal threat Ante Budimir."
-  },
   "401882758": {
     "fingerprint": "CBBEE2693150EEE3",
     "model": "gemini-3.5-flash-lite",
@@ -75,5 +68,33 @@
     "tier": "Deep",
     "generatedUtc": "2026-12-21T13:51:28.3592313+00:00",
     "desc": "Fourth-place Real Betis takes its seven-point cushion into San Mamés to face eighth-place Athletic Club in a pivotal La Liga clash with European stakes. Álex Berenguer and Iñaki Williams lead the hosts against Abde Ezzalzouli and Antony in Bilbao."
+  },
+  "401882753": {
+    "fingerprint": "76BD5D8D59B59B29",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-27T12:24:50.0463036+00:00",
+    "desc": "Levante welcome Valencia to Estadi Ciutat de València for a tense Spanish La Liga regional derby with vital league table consequences. Both sides clash as they look to improve their current standing."
+  },
+  "401882748": {
+    "fingerprint": "E0EAFB204ADF5E7B",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-27T12:24:53.3731706+00:00",
+    "desc": "Real Sociedad host Osasuna at the Reale Arena in a crucial Spanish La Liga battle as both sides fight for valuable European qualification positioning."
+  },
+  "401882750": {
+    "fingerprint": "207EAA0DC9A6FB82",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-27T12:25:26.9872764+00:00",
+    "desc": "Third-placed Atlético Madrid look to fuel their fierce title pursuit in a Madrid derby led by top scorer Alejandro Grimaldo and Julián Álvarez. At Estadio de Vallecas, stubborn hosts Rayo Vallecano lean on Sergio Camello to frustrate their city rivals."
+  },
+  "401882754": {
+    "fingerprint": "B782A31AED787845",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-27T12:25:59.4844563+00:00",
+    "desc": "Table-topping Barcelona bring a dominant 17-0-1 record across town for a fiery Catalan derby against Espanyol at RCDE Stadium. Led by 24-goal star Raphinha and playmaker Lamine Yamal, the champions collide with Roberto Fernández and the spoiler-minded hosts."
   }
 }

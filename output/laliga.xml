@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261226120849 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
+<tv date="20261227122559 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
   <channel id="LaLiga-Alaves.es">
     <display-name>Alavés</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/96.png" />
@@ -80,4 +80,292 @@
     <display-name>Villarreal</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/102.png" />
   </channel>
+  <programme start="20270102130000 +0000" stop="20270102151000 +0000" channel="LaLiga-AtleticoMadrid.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Atlético Madrid vs Rayo Vallecano</sub-title>
+    <desc lang="en">Third-placed Atlético Madrid look to fuel their fierce title pursuit in a Madrid derby led by top scorer Alejandro Grimaldo and Julián Álvarez. At Estadio de Vallecas, stubborn hosts Rayo Vallecano lean on Sergio Camello to frustrate their city rivals.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Atlético Madrid</keyword>
+    <keyword lang="en">Rayo Vallecano</keyword>
+    <keyword lang="en">Estadio de Vallecas</keyword>
+    <keyword lang="en">Madrid</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102151000 +0000" channel="LaLiga-RayoVallecano.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Atlético Madrid vs Rayo Vallecano</sub-title>
+    <desc lang="en">Third-placed Atlético Madrid look to fuel their fierce title pursuit in a Madrid derby led by top scorer Alejandro Grimaldo and Julián Álvarez. At Estadio de Vallecas, stubborn hosts Rayo Vallecano lean on Sergio Camello to frustrate their city rivals.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Atlético Madrid</keyword>
+    <keyword lang="en">Rayo Vallecano</keyword>
+    <keyword lang="en">Estadio de Vallecas</keyword>
+    <keyword lang="en">Madrid</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102151500 +0000" stop="20270102172500 +0000" channel="LaLiga-Valencia.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Valencia vs Levante</sub-title>
+    <desc lang="en">Levante welcome Valencia to Estadi Ciutat de València for a tense Spanish La Liga regional derby with vital league table consequences. Both sides clash as they look to improve their current standing.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Valencia</keyword>
+    <keyword lang="en">Levante</keyword>
+    <keyword lang="en">Estadi Ciutat de València</keyword>
+    <keyword lang="en">Manises</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102151500 +0000" stop="20270102172500 +0000" channel="LaLiga-Levante.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Valencia vs Levante</sub-title>
+    <desc lang="en">Levante welcome Valencia to Estadi Ciutat de València for a tense Spanish La Liga regional derby with vital league table consequences. Both sides clash as they look to improve their current standing.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Valencia</keyword>
+    <keyword lang="en">Levante</keyword>
+    <keyword lang="en">Estadi Ciutat de València</keyword>
+    <keyword lang="en">Manises</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102194000 +0000" channel="LaLiga-Osasuna.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Osasuna vs Real Sociedad</sub-title>
+    <desc lang="en">Real Sociedad host Osasuna at the Reale Arena in a crucial Spanish La Liga battle as both sides fight for valuable European qualification positioning.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Osasuna</keyword>
+    <keyword lang="en">Real Sociedad</keyword>
+    <keyword lang="en">Reale Arena</keyword>
+    <keyword lang="en">San Sebastian</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102194000 +0000" channel="LaLiga-RealSociedad.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Osasuna vs Real Sociedad</sub-title>
+    <desc lang="en">Real Sociedad host Osasuna at the Reale Arena in a crucial Spanish La Liga battle as both sides fight for valuable European qualification positioning.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Osasuna</keyword>
+    <keyword lang="en">Real Sociedad</keyword>
+    <keyword lang="en">Reale Arena</keyword>
+    <keyword lang="en">San Sebastian</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102221000 +0000" channel="LaLiga-Barcelona.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Barcelona vs Espanyol</sub-title>
+    <desc lang="en">Table-topping Barcelona bring a dominant 17-0-1 record across town for a fiery Catalan derby against Espanyol at RCDE Stadium. Led by 24-goal star Raphinha and playmaker Lamine Yamal, the champions collide with Roberto Fernández and the spoiler-minded hosts.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Barcelona</keyword>
+    <keyword lang="en">Espanyol</keyword>
+    <keyword lang="en">RCDE Stadium</keyword>
+    <keyword lang="en">Barcelona</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102200000 +0000" stop="20270102221000 +0000" channel="LaLiga-Espanyol.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Barcelona vs Espanyol</sub-title>
+    <desc lang="en">Table-topping Barcelona bring a dominant 17-0-1 record across town for a fiery Catalan derby against Espanyol at RCDE Stadium. Led by 24-goal star Raphinha and playmaker Lamine Yamal, the champions collide with Roberto Fernández and the spoiler-minded hosts.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Barcelona</keyword>
+    <keyword lang="en">Espanyol</keyword>
+    <keyword lang="en">RCDE Stadium</keyword>
+    <keyword lang="en">Barcelona</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
 </tv>
