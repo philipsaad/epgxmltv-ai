@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261227122559 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
+<tv date="20261228151117 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
   <channel id="LaLiga-Alaves.es">
     <display-name>Alavés</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/96.png" />
@@ -299,7 +299,7 @@
   <programme start="20270102200000 +0000" stop="20270102221000 +0000" channel="LaLiga-Barcelona.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Barcelona vs Espanyol</sub-title>
-    <desc lang="en">Table-topping Barcelona bring a dominant 17-0-1 record across town for a fiery Catalan derby against Espanyol at RCDE Stadium. Led by 24-goal star Raphinha and playmaker Lamine Yamal, the champions collide with Roberto Fernández and the spoiler-minded hosts.</desc>
+    <desc lang="en">Hansi Flick's dominant 17-0-1 Barcelona visit cross-city rivals Espanyol at RCDE Stadium looking to extend their LaLiga supremacy in the Catalan derby. Behind 24-goal star Raphinha and playmaker Lamine Yamal, the leaders test Roberto Fernández and the hosts.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -335,7 +335,7 @@
   <programme start="20270102200000 +0000" stop="20270102221000 +0000" channel="LaLiga-Espanyol.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Barcelona vs Espanyol</sub-title>
-    <desc lang="en">Table-topping Barcelona bring a dominant 17-0-1 record across town for a fiery Catalan derby against Espanyol at RCDE Stadium. Led by 24-goal star Raphinha and playmaker Lamine Yamal, the champions collide with Roberto Fernández and the spoiler-minded hosts.</desc>
+    <desc lang="en">Hansi Flick's dominant 17-0-1 Barcelona visit cross-city rivals Espanyol at RCDE Stadium looking to extend their LaLiga supremacy in the Catalan derby. Behind 24-goal star Raphinha and playmaker Lamine Yamal, the leaders test Roberto Fernández and the hosts.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -366,6 +366,366 @@
     <live></live>
     <star-rating>
       <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270103151000 +0000" channel="LaLiga-Sevilla.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Sevilla vs Villarreal</sub-title>
+    <desc lang="en">Villarreal and Sevilla clash at Estadio de la Cerámica in a crucial midseason Spanish La Liga showdown with valuable European race positioning on the line.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Sevilla</keyword>
+    <keyword lang="en">Villarreal</keyword>
+    <keyword lang="en">Estadio de la Cerámica</keyword>
+    <keyword lang="en">Villarreal</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>5/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270103151000 +0000" channel="LaLiga-Villarreal.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Sevilla vs Villarreal</sub-title>
+    <desc lang="en">Villarreal and Sevilla clash at Estadio de la Cerámica in a crucial midseason Spanish La Liga showdown with valuable European race positioning on the line.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Sevilla</keyword>
+    <keyword lang="en">Villarreal</keyword>
+    <keyword lang="en">Estadio de la Cerámica</keyword>
+    <keyword lang="en">Villarreal</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>5/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103151500 +0000" stop="20270103172500 +0000" channel="LaLiga-Getafe.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Getafe vs Real Madrid</sub-title>
+    <desc lang="en">Riding scorching form under manager José Mourinho, second-place Real Madrid look to keep pace in the LaLiga title race behind 17-goal star Kylian Mbappé. Can 16th-place Getafe and leading scorer Martín Satriano disrupt the hosts at the Santiago Bernabéu?</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Getafe</keyword>
+    <keyword lang="en">Real Madrid</keyword>
+    <keyword lang="en">Santiago Bernabéu</keyword>
+    <keyword lang="en">Madrid</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103151500 +0000" stop="20270103172500 +0000" channel="LaLiga-RealMadrid.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Getafe vs Real Madrid</sub-title>
+    <desc lang="en">Riding scorching form under manager José Mourinho, second-place Real Madrid look to keep pace in the LaLiga title race behind 17-goal star Kylian Mbappé. Can 16th-place Getafe and leading scorer Martín Satriano disrupt the hosts at the Santiago Bernabéu?</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Getafe</keyword>
+    <keyword lang="en">Real Madrid</keyword>
+    <keyword lang="en">Santiago Bernabéu</keyword>
+    <keyword lang="en">Madrid</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103173000 +0000" stop="20270103194000 +0000" channel="LaLiga-Elche.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Elche vs Málaga</sub-title>
+    <desc lang="en">Málaga hosts Elche at La Rosaleda in a critical Spanish La Liga battle as both sides look to climb the table.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Elche</keyword>
+    <keyword lang="en">Málaga</keyword>
+    <keyword lang="en">La Rosaleda</keyword>
+    <keyword lang="en">Malaga</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103173000 +0000" stop="20270103194000 +0000" channel="LaLiga-Malaga.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Elche vs Málaga</sub-title>
+    <desc lang="en">Málaga hosts Elche at La Rosaleda in a critical Spanish La Liga battle as both sides look to climb the table.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Elche</keyword>
+    <keyword lang="en">Málaga</keyword>
+    <keyword lang="en">La Rosaleda</keyword>
+    <keyword lang="en">Malaga</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103173000 +0000" stop="20270103194000 +0000" channel="LaLiga-AthleticClub.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Athletic Club vs Racing Santander</sub-title>
+    <desc lang="en">Athletic Club travels to face Racing Santander in a fierce Spanish La Liga regional battle at El Sardineros.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Athletic Club</keyword>
+    <keyword lang="en">Racing Santander</keyword>
+    <keyword lang="en">El Sardineros</keyword>
+    <keyword lang="en">Santander</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103173000 +0000" stop="20270103194000 +0000" channel="LaLiga-RacingSantander.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Athletic Club vs Racing Santander</sub-title>
+    <desc lang="en">Athletic Club travels to face Racing Santander in a fierce Spanish La Liga regional battle at El Sardineros.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Athletic Club</keyword>
+    <keyword lang="en">Racing Santander</keyword>
+    <keyword lang="en">El Sardineros</keyword>
+    <keyword lang="en">Santander</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103200000 +0000" stop="20270103221000 +0000" channel="LaLiga-Deportivo.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Deportivo vs Celta Vigo</sub-title>
+    <desc lang="en">Deportivo travels to face Celta Vigo in an intense Spanish La Liga Galician derby matchup at Balaidos.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Deportivo</keyword>
+    <keyword lang="en">Celta Vigo</keyword>
+    <keyword lang="en">Balaidos</keyword>
+    <keyword lang="en">Vigo</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103200000 +0000" stop="20270103221000 +0000" channel="LaLiga-CeltaVigo.es">
+    <title lang="en">La Liga Soccer</title>
+    <sub-title lang="en">Deportivo vs Celta Vigo</sub-title>
+    <desc lang="en">Deportivo travels to face Celta Vigo in an intense Spanish La Liga Galician derby matchup at Balaidos.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">La Liga</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Deportivo</keyword>
+    <keyword lang="en">Celta Vigo</keyword>
+    <keyword lang="en">Balaidos</keyword>
+    <keyword lang="en">Vigo</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/15.png" />
+    <country>ES</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
     </star-rating>
   </programme>
 </tv>

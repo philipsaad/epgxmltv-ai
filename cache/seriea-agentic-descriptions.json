@@ -13,13 +13,6 @@
     "generatedUtc": "2026-12-18T11:51:59.3663106+00:00",
     "desc": "Internazionale brings a commanding 10-4-1 Italian Serie A record to Via Del Mare, aiming to assert their dominance near the top of the table. Fighting to turn around a 4-1-10 campaign, Lecce faces an urgent test on home turf against the visitors."
   },
-  "401874973": {
-    "fingerprint": "4C9D3A403AF2CF8A",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-13T20:42:21.3340184+00:00",
-    "desc": "Sassuolo hosts Parma at Mapei Stadium in a crucial Italian Serie A mid-table tussle as both sides look to climb the league standings."
-  },
   "401875044": {
     "fingerprint": "5798DF1DB55A2233",
     "model": "gemini-4-neon",
@@ -40,13 +33,6 @@
     "tier": "Quick",
     "generatedUtc": "2026-12-18T11:51:18.6043593+00:00",
     "desc": "Fiorentina host Bologna at Stadio Artemio Franchi in a crucial Italian Serie A clash as both mid-table clubs fight to keep their European ambitions alive."
-  },
-  "401874785": {
-    "fingerprint": "EA811C573F37CB3E",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-13T20:42:36.5981934+00:00",
-    "desc": "Torino welcome Cagliari to Stadio Olimpico Grande Torino for an Italian Serie A clash as both sides look to improve their domestic league standing."
   },
   "401875118": {
     "fingerprint": "9558D5DA8378565A",
@@ -110,5 +96,33 @@
     "tier": "Deep",
     "generatedUtc": "2026-12-27T12:27:19.0965827+00:00",
     "desc": "Fourth-place AS Roma defends Stadio Olimpico against regional rival Frosinone as both clubs look to rebound from losses to unbeaten Lazio. Prolific 14-goal forward Donyell Malen spearheads the hosts against nine-goal striker Antonio Raimondo."
+  },
+  "401874830": {
+    "fingerprint": "ADF05A62AC103FCA",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-28T15:11:34.0280084+00:00",
+    "desc": "Como hosts Lecce in a vital Italian Serie A mid-table battle as both sides look to secure crucial points at the Stadio Giuseppe Sinigaglia."
+  },
+  "401875000": {
+    "fingerprint": "1476AA4249601237",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-28T15:11:36.9142858+00:00",
+    "desc": "Juventus visits Bologna for a crucial Italian Serie A clash as both heavyweights battle for vital points at Renato Dall'Ara."
+  },
+  "401874770": {
+    "fingerprint": "513088B4BDD48951",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-28T15:12:35.8457333+00:00",
+    "desc": "Atalanta brings its European push to Stadio Friuli as 11-goal scorer Nikola Krstovic and playmaker Nicola Zalewski test a resilient Udinese side. Led by Jurgen Ekkelenkamp, the 18th-place hosts battle to escape the Serie A relegation zone."
+  },
+  "401875020": {
+    "fingerprint": "FCF6696462C43105",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-28T15:13:20.2224215+00:00",
+    "desc": "Reeling from a Coppa Italia shootout exit to Fiorentina, 10th-place Napoli visits last-place Parma seeking a statement Serie A win. Matteo Politano and Scott McTominay look to spark a climb up the table against Simone Lontani at Ennio Tardini."
   }
 }

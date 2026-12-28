@@ -48,13 +48,6 @@
     "generatedUtc": "2026-12-17T12:07:20.7876200+00:00",
     "desc": "Alavés and Elche clash in a crucial Spanish La Liga relegation six-pointer at Mendizorrotza."
   },
-  "401882761": {
-    "fingerprint": "E4527E1BD2A929AD",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-13T20:40:58.2518024+00:00",
-    "desc": "Getafe squares off against Levante at Estadio Coliseum in a pivotal Spanish La Liga lower-table showdown as both sides search for crucial points."
-  },
   "401882763": {
     "fingerprint": "A6114B5CF248E712",
     "model": "gemini-4-neon",
@@ -91,10 +84,45 @@
     "desc": "Third-placed Atlético Madrid look to fuel their fierce title pursuit in a Madrid derby led by top scorer Alejandro Grimaldo and Julián Álvarez. At Estadio de Vallecas, stubborn hosts Rayo Vallecano lean on Sergio Camello to frustrate their city rivals."
   },
   "401882754": {
-    "fingerprint": "B782A31AED787845",
+    "fingerprint": "21679B0DC724E10C",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-27T12:25:59.4844563+00:00",
-    "desc": "Table-topping Barcelona bring a dominant 17-0-1 record across town for a fiery Catalan derby against Espanyol at RCDE Stadium. Led by 24-goal star Raphinha and playmaker Lamine Yamal, the champions collide with Roberto Fernández and the spoiler-minded hosts."
+    "generatedUtc": "2026-12-28T15:10:44.0778107+00:00",
+    "desc": "Hansi Flick's dominant 17-0-1 Barcelona visit cross-city rivals Espanyol at RCDE Stadium looking to extend their LaLiga supremacy in the Catalan derby. Behind 24-goal star Raphinha and playmaker Lamine Yamal, the leaders test Roberto Fernández and the hosts."
+  },
+  "401882747": {
+    "fingerprint": "97E6C309D726A207",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-28T15:10:21.1126941+00:00",
+    "desc": "Villarreal and Sevilla clash at Estadio de la Cerámica in a crucial midseason Spanish La Liga showdown with valuable European race positioning on the line."
+  },
+  "401882752": {
+    "fingerprint": "CFDD4A6096FB4DD9",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-28T15:10:22.2749165+00:00",
+    "desc": "Málaga hosts Elche at La Rosaleda in a critical Spanish La Liga battle as both sides look to climb the table."
+  },
+  "401882751": {
+    "fingerprint": "2E6D0CDF8696A676",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-28T15:10:26.9360751+00:00",
+    "desc": "Athletic Club travels to face Racing Santander in a fierce Spanish La Liga regional battle at El Sardineros."
+  },
+  "401882755": {
+    "fingerprint": "C75CF4579FD65BD6",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-28T15:10:27.7320563+00:00",
+    "desc": "Deportivo travels to face Celta Vigo in an intense Spanish La Liga Galician derby matchup at Balaidos."
+  },
+  "401882749": {
+    "fingerprint": "679423089F5493A1",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-28T15:11:17.2493106+00:00",
+    "desc": "Riding scorching form under manager José Mourinho, second-place Real Madrid look to keep pace in the LaLiga title race behind 17-goal star Kylian Mbappé. Can 16th-place Getafe and leading scorer Martín Satriano disrupt the hosts at the Santiago Bernabéu?"
   }
 }
