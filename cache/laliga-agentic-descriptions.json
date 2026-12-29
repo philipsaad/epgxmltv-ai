@@ -84,11 +84,11 @@
     "desc": "Third-placed Atlético Madrid look to fuel their fierce title pursuit in a Madrid derby led by top scorer Alejandro Grimaldo and Julián Álvarez. At Estadio de Vallecas, stubborn hosts Rayo Vallecano lean on Sergio Camello to frustrate their city rivals."
   },
   "401882754": {
-    "fingerprint": "21679B0DC724E10C",
+    "fingerprint": "BEFB223FD8A46CC4",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-28T15:10:44.0778107+00:00",
-    "desc": "Hansi Flick's dominant 17-0-1 Barcelona visit cross-city rivals Espanyol at RCDE Stadium looking to extend their LaLiga supremacy in the Catalan derby. Behind 24-goal star Raphinha and playmaker Lamine Yamal, the leaders test Roberto Fernández and the hosts."
+    "generatedUtc": "2026-12-29T14:18:13.6921762+00:00",
+    "desc": "Reigning champions Barcelona visit RCDE Stadium for the Catalan derby, aiming to extend their eight-point lead atop the table behind 24-goal star Raphinha and Lamine Yamal. Espanyol and leading scorer Roberto Fernández look to play spoiler against their dominant rivals."
   },
   "401882747": {
     "fingerprint": "97E6C309D726A207",
@@ -119,10 +119,17 @@
     "desc": "Deportivo travels to face Celta Vigo in an intense Spanish La Liga Galician derby matchup at Balaidos."
   },
   "401882749": {
-    "fingerprint": "679423089F5493A1",
+    "fingerprint": "63F11C6025F8898C",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-28T15:11:17.2493106+00:00",
-    "desc": "Riding scorching form under manager José Mourinho, second-place Real Madrid look to keep pace in the LaLiga title race behind 17-goal star Kylian Mbappé. Can 16th-place Getafe and leading scorer Martín Satriano disrupt the hosts at the Santiago Bernabéu?"
+    "generatedUtc": "2026-12-29T14:18:52.8373346+00:00",
+    "desc": "Powered by Kylian Mbappé's 17 league goals, second-place Real Madrid hosts Getafe at the Santiago Bernabéu to keep pressure on league-leading Barcelona. The visitors fight for breathing room above the relegation zone, featuring former Madrid defender Dani Carvajal."
+  },
+  "401882756": {
+    "fingerprint": "226AD2474EC59DC7",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-29T14:17:45.6566636+00:00",
+    "desc": "Real Betis and Alavés square off in an important mid-table Spanish La Liga battle as both sides look to climb the standings for European positioning."
   }
 }

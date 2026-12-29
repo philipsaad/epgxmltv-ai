@@ -1,11 +1,4 @@
 {
-  "401875016": {
-    "fingerprint": "DD550635E70A07FB",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-14T23:56:48.0425317+00:00",
-    "desc": "League leaders Lazio look to extend their unbeaten run and maintain their advantage in the Italian Serie A as they travel to face Frosinone."
-  },
   "401874996": {
     "fingerprint": "F4BE49BFAAD55482",
     "model": "gemini-4-neon",
@@ -33,20 +26,6 @@
     "tier": "Quick",
     "generatedUtc": "2026-12-18T11:51:18.6043593+00:00",
     "desc": "Fiorentina host Bologna at Stadio Artemio Franchi in a crucial Italian Serie A clash as both mid-table clubs fight to keep their European ambitions alive."
-  },
-  "401875118": {
-    "fingerprint": "9558D5DA8378565A",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-14T23:56:51.9159232+00:00",
-    "desc": "Venezia hosts Monza in an Italian Serie A showdown as both sides look to secure crucial points in the lower half of the table."
-  },
-  "401875045": {
-    "fingerprint": "30EB203F95D527C2",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-14T23:56:54.5363699+00:00",
-    "desc": "Genoa hosts Udinese in an Italian Serie A mid-table battle at Stadio Luigi Ferraris as both sides fight for three vital points."
   },
   "401874777": {
     "fingerprint": "FFFA7B364D4118A6",
