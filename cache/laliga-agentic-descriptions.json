@@ -1,11 +1,4 @@
 {
-  "401882758": {
-    "fingerprint": "CBBEE2693150EEE3",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-16T01:47:16.8343081+00:00",
-    "desc": "Sevilla welcomes Racing Santander to Ramón Sánchez Pizjuán Stadium as the hosts look to solidify their home form in Spanish La Liga action. Sevilla enters with a 7-5-4 record against a Racing Santander side holding a 6-3-7 mark."
-  },
   "401882762": {
     "fingerprint": "3B7FECB7D62DDCFB",
     "model": "gemini-4-neon",
@@ -26,13 +19,6 @@
     "tier": "Quick",
     "generatedUtc": "2026-12-17T12:07:16.4829290+00:00",
     "desc": "Villarreal travels to Pamplona seeking crucial Spanish La Liga points in a high-stakes showdown against Osasuna at El Sadar."
-  },
-  "401882759": {
-    "fingerprint": "B2688AA655AC83E2",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-16T01:47:27.7366090+00:00",
-    "desc": "Rayo Vallecano hosts Málaga at Estadio de Vallecas in a crucial Spanish La Liga fixture as both sides look to secure vital league points."
   },
   "401882764": {
     "fingerprint": "0C584F04CA0BC800",
@@ -119,11 +105,11 @@
     "desc": "Deportivo travels to face Celta Vigo in an intense Spanish La Liga Galician derby matchup at Balaidos."
   },
   "401882749": {
-    "fingerprint": "63F11C6025F8898C",
+    "fingerprint": "1378F140D39BDC0E",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-29T14:18:52.8373346+00:00",
-    "desc": "Powered by Kylian Mbappé's 17 league goals, second-place Real Madrid hosts Getafe at the Santiago Bernabéu to keep pressure on league-leading Barcelona. The visitors fight for breathing room above the relegation zone, featuring former Madrid defender Dani Carvajal."
+    "generatedUtc": "2026-12-30T13:29:07.7973982+00:00",
+    "desc": "Second-place Real Madrid look to assert their dominance over cross-town rivals Getafe at the Santiago Bernabéu to keep pace with Barcelona in the title race. Kylian Mbappé brings 17 goals in 18 matches against Martín Satriano and the 16th-place visitors."
   },
   "401882756": {
     "fingerprint": "226AD2474EC59DC7",

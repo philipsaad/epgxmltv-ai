@@ -147,32 +147,32 @@
     "desc": "Second-place Manchester City and 16-goal scorer Erling Haaland visit Hill Dickinson Stadium to power their title push against Everton. Looking to bounce back from a 2-0 home defeat to Sunderland, the hosts lean on seven-goal leader Thierno Barry and Jordan Pickford."
   },
   "401879191": {
-    "fingerprint": "329D9A37CC26CF7C",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-29T14:16:11.0725074+00:00",
-    "desc": "Fulham hosts Arsenal at Craven Cottage in a crucial London derby as the home side looks to escape the relegation battle. Arsenal seeks a rebound performance to strengthen its position at the top of the Premier League table."
+    "fingerprint": "8AFE6C695FA89C9D",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-30T13:27:38.6310956+00:00",
+    "desc": "League leaders Arsenal aim to protect their four-point lead in a London derby at Craven Cottage against relegation-threatened Fulham. Kai Havertz fuels the visitors' attack, while Rodrigo Muniz tests an Arsenal defense without a clean sheet in nine straight matches."
   },
   "401879188": {
-    "fingerprint": "2FD838DB0966D785",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-28T15:08:20.1672965+00:00",
-    "desc": "Manchester United hosts Sunderland at Old Trafford in an English Premier League clash as both sides battle for crucial league points."
+    "fingerprint": "16B1FC8062F504EF",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-30T13:28:02.4290867+00:00",
+    "desc": "Manchester United hosts Sunderland in a pivotal Premier League relegation clash at Old Trafford. Fresh off climbing to 17th under Mauricio Pochettino, Bruno Fernandes and United can pull level on points with Wilson Isidor and the 15th-place visitors."
   },
   "401879194": {
-    "fingerprint": "D35942F0D313CEAE",
+    "fingerprint": "A43202E0B3217C1E",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-29T14:16:16.1092975+00:00",
-    "desc": "Aston Villa hosts Liverpool at Villa Park in a pivotal top-four showdown as both sides battle for crucial Premier League points."
+    "generatedUtc": "2026-12-30T13:27:10.2406146+00:00",
+    "desc": "Liverpool travels to Villa Park for a crucial top-four clash against Aston Villa as the busy festive Premier League campaign continues."
   },
   "401879189": {
-    "fingerprint": "FB6E147ED4CFBE3B",
+    "fingerprint": "184F851C52CAC60B",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-29T14:16:17.9401477+00:00",
-    "desc": "Ipswich Town hosts Chelsea at Portman Road as the home side continues its fight for Premier League survival following a hard-fought draw against Brentford. Meanwhile, Chelsea travels looking to build momentum after a strong victory featuring a hat-trick from João Pedro."
+    "generatedUtc": "2026-12-30T13:27:22.5055236+00:00",
+    "desc": "Chelsea seeks crucial away points in the English Premier League as they travel to Portman Road to face newly-promoted Ipswich Town."
   },
   "401879190": {
     "fingerprint": "97109E429B59E424",
@@ -189,11 +189,11 @@
     "desc": "Coventry City hosts Brentford in an English Premier League clash as both sides look to bounce back from recent domestic struggles."
   },
   "401879193": {
-    "fingerprint": "AE5DC335C1B09C8C",
+    "fingerprint": "1A4386270BB06879",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-29T14:16:09.4451776+00:00",
-    "desc": "Crystal Palace welcomes AFC Bournemouth to Selhurst Park for an English Premier League mid-table clash as both sides look to secure valuable points."
+    "generatedUtc": "2026-12-30T13:27:03.5799553+00:00",
+    "desc": "Crystal Palace hosts AFC Bournemouth at Selhurst Park in an evenly matched Premier League mid-table battle. Both sides look to bounce back and secure vital three points."
   },
   "401879187": {
     "fingerprint": "AF443ABF663EA95C",
@@ -203,45 +203,108 @@
     "desc": "Newcastle United hosts Nottingham Forest at St. James' Park in an intense English Premier League clash as both ambitious clubs battle for crucial three points."
   },
   "401879182": {
-    "fingerprint": "18AA24FB29E59396",
+    "fingerprint": "17687719A4EA2C2B",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-26T12:08:05.7553622+00:00",
-    "desc": "Everton travels to Elland Road to face Leeds United in an English Premier League clash as both sides look to climb the table."
+    "generatedUtc": "2026-12-30T13:27:23.3009323+00:00",
+    "desc": "Leeds United hosts Everton in a historic Premier League clash at Elland Road as both sides look to build momentum following recent league action."
   },
   "401878728": {
-    "fingerprint": "F592DCA7224EB376",
+    "fingerprint": "883DB6C891F753B7",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-28T15:08:31.6637246+00:00",
-    "desc": "Fresh off a crucial win, Manchester United looks to carry that momentum to the south coast as they face Brighton & Hove Albion at the American Express Stadium."
+    "generatedUtc": "2026-12-30T13:27:26.6237962+00:00",
+    "desc": "Brighton & Hove Albion hosts Manchester United at the American Express Stadium for a tough English Premier League seaside test."
   },
   "401879185": {
-    "fingerprint": "58227FA0990E6F34",
+    "fingerprint": "9FCA286B82593DBE",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-28T15:08:45.1024677+00:00",
-    "desc": "Arsenal hosts Ipswich Town at the Emirates Stadium in English Premier League action as the Gunners look to strengthen their attacking options."
+    "generatedUtc": "2026-12-30T13:27:32.6527855+00:00",
+    "desc": "Arsenal returns to the Emirates Stadium to host Ipswich Town in Premier League action as Mikel Arteta looks to keep his side's title challenge moving forward."
   },
   "401879181": {
-    "fingerprint": "6D7DF85A1F75DAB1",
+    "fingerprint": "8C6BBA7F592000D1",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-28T15:08:47.7462322+00:00",
-    "desc": "Liverpool looks to bounce back at Anfield as they host Coventry City in English Premier League action."
+    "generatedUtc": "2026-12-30T13:27:40.0724284+00:00",
+    "desc": "Liverpool hosts Coventry City in domestic cup action at Anfield as both sides look to secure a vital victory. Liverpool aims to bounce back following a recent draw, while Coventry City seeks a strong performance on the road."
   },
   "401879183": {
-    "fingerprint": "0E66483BB0D02B66",
+    "fingerprint": "092AD92074053B04",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-28T15:08:49.2063559+00:00",
-    "desc": "Chelsea hosts Newcastle United at Stamford Bridge as both sides look to secure a crucial English Premier League victory. Fresh off a standout hat-trick by João Pedro, Chelsea aims to maintain momentum against a determined Newcastle United squad."
+    "generatedUtc": "2026-12-30T13:27:53.4237278+00:00",
+    "desc": "Chelsea welcomes Newcastle United to Stamford Bridge for a high-stakes English Premier League showdown. Both sides clash as the hosts look to strengthen their squad during the winter transfer window."
   },
   "401879180": {
-    "fingerprint": "DEB59480BBAC2637",
+    "fingerprint": "426C2540DB5AE1BA",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-28T15:08:50.9893578+00:00",
-    "desc": "Manchester City welcomes Tottenham Hotspur to Etihad Stadium for a high-stakes English Premier League showdown between two elite contenders."
+    "generatedUtc": "2026-12-30T13:27:58.6135487+00:00",
+    "desc": "Manchester City hosts Tottenham Hotspur at the Etihad Stadium in a high-stakes English Premier League tactical showdown as both clubs look to make their mark."
+  },
+  "401879184": {
+    "fingerprint": "4555751FED08AC54",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-30T13:27:39.2131110+00:00",
+    "desc": "Brentford hosts Crystal Palace at the Gtech Community Stadium for an English Premier League London derby."
+  },
+  "401879179": {
+    "fingerprint": "20D26EAB7DC5032A",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-30T13:27:42.6080528+00:00",
+    "desc": "Fulham travels to face Nottingham Forest in English Premier League action at The City Ground as both sides look to secure a crucial victory."
+  },
+  "401879178": {
+    "fingerprint": "69DA09E7D66CA03F",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-30T13:27:48.7166063+00:00",
+    "desc": "Sunderland hosts Hull City at the Stadium of Light in English Premier League action as both clubs look to secure a crucial victory. Sunderland enters with a 4-5-8 record seeking to defend home turf against a Hull City side holding a 6-7-5 mark."
+  },
+  "401878729": {
+    "fingerprint": "D38527B5EC4551F9",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-30T13:27:49.3043931+00:00",
+    "desc": "Aston Villa puts its impressive 13-game unbeaten Premier League run on the line as they hit the road to take on AFC Bournemouth at Vitality Stadium."
+  },
+  "401879177": {
+    "fingerprint": "1E70FC118202E99E",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-30T13:28:02.6620050+00:00",
+    "desc": "Arsenal hosts Brentford at Emirates Stadium for another crucial English Premier League London derby test."
+  },
+  "401879176": {
+    "fingerprint": "7F936874745BE3C7",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-30T13:28:05.9473284+00:00",
+    "desc": "Brighton & Hove Albion welcomes AFC Bournemouth to the American Express Stadium for a thrilling south coast Premier League clash."
+  },
+  "401879174": {
+    "fingerprint": "EF10BBF08F1D4326",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-30T13:28:11.6984306+00:00",
+    "desc": "Everton hosts Aston Villa in Premier League action at Hill Dickinson Stadium. Everton enters looking to build momentum after a resilient defensive display against Manchester City."
+  },
+  "401879169": {
+    "fingerprint": "16AE47BF622EEC7E",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-30T13:28:12.6200930+00:00",
+    "desc": "Seeking to bounce back from recent setbacks, Nottingham Forest returns to the City Ground to face Hull City in English Premier League action."
+  },
+  "401878727": {
+    "fingerprint": "B540D4E8CAECDABA",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-30T13:28:15.0377525+00:00",
+    "desc": "Sunderland hosts Liverpool in a historic northern fixture at the Stadium of Light as the English Premier League season continues."
   }
 }

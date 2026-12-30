@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261229141859 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
+<tv date="20261230133022 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
   <channel id="SerieA-ACMilan.it">
     <display-name>AC Milan</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/103.png" />
@@ -371,7 +371,7 @@
   <programme start="20270102194500 +0000" stop="20270102215500 +0000" channel="SerieA-ACMilan.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">AC Milan vs Monza</sub-title>
-    <desc lang="en">AC Milan makes the short trip to face Monza in an important Italian Serie A test at U-Power Stadium.</desc>
+    <desc lang="en">Third-place AC Milan visits U-Power Stadium to solidify its Serie A title credentials behind Christian Pulisic, fresh off his 50th goal for the club. Monza looks to play spoiler at home, led by prolific scorer Gustavo Varela and his 13 goals in 15 matches.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -407,7 +407,7 @@
   <programme start="20270102194500 +0000" stop="20270102215500 +0000" channel="SerieA-Monza.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">AC Milan vs Monza</sub-title>
-    <desc lang="en">AC Milan makes the short trip to face Monza in an important Italian Serie A test at U-Power Stadium.</desc>
+    <desc lang="en">Third-place AC Milan visits U-Power Stadium to solidify its Serie A title credentials behind Christian Pulisic, fresh off his 50th goal for the club. Monza looks to play spoiler at home, led by prolific scorer Gustavo Varela and his 13 goals in 15 matches.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -443,7 +443,7 @@
   <programme start="20270103113000 +0000" stop="20270103134000 +0000" channel="SerieA-Sassuolo.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Sassuolo vs Internazionale</sub-title>
-    <desc lang="en">Internazionale welcomes Sassuolo to San Siro as the home side looks to bounce back and keep its momentum rolling in the Italian Serie A Scudetto race.</desc>
+    <desc lang="en">Reeling from Italian Super Cup heartbreak, second-place Internazionale returns to San Siro aiming to bounce back against Sassuolo. Leading scorer Marcus Thuram powers the hosts' attack against Kristian Thorstvedt and the visiting underdogs.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -479,7 +479,7 @@
   <programme start="20270103113000 +0000" stop="20270103134000 +0000" channel="SerieA-Internazionale.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Sassuolo vs Internazionale</sub-title>
-    <desc lang="en">Internazionale welcomes Sassuolo to San Siro as the home side looks to bounce back and keep its momentum rolling in the Italian Serie A Scudetto race.</desc>
+    <desc lang="en">Reeling from Italian Super Cup heartbreak, second-place Internazionale returns to San Siro aiming to bounce back against Sassuolo. Leading scorer Marcus Thuram powers the hosts' attack against Kristian Thorstvedt and the visiting underdogs.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -731,7 +731,7 @@
   <programme start="20270103194500 +0000" stop="20270103215500 +0000" channel="SerieA-Juventus.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Juventus vs Bologna</sub-title>
-    <desc lang="en">Juventus visits Bologna for a crucial Italian Serie A clash as both heavyweights battle for vital points at Renato Dall'Ara.</desc>
+    <desc lang="en">Bologna hosts Juventus at Renato Dall'Ara in a crucial Italian Serie A showdown as both sides battle for vital top-four positioning.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -767,7 +767,7 @@
   <programme start="20270103194500 +0000" stop="20270103215500 +0000" channel="SerieA-Bologna.it">
     <title lang="en">Serie A Soccer</title>
     <sub-title lang="en">Juventus vs Bologna</sub-title>
-    <desc lang="en">Juventus visits Bologna for a crucial Italian Serie A clash as both heavyweights battle for vital points at Renato Dall'Ara.</desc>
+    <desc lang="en">Bologna hosts Juventus at Renato Dall'Ara in a crucial Italian Serie A showdown as both sides battle for vital top-four positioning.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -780,6 +780,294 @@
     <keyword lang="en">Bologna</keyword>
     <keyword lang="en">Renato Dall'Ara</keyword>
     <keyword lang="en">Bologna</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270105173000 +0000" stop="20270105194000 +0000" channel="SerieA-Monza.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Monza vs Genoa</sub-title>
+    <desc lang="en">Genoa hosts Monza in an important mid-table Serie A clash at Stadio Luigi Ferraris as both sides look to climb the league standings.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Monza</keyword>
+    <keyword lang="en">Genoa</keyword>
+    <keyword lang="en">Stadio Luigi Ferraris</keyword>
+    <keyword lang="en">Genova</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270105173000 +0000" stop="20270105194000 +0000" channel="SerieA-Genoa.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Monza vs Genoa</sub-title>
+    <desc lang="en">Genoa hosts Monza in an important mid-table Serie A clash at Stadio Luigi Ferraris as both sides look to climb the league standings.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Monza</keyword>
+    <keyword lang="en">Genoa</keyword>
+    <keyword lang="en">Stadio Luigi Ferraris</keyword>
+    <keyword lang="en">Genova</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270105173000 +0000" stop="20270105194000 +0000" channel="SerieA-ASRoma.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">AS Roma vs Venezia</sub-title>
+    <desc lang="en">AS Roma travels to Stadio Pier Luigi Penzo to face Venezia in Italian Serie A action as the visitors look to secure crucial points in the race for European qualification.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">AS Roma</keyword>
+    <keyword lang="en">Venezia</keyword>
+    <keyword lang="en">Stadio Pier Luigi Penzo</keyword>
+    <keyword lang="en">Venezia</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270105173000 +0000" stop="20270105194000 +0000" channel="SerieA-Venezia.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">AS Roma vs Venezia</sub-title>
+    <desc lang="en">AS Roma travels to Stadio Pier Luigi Penzo to face Venezia in Italian Serie A action as the visitors look to secure crucial points in the race for European qualification.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">AS Roma</keyword>
+    <keyword lang="en">Venezia</keyword>
+    <keyword lang="en">Stadio Pier Luigi Penzo</keyword>
+    <keyword lang="en">Venezia</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270105194500 +0000" stop="20270105215500 +0000" channel="SerieA-Fiorentina.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Fiorentina vs AC Milan</sub-title>
+    <desc lang="en">Fiorentina visits AC Milan in a high-stakes Italian Serie A fixture at San Siro. AC Milan looks to defend its home turf against a struggling Fiorentina side.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Fiorentina</keyword>
+    <keyword lang="en">AC Milan</keyword>
+    <keyword lang="en">San Siro</keyword>
+    <keyword lang="en">Milano</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270105194500 +0000" stop="20270105215500 +0000" channel="SerieA-ACMilan.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Fiorentina vs AC Milan</sub-title>
+    <desc lang="en">Fiorentina visits AC Milan in a high-stakes Italian Serie A fixture at San Siro. AC Milan looks to defend its home turf against a struggling Fiorentina side.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Fiorentina</keyword>
+    <keyword lang="en">AC Milan</keyword>
+    <keyword lang="en">San Siro</keyword>
+    <keyword lang="en">Milano</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270106113000 +0000" stop="20270106134000 +0000" channel="SerieA-Torino.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Torino vs Juventus</sub-title>
+    <desc lang="en">Torino squares off against Juventus in a high-stakes Italian Serie A Derby della Mole at Allianz Stadium. Juventus looks to protect its home turf as Torino seeks a statement away victory.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Torino</keyword>
+    <keyword lang="en">Juventus</keyword>
+    <keyword lang="en">Allianz Stadium</keyword>
+    <keyword lang="en">Torino</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270106113000 +0000" stop="20270106134000 +0000" channel="SerieA-Juventus.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Torino vs Juventus</sub-title>
+    <desc lang="en">Torino squares off against Juventus in a high-stakes Italian Serie A Derby della Mole at Allianz Stadium. Juventus looks to protect its home turf as Torino seeks a statement away victory.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Torino</keyword>
+    <keyword lang="en">Juventus</keyword>
+    <keyword lang="en">Allianz Stadium</keyword>
+    <keyword lang="en">Torino</keyword>
     <language>English</language>
     <length units="minutes">130</length>
     <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
