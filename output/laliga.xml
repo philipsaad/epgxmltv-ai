@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261230132907 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
+<tv date="20261231134431 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
   <channel id="LaLiga-Alaves.es">
     <display-name>Alavés</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/96.png" />
@@ -443,7 +443,7 @@
   <programme start="20270103151500 +0000" stop="20270103172500 +0000" channel="LaLiga-Getafe.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Getafe vs Real Madrid</sub-title>
-    <desc lang="en">Second-place Real Madrid look to assert their dominance over cross-town rivals Getafe at the Santiago Bernabéu to keep pace with Barcelona in the title race. Kylian Mbappé brings 17 goals in 18 matches against Martín Satriano and the 16th-place visitors.</desc>
+    <desc lang="en">Real Madrid aims to cement its dominance in a heated capital derby against 16th-place Getafe at the Santiago Bernabéu and keep pressure on Barcelona. Kylian Mbappé's 17 goals fuel the second-place hosts while goalkeeper Thibaut Courtois deals with right ankle pain.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -479,7 +479,7 @@
   <programme start="20270103151500 +0000" stop="20270103172500 +0000" channel="LaLiga-RealMadrid.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Getafe vs Real Madrid</sub-title>
-    <desc lang="en">Second-place Real Madrid look to assert their dominance over cross-town rivals Getafe at the Santiago Bernabéu to keep pace with Barcelona in the title race. Kylian Mbappé brings 17 goals in 18 matches against Martín Satriano and the 16th-place visitors.</desc>
+    <desc lang="en">Real Madrid aims to cement its dominance in a heated capital derby against 16th-place Getafe at the Santiago Bernabéu and keep pressure on Barcelona. Kylian Mbappé's 17 goals fuel the second-place hosts while goalkeeper Thibaut Courtois deals with right ankle pain.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>

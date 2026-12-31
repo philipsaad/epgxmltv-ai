@@ -6,33 +6,12 @@
     "generatedUtc": "2026-12-19T11:17:55.1635481+00:00",
     "desc": "Table-topping Barcelona defends its eight-point league lead against Real Sociedad without injured playmaker Lamine Yamal. Prolific scorer Raphinha leads the attack at Spotify Camp Nou against Mikel Oyarzabal and Luka Sucic as the visitors eye the top five."
   },
-  "401882757": {
-    "fingerprint": "845E23719CAF83B0",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-17T12:07:13.0486732+00:00",
-    "desc": "Valencia hosts Espanyol at Mestalla for a crucial Spanish La Liga mid-table showdown as both sides look to climb the standings."
-  },
-  "401882760": {
-    "fingerprint": "C5BD9F976724B30F",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-17T12:07:16.4829290+00:00",
-    "desc": "Villarreal travels to Pamplona seeking crucial Spanish La Liga points in a high-stakes showdown against Osasuna at El Sadar."
-  },
   "401882764": {
     "fingerprint": "0C584F04CA0BC800",
     "model": "gemini-4-neon",
     "tier": "Deep",
     "generatedUtc": "2026-12-19T11:18:43.4078683+00:00",
     "desc": "Third-place Atlético Madrid visits Balaídos seeking crucial away points after a 2-2 draw with Valencia. Top scorer Alejandro Grimaldo and Julián Álvarez lead the charge against relegation-threatened Celta Vigo, sitting just one point above the drop zone."
-  },
-  "401882766": {
-    "fingerprint": "118ADDA9A0E38834",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-17T12:07:20.7876200+00:00",
-    "desc": "Alavés and Elche clash in a crucial Spanish La Liga relegation six-pointer at Mendizorrotza."
   },
   "401882763": {
     "fingerprint": "A6114B5CF248E712",
@@ -105,11 +84,11 @@
     "desc": "Deportivo travels to face Celta Vigo in an intense Spanish La Liga Galician derby matchup at Balaidos."
   },
   "401882749": {
-    "fingerprint": "1378F140D39BDC0E",
+    "fingerprint": "E612B70AAD27BCBC",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-30T13:29:07.7973982+00:00",
-    "desc": "Second-place Real Madrid look to assert their dominance over cross-town rivals Getafe at the Santiago Bernabéu to keep pace with Barcelona in the title race. Kylian Mbappé brings 17 goals in 18 matches against Martín Satriano and the 16th-place visitors."
+    "generatedUtc": "2026-12-31T13:44:31.2526864+00:00",
+    "desc": "Real Madrid aims to cement its dominance in a heated capital derby against 16th-place Getafe at the Santiago Bernabéu and keep pressure on Barcelona. Kylian Mbappé's 17 goals fuel the second-place hosts while goalkeeper Thibaut Courtois deals with right ankle pain."
   },
   "401882756": {
     "fingerprint": "226AD2474EC59DC7",

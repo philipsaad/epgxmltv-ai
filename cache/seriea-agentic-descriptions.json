@@ -27,13 +27,6 @@
     "generatedUtc": "2026-12-18T11:51:18.6043593+00:00",
     "desc": "Fiorentina host Bologna at Stadio Artemio Franchi in a crucial Italian Serie A clash as both mid-table clubs fight to keep their European ambitions alive."
   },
-  "401874777": {
-    "fingerprint": "FFFA7B364D4118A6",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-17T12:10:08.8288886+00:00",
-    "desc": "Separated by just two points in the Serie A standings, Atalanta and Napoli collide in Bergamo as both mid-table rivals look to surge upward. Reeling from a turbulent Coppa Italia exit, Kevin De Bruyne's side must contain 10-goal scorer Nikola Krstovic."
-  },
   "401875057": {
     "fingerprint": "C453906A836BDAFD",
     "model": "gemini-3.5-flash-lite",
@@ -131,5 +124,33 @@
     "tier": "Quick",
     "generatedUtc": "2026-12-30T13:29:47.1522642+00:00",
     "desc": "Torino squares off against Juventus in a high-stakes Italian Serie A Derby della Mole at Allianz Stadium. Juventus looks to protect its home turf as Torino seeks a statement away victory."
+  },
+  "401875087": {
+    "fingerprint": "658A5EFA0B4473B2",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-31T13:44:44.4915049+00:00",
+    "desc": "Bologna travels to face Frosinone as both Italian Serie A sides look to strengthen their position in the league standings."
+  },
+  "401875033": {
+    "fingerprint": "B730744D4A4C6CC2",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2026-12-31T13:44:46.8977028+00:00",
+    "desc": "Lecce and Parma face off in a crucial relegation-six-pointer battle for survival in Italian Serie A action at Stadio Via del Mare."
+  },
+  "401874843": {
+    "fingerprint": "259C7D0E338F7E19",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-31T13:45:16.3465120+00:00",
+    "desc": "Regional rivals collide in Bergamo as fifth-place Como brings its European push to ninth-place Atalanta in a high-octane Serie A clash. Star playmaker Nico Paz powers Como's attack against 11-goal scorer Nikola Krstovic with crucial points at stake."
+  },
+  "401874778": {
+    "fingerprint": "58F62F97C5E80927",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2026-12-31T13:45:53.4936036+00:00",
+    "desc": "Unbeaten Serie A leaders Lazio host second-place Internazionale in a fiery Supercoppa Italiana rematch with massive Scudetto stakes. Tijjani Noslin and Mattia Zaccagni aim to extend their five-point cushion against 10-goal standout Marcus Thuram at the Olimpico."
   }
 }
