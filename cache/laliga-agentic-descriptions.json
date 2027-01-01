@@ -42,25 +42,25 @@
     "desc": "Real Sociedad host Osasuna at the Reale Arena in a crucial Spanish La Liga battle as both sides fight for valuable European qualification positioning."
   },
   "401882750": {
-    "fingerprint": "207EAA0DC9A6FB82",
+    "fingerprint": "14CA42997CABA9AB",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-27T12:25:26.9872764+00:00",
-    "desc": "Third-placed Atlético Madrid look to fuel their fierce title pursuit in a Madrid derby led by top scorer Alejandro Grimaldo and Julián Álvarez. At Estadio de Vallecas, stubborn hosts Rayo Vallecano lean on Sergio Camello to frustrate their city rivals."
+    "generatedUtc": "2027-01-01T14:13:09.7065086+00:00",
+    "desc": "Third-place Atlético Madrid looks to solidify its top-three La Liga standing in a tough road test at Estadio de Vallecas against Rayo Vallecano. Top scorer Alejandro Grimaldo and playmaker Julián Álvarez pace the visitors against Unai López and 11th-place Rayo."
   },
   "401882754": {
-    "fingerprint": "BEFB223FD8A46CC4",
+    "fingerprint": "9E634DD8008B8EA3",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-29T14:18:13.6921762+00:00",
-    "desc": "Reigning champions Barcelona visit RCDE Stadium for the Catalan derby, aiming to extend their eight-point lead atop the table behind 24-goal star Raphinha and Lamine Yamal. Espanyol and leading scorer Roberto Fernández look to play spoiler against their dominant rivals."
+    "generatedUtc": "2027-01-01T14:13:34.1855374+00:00",
+    "desc": "League-leading Barcelona travels across town to RCDE Stadium to battle city rival Espanyol in the Catalan derby. Powered by Raphinha's 24 goals and Lamine Yamal's 11 assists, the defending champions test Roberto Fernández and the hosts."
   },
   "401882747": {
-    "fingerprint": "97E6C309D726A207",
+    "fingerprint": "631B5BAFF862C17C",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-28T15:10:21.1126941+00:00",
-    "desc": "Villarreal and Sevilla clash at Estadio de la Cerámica in a crucial midseason Spanish La Liga showdown with valuable European race positioning on the line."
+    "generatedUtc": "2027-01-01T14:12:38.2171261+00:00",
+    "desc": "Villarreal hosts Sevilla at Estadio de la Cerámica in a crucial Spanish La Liga clash with vital European qualification places on the line. Both sides enter the match closely matched in the standings, making this a pivotal encounter for their continental aspirations."
   },
   "401882752": {
     "fingerprint": "CFDD4A6096FB4DD9",
@@ -84,17 +84,17 @@
     "desc": "Deportivo travels to face Celta Vigo in an intense Spanish La Liga Galician derby matchup at Balaidos."
   },
   "401882749": {
-    "fingerprint": "E612B70AAD27BCBC",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-31T13:44:31.2526864+00:00",
-    "desc": "Real Madrid aims to cement its dominance in a heated capital derby against 16th-place Getafe at the Santiago Bernabéu and keep pressure on Barcelona. Kylian Mbappé's 17 goals fuel the second-place hosts while goalkeeper Thibaut Courtois deals with right ankle pain."
-  },
-  "401882756": {
-    "fingerprint": "226AD2474EC59DC7",
+    "fingerprint": "877348F1CBD98AFC",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-29T14:17:45.6566636+00:00",
-    "desc": "Real Betis and Alavés square off in an important mid-table Spanish La Liga battle as both sides look to climb the standings for European positioning."
+    "generatedUtc": "2027-01-01T14:12:42.8000961+00:00",
+    "desc": "Real Madrid aims to maintain its strong home dominance at the Santiago Bernabéu in Spanish La Liga action against Getafe."
+  },
+  "401882756": {
+    "fingerprint": "47F97BEEB1D0574E",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2027-01-01T14:12:44.4208309+00:00",
+    "desc": "Real Betis welcomes Alavés in a crucial Spanish La Liga mid-table clash as both sides look to boost their European ambitions at Estadio La Cartuja."
   }
 }

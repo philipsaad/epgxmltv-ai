@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261231134553 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
+<tv date="20270101141414 +0000" generator-info-name="epgxmltv-ai-seriea/1.0">
   <channel id="SerieA-ACMilan.it">
     <display-name>AC Milan</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/103.png" />
@@ -1374,6 +1374,150 @@
     <live></live>
     <star-rating>
       <value>5/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270107173000 +0000" stop="20270107194000 +0000" channel="SerieA-Udinese.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Udinese vs Sassuolo</sub-title>
+    <desc lang="en">Udinese travels to face Sassuolo in a crucial mid-table Serie A battle at Mapei Stadium as both sides look to climb the standings.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Udinese</keyword>
+    <keyword lang="en">Sassuolo</keyword>
+    <keyword lang="en">Mapei Stadium</keyword>
+    <keyword lang="en">Reggio Emilia</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270107173000 +0000" stop="20270107194000 +0000" channel="SerieA-Sassuolo.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Udinese vs Sassuolo</sub-title>
+    <desc lang="en">Udinese travels to face Sassuolo in a crucial mid-table Serie A battle at Mapei Stadium as both sides look to climb the standings.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Udinese</keyword>
+    <keyword lang="en">Sassuolo</keyword>
+    <keyword lang="en">Mapei Stadium</keyword>
+    <keyword lang="en">Reggio Emilia</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>3/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270107194500 +0000" stop="20270107215500 +0000" channel="SerieA-Cagliari.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Cagliari vs Napoli</sub-title>
+    <desc lang="en">Scott McTominay and Napoli defend Stadio Diego Armando Maradona against a resilient Cagliari side sitting just four points back in Serie A. Daniel Maldini aims to spark an upset as both clubs lean on their five-goal leaders in a pivotal mid-table clash.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Cagliari</keyword>
+    <keyword lang="en">Napoli</keyword>
+    <keyword lang="en">Stadio Diego Armando Maradona</keyword>
+    <keyword lang="en">Napoli</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
+    </star-rating>
+  </programme>
+  <programme start="20270107194500 +0000" stop="20270107215500 +0000" channel="SerieA-Napoli.it">
+    <title lang="en">Serie A Soccer</title>
+    <sub-title lang="en">Cagliari vs Napoli</sub-title>
+    <desc lang="en">Scott McTominay and Napoli defend Stadio Diego Armando Maradona against a resilient Cagliari side sitting just four points back in Serie A. Daniel Maldini aims to spark an upset as both clubs lean on their five-goal leaders in a pivotal mid-table clash.</desc>
+    <category lang="en">Live</category>
+    <category lang="en">New</category>
+    <category lang="en">Sports</category>
+    <category lang="en">Sports event</category>
+    <category lang="en">Soccer</category>
+    <category lang="en">Football</category>
+    <category lang="en">Serie A</category>
+    <category lang="en">HD</category>
+    <keyword lang="en">Cagliari</keyword>
+    <keyword lang="en">Napoli</keyword>
+    <keyword lang="en">Stadio Diego Armando Maradona</keyword>
+    <keyword lang="en">Napoli</keyword>
+    <language>English</language>
+    <length units="minutes">130</length>
+    <icon src="https://a.espncdn.com/i/leaguelogos/soccer/500-dark/12.png" />
+    <country>IT</country>
+    <video>
+      <present>yes</present>
+      <colour>yes</colour>
+      <aspect>16:9</aspect>
+      <quality>HDTV</quality>
+    </video>
+    <audio>
+      <present>yes</present>
+      <stereo>stereo</stereo>
+    </audio>
+    <new></new>
+    <live></live>
+    <star-rating>
+      <value>4/5</value>
     </star-rating>
   </programme>
 </tv>

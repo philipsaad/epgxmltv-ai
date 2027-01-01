@@ -1,11 +1,4 @@
 {
-  "401874996": {
-    "fingerprint": "F4BE49BFAAD55482",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-18T11:51:59.3663106+00:00",
-    "desc": "Internazionale brings a commanding 10-4-1 Italian Serie A record to Via Del Mare, aiming to assert their dominance near the top of the table. Fighting to turn around a 4-1-10 campaign, Lecce faces an urgent test on home turf against the visitors."
-  },
   "401875044": {
     "fingerprint": "5798DF1DB55A2233",
     "model": "gemini-4-neon",
@@ -19,13 +12,6 @@
     "tier": "Deep",
     "generatedUtc": "2026-12-19T11:20:17.2267176+00:00",
     "desc": "AS Roma hosts Juventus at the Olimpico while navigating a touchline ban for its manager after a derby red card. Fourth-place Roma turns to 14-goal star Donyell Malen to hold off Nick Woltemade and seventh-place Juve, who look to close a nine-point gap."
-  },
-  "401874836": {
-    "fingerprint": "CE7ACD9EBC271298",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-18T11:51:18.6043593+00:00",
-    "desc": "Fiorentina host Bologna at Stadio Artemio Franchi in a crucial Italian Serie A clash as both mid-table clubs fight to keep their European ambitions alive."
   },
   "401875057": {
     "fingerprint": "C453906A836BDAFD",
@@ -152,5 +138,19 @@
     "tier": "Deep",
     "generatedUtc": "2026-12-31T13:45:53.4936036+00:00",
     "desc": "Unbeaten Serie A leaders Lazio host second-place Internazionale in a fiery Supercoppa Italiana rematch with massive Scudetto stakes. Tijjani Noslin and Mattia Zaccagni aim to extend their five-point cushion against 10-goal standout Marcus Thuram at the Olimpico."
+  },
+  "401874999": {
+    "fingerprint": "239E6DB6BB819025",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2027-01-01T14:13:52.0016494+00:00",
+    "desc": "Udinese travels to face Sassuolo in a crucial mid-table Serie A battle at Mapei Stadium as both sides look to climb the standings."
+  },
+  "401874787": {
+    "fingerprint": "2E56F0930694EF14",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2027-01-01T14:14:14.1310789+00:00",
+    "desc": "Scott McTominay and Napoli defend Stadio Diego Armando Maradona against a resilient Cagliari side sitting just four points back in Serie A. Daniel Maldini aims to spark an upset as both clubs lean on their five-goal leaders in a pivotal mid-table clash."
   }
 }

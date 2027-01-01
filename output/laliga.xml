@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<tv date="20261231134431 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
+<tv date="20270101141334 +0000" generator-info-name="epgxmltv-ai-laliga/1.0">
   <channel id="LaLiga-Alaves.es">
     <display-name>Alavés</display-name>
     <icon src="https://a.espncdn.com/i/teamlogos/soccer/500-dark/96.png" />
@@ -83,7 +83,7 @@
   <programme start="20270102130000 +0000" stop="20270102151000 +0000" channel="LaLiga-AtleticoMadrid.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Atlético Madrid vs Rayo Vallecano</sub-title>
-    <desc lang="en">Third-placed Atlético Madrid look to fuel their fierce title pursuit in a Madrid derby led by top scorer Alejandro Grimaldo and Julián Álvarez. At Estadio de Vallecas, stubborn hosts Rayo Vallecano lean on Sergio Camello to frustrate their city rivals.</desc>
+    <desc lang="en">Third-place Atlético Madrid looks to solidify its top-three La Liga standing in a tough road test at Estadio de Vallecas against Rayo Vallecano. Top scorer Alejandro Grimaldo and playmaker Julián Álvarez pace the visitors against Unai López and 11th-place Rayo.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -119,7 +119,7 @@
   <programme start="20270102130000 +0000" stop="20270102151000 +0000" channel="LaLiga-RayoVallecano.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Atlético Madrid vs Rayo Vallecano</sub-title>
-    <desc lang="en">Third-placed Atlético Madrid look to fuel their fierce title pursuit in a Madrid derby led by top scorer Alejandro Grimaldo and Julián Álvarez. At Estadio de Vallecas, stubborn hosts Rayo Vallecano lean on Sergio Camello to frustrate their city rivals.</desc>
+    <desc lang="en">Third-place Atlético Madrid looks to solidify its top-three La Liga standing in a tough road test at Estadio de Vallecas against Rayo Vallecano. Top scorer Alejandro Grimaldo and playmaker Julián Álvarez pace the visitors against Unai López and 11th-place Rayo.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -299,7 +299,7 @@
   <programme start="20270102200000 +0000" stop="20270102221000 +0000" channel="LaLiga-Barcelona.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Barcelona vs Espanyol</sub-title>
-    <desc lang="en">Reigning champions Barcelona visit RCDE Stadium for the Catalan derby, aiming to extend their eight-point lead atop the table behind 24-goal star Raphinha and Lamine Yamal. Espanyol and leading scorer Roberto Fernández look to play spoiler against their dominant rivals.</desc>
+    <desc lang="en">League-leading Barcelona travels across town to RCDE Stadium to battle city rival Espanyol in the Catalan derby. Powered by Raphinha's 24 goals and Lamine Yamal's 11 assists, the defending champions test Roberto Fernández and the hosts.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -335,7 +335,7 @@
   <programme start="20270102200000 +0000" stop="20270102221000 +0000" channel="LaLiga-Espanyol.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Barcelona vs Espanyol</sub-title>
-    <desc lang="en">Reigning champions Barcelona visit RCDE Stadium for the Catalan derby, aiming to extend their eight-point lead atop the table behind 24-goal star Raphinha and Lamine Yamal. Espanyol and leading scorer Roberto Fernández look to play spoiler against their dominant rivals.</desc>
+    <desc lang="en">League-leading Barcelona travels across town to RCDE Stadium to battle city rival Espanyol in the Catalan derby. Powered by Raphinha's 24 goals and Lamine Yamal's 11 assists, the defending champions test Roberto Fernández and the hosts.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -371,7 +371,7 @@
   <programme start="20270103130000 +0000" stop="20270103151000 +0000" channel="LaLiga-Sevilla.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Sevilla vs Villarreal</sub-title>
-    <desc lang="en">Villarreal and Sevilla clash at Estadio de la Cerámica in a crucial midseason Spanish La Liga showdown with valuable European race positioning on the line.</desc>
+    <desc lang="en">Villarreal hosts Sevilla at Estadio de la Cerámica in a crucial Spanish La Liga clash with vital European qualification places on the line. Both sides enter the match closely matched in the standings, making this a pivotal encounter for their continental aspirations.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -407,7 +407,7 @@
   <programme start="20270103130000 +0000" stop="20270103151000 +0000" channel="LaLiga-Villarreal.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Sevilla vs Villarreal</sub-title>
-    <desc lang="en">Villarreal and Sevilla clash at Estadio de la Cerámica in a crucial midseason Spanish La Liga showdown with valuable European race positioning on the line.</desc>
+    <desc lang="en">Villarreal hosts Sevilla at Estadio de la Cerámica in a crucial Spanish La Liga clash with vital European qualification places on the line. Both sides enter the match closely matched in the standings, making this a pivotal encounter for their continental aspirations.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -443,7 +443,7 @@
   <programme start="20270103151500 +0000" stop="20270103172500 +0000" channel="LaLiga-Getafe.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Getafe vs Real Madrid</sub-title>
-    <desc lang="en">Real Madrid aims to cement its dominance in a heated capital derby against 16th-place Getafe at the Santiago Bernabéu and keep pressure on Barcelona. Kylian Mbappé's 17 goals fuel the second-place hosts while goalkeeper Thibaut Courtois deals with right ankle pain.</desc>
+    <desc lang="en">Real Madrid aims to maintain its strong home dominance at the Santiago Bernabéu in Spanish La Liga action against Getafe.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -479,7 +479,7 @@
   <programme start="20270103151500 +0000" stop="20270103172500 +0000" channel="LaLiga-RealMadrid.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Getafe vs Real Madrid</sub-title>
-    <desc lang="en">Real Madrid aims to cement its dominance in a heated capital derby against 16th-place Getafe at the Santiago Bernabéu and keep pressure on Barcelona. Kylian Mbappé's 17 goals fuel the second-place hosts while goalkeeper Thibaut Courtois deals with right ankle pain.</desc>
+    <desc lang="en">Real Madrid aims to maintain its strong home dominance at the Santiago Bernabéu in Spanish La Liga action against Getafe.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -731,7 +731,7 @@
   <programme start="20270104200000 +0000" stop="20270104221000 +0000" channel="LaLiga-Alaves.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Alavés vs Real Betis</sub-title>
-    <desc lang="en">Real Betis and Alavés square off in an important mid-table Spanish La Liga battle as both sides look to climb the standings for European positioning.</desc>
+    <desc lang="en">Real Betis welcomes Alavés in a crucial Spanish La Liga mid-table clash as both sides look to boost their European ambitions at Estadio La Cartuja.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
@@ -767,7 +767,7 @@
   <programme start="20270104200000 +0000" stop="20270104221000 +0000" channel="LaLiga-RealBetis.es">
     <title lang="en">La Liga Soccer</title>
     <sub-title lang="en">Alavés vs Real Betis</sub-title>
-    <desc lang="en">Real Betis and Alavés square off in an important mid-table Spanish La Liga battle as both sides look to climb the standings for European positioning.</desc>
+    <desc lang="en">Real Betis welcomes Alavés in a crucial Spanish La Liga mid-table clash as both sides look to boost their European ambitions at Estadio La Cartuja.</desc>
     <category lang="en">Live</category>
     <category lang="en">New</category>
     <category lang="en">Sports</category>
