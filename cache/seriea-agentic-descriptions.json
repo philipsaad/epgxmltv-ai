@@ -1,18 +1,4 @@
 {
-  "401875044": {
-    "fingerprint": "5798DF1DB55A2233",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-19T11:19:29.0298667+00:00",
-    "desc": "Ruben Amorim's AC Milan looks to regain momentum after a draw snapped its five-match Serie A winning streak when ambitious Como visits San Siro. Separated by two points in the top five, Christian Pulisic and the hosts face playmaker Nico Paz and Tasos Douvikas."
-  },
-  "401874813": {
-    "fingerprint": "3CF925F49BE20AAE",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-19T11:20:17.2267176+00:00",
-    "desc": "AS Roma hosts Juventus at the Olimpico while navigating a touchline ban for its manager after a derby red card. Fourth-place Roma turns to 14-goal star Donyell Malen to hold off Nick Woltemade and seventh-place Juve, who look to close a nine-point gap."
-  },
   "401875057": {
     "fingerprint": "C453906A836BDAFD",
     "model": "gemini-3.5-flash-lite",
@@ -28,11 +14,11 @@
     "desc": "Torino hosts Venezia at Stadio Olimpico Grande Torino for a crucial mid-table Italian Serie A clash. Torino looks to strengthen its standing as Venezia fights for a vital away victory."
   },
   "401874986": {
-    "fingerprint": "A0184D653E1922F9",
+    "fingerprint": "65689728A4FB8E8D",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2026-12-30T13:29:57.8649652+00:00",
-    "desc": "Third-place AC Milan visits U-Power Stadium to solidify its Serie A title credentials behind Christian Pulisic, fresh off his 50th goal for the club. Monza looks to play spoiler at home, led by prolific scorer Gustavo Varela and his 13 goals in 15 matches."
+    "generatedUtc": "2027-01-02T12:54:30.6917936+00:00",
+    "desc": "Chasing the Serie A summit, third-place AC Milan visits Monza looking to maintain momentum and end a two-year trophy drought. Christian Pulisic and Adrien Rabiot lead the visitors against a resurgent Monza side fueled by 13-goal scorer Gustavo Varela."
   },
   "401874793": {
     "fingerprint": "70BC3EE0203B31D7",
@@ -63,11 +49,11 @@
     "desc": "Como hosts Lecce in a vital Italian Serie A mid-table battle as both sides look to secure crucial points at the Stadio Giuseppe Sinigaglia."
   },
   "401875000": {
-    "fingerprint": "E2A89DE4311E5A9D",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2026-12-30T13:29:31.2130965+00:00",
-    "desc": "Bologna hosts Juventus at Renato Dall'Ara in a crucial Italian Serie A showdown as both sides battle for vital top-four positioning."
+    "fingerprint": "C060606DEC8666DC",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2027-01-02T12:55:05.9904896+00:00",
+    "desc": "Separated by just two points in Serie A, Bologna looks to leapfrog Juventus in a pivotal battle for top-four positioning at Renato Dall'Ara. Federico Bernardeschi and six-assist defender Juan Miranda spark the hosts against five-goal scorer Nick Woltemade."
   },
   "401874770": {
     "fingerprint": "513088B4BDD48951",
@@ -98,18 +84,18 @@
     "desc": "AS Roma travels to Stadio Pier Luigi Penzo to face Venezia in Italian Serie A action as the visitors look to secure crucial points in the race for European qualification."
   },
   "401875034": {
-    "fingerprint": "0524A8F1FEFFA99E",
+    "fingerprint": "F0143EB8B3DED461",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-30T13:29:40.7182070+00:00",
-    "desc": "Fiorentina visits AC Milan in a high-stakes Italian Serie A fixture at San Siro. AC Milan looks to defend its home turf against a struggling Fiorentina side."
+    "generatedUtc": "2027-01-02T12:54:00.4127831+00:00",
+    "desc": "AC Milan hosts Fiorentina at the San Siro in an Italian Serie A fixture as the Rossoneri look to maintain their strong mid-winter form."
   },
   "401875070": {
-    "fingerprint": "92957C733C366AA2",
+    "fingerprint": "02759B22321695D9",
     "model": "gemini-3.5-flash-lite",
     "tier": "Quick",
-    "generatedUtc": "2026-12-30T13:29:47.1522642+00:00",
-    "desc": "Torino squares off against Juventus in a high-stakes Italian Serie A Derby della Mole at Allianz Stadium. Juventus looks to protect its home turf as Torino seeks a statement away victory."
+    "generatedUtc": "2027-01-02T12:54:02.3787767+00:00",
+    "desc": "The heated Derby della Mole rivalry takes center stage in Italian Serie A as Juventus hosts Torino at Allianz Stadium."
   },
   "401875087": {
     "fingerprint": "658A5EFA0B4473B2",

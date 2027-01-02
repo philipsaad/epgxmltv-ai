@@ -1,6 +1,6 @@
 {
   "prepaidBudgetUsd": 25,
-  "cumulativePaidUsd": 17.240523,
+  "cumulativePaidUsd": 17.938656,
   "entries": [
     {
       "utc": "2026-12-03T21:45:45.8440164+00:00",
@@ -928,6 +928,42 @@
       "paidCalls": 4,
       "paidTokens": 9471,
       "paidUsd": 0.062529
+    },
+    {
+      "utc": "2027-01-02T12:50:50.1936566+00:00",
+      "league": "nba",
+      "mode": "hybrid-tiered",
+      "models": "Triage=gemini-3.5-flash-lite, Quick=gemini-3.5-flash-lite, Deep=gemini-4-neon",
+      "paidCalls": 6,
+      "paidTokens": 15507,
+      "paidUsd": 0.151029
+    },
+    {
+      "utc": "2027-01-02T12:52:05.8471180+00:00",
+      "league": "epl",
+      "mode": "hybrid-tiered",
+      "models": "Triage=gemini-3.5-flash-lite, Quick=gemini-3.5-flash-lite, Deep=gemini-4-neon",
+      "paidCalls": 6,
+      "paidTokens": 15782,
+      "paidUsd": 0.153774
+    },
+    {
+      "utc": "2027-01-02T12:53:44.2110089+00:00",
+      "league": "laliga",
+      "mode": "hybrid-tiered",
+      "models": "Triage=gemini-3.5-flash-lite, Quick=gemini-3.5-flash-lite, Deep=gemini-4-neon",
+      "paidCalls": 7,
+      "paidTokens": 20412,
+      "paidUsd": 0.211956
+    },
+    {
+      "utc": "2027-01-02T12:55:06.0176371+00:00",
+      "league": "seriea",
+      "mode": "hybrid-tiered",
+      "models": "Triage=gemini-3.5-flash-lite, Quick=gemini-3.5-flash-lite, Deep=gemini-4-neon",
+      "paidCalls": 8,
+      "paidTokens": 21918,
+      "paidUsd": 0.181374
     }
   ]
 }

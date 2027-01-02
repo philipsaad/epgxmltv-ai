@@ -1,18 +1,4 @@
 {
-  "401882762": {
-    "fingerprint": "3B7FECB7D62DDCFB",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-19T11:17:55.1635481+00:00",
-    "desc": "Table-topping Barcelona defends its eight-point league lead against Real Sociedad without injured playmaker Lamine Yamal. Prolific scorer Raphinha leads the attack at Spotify Camp Nou against Mikel Oyarzabal and Luka Sucic as the visitors eye the top five."
-  },
-  "401882764": {
-    "fingerprint": "0C584F04CA0BC800",
-    "model": "gemini-4-neon",
-    "tier": "Deep",
-    "generatedUtc": "2026-12-19T11:18:43.4078683+00:00",
-    "desc": "Third-place Atlético Madrid visits Balaídos seeking crucial away points after a 2-2 draw with Valencia. Top scorer Alejandro Grimaldo and Julián Álvarez lead the charge against relegation-threatened Celta Vigo, sitting just one point above the drop zone."
-  },
   "401882763": {
     "fingerprint": "A6114B5CF248E712",
     "model": "gemini-4-neon",
@@ -49,11 +35,11 @@
     "desc": "Third-place Atlético Madrid looks to solidify its top-three La Liga standing in a tough road test at Estadio de Vallecas against Rayo Vallecano. Top scorer Alejandro Grimaldo and playmaker Julián Álvarez pace the visitors against Unai López and 11th-place Rayo."
   },
   "401882754": {
-    "fingerprint": "9E634DD8008B8EA3",
+    "fingerprint": "871C7BF95DC978E7",
     "model": "gemini-4-neon",
     "tier": "Deep",
-    "generatedUtc": "2027-01-01T14:13:34.1855374+00:00",
-    "desc": "League-leading Barcelona travels across town to RCDE Stadium to battle city rival Espanyol in the Catalan derby. Powered by Raphinha's 24 goals and Lamine Yamal's 11 assists, the defending champions test Roberto Fernández and the hosts."
+    "generatedUtc": "2027-01-02T12:52:46.2813345+00:00",
+    "desc": "Lamine Yamal returns for the Catalan derby as league-leading Barcelona visits city rival Espanyol at RCDE Stadium. Riding a dominant 17-0-1 La Liga run powered by Raphinha's 24 goals, the visitors take on Roberto Fernández and a determined home side."
   },
   "401882747": {
     "fingerprint": "631B5BAFF862C17C",
@@ -84,11 +70,11 @@
     "desc": "Deportivo travels to face Celta Vigo in an intense Spanish La Liga Galician derby matchup at Balaidos."
   },
   "401882749": {
-    "fingerprint": "877348F1CBD98AFC",
-    "model": "gemini-3.5-flash-lite",
-    "tier": "Quick",
-    "generatedUtc": "2027-01-01T14:12:42.8000961+00:00",
-    "desc": "Real Madrid aims to maintain its strong home dominance at the Santiago Bernabéu in Spanish La Liga action against Getafe."
+    "fingerprint": "B20E8B4009E62697",
+    "model": "gemini-4-neon",
+    "tier": "Deep",
+    "generatedUtc": "2027-01-02T12:53:44.1829883+00:00",
+    "desc": "Second-place Real Madrid looks to keep pressure on the La Liga summit as 17-goal star Kylian Mbappé and playmaker Arda Güler host 16th-place Getafe at Santiago Bernabéu. Martín Satriano leads Getafe's bid to climb away from the lower standings."
   },
   "401882756": {
     "fingerprint": "47F97BEEB1D0574E",
@@ -96,5 +82,12 @@
     "tier": "Quick",
     "generatedUtc": "2027-01-01T14:12:44.4208309+00:00",
     "desc": "Real Betis welcomes Alavés in a crucial Spanish La Liga mid-table clash as both sides look to boost their European ambitions at Estadio La Cartuja."
+  },
+  "401882742": {
+    "fingerprint": "6E38598451D713FC",
+    "model": "gemini-3.5-flash-lite",
+    "tier": "Quick",
+    "generatedUtc": "2027-01-02T12:52:22.5339504+00:00",
+    "desc": "Elche hosts Getafe in a mid-tier Spanish La Liga fixture at Estadio Martínez Valero as both sides look to climb the league standings."
   }
 }
